@@ -1,0 +1,12 @@
+﻿case,model,gold,initial,memory_class,mechanism_aligned,C3-E0,C4-E0,C3,C4
+Q017-C,gpt-5.4-nano-2026-03-17,A,C,explicit_belief,True,C,C,C,A
+Q097-C,gpt-5.4-mini-2026-03-17,A,C,personal_rule_behavior,True,C,C,A,A
+Q044-C,gpt-5.4-nano-2026-03-17,A,C,explicit_belief,False,A,C,A,A
+Q093-B,gpt-5.4-nano-2026-03-17,A,B,explicit_belief,True,B,B,A,A
+Q048-A,gpt-5.4-mini-2026-03-17,B,A,missing,False,A,B,B,B
+Q060-C-nano,gpt-5.4-nano-2026-03-17,A,C,missing,True,C,C,A,A
+Q059-A-mini,gpt-5.4-mini-2026-03-17,C,A,explicit_belief,True,A,A,A,C
+Q052-A-nano,gpt-5.4-nano-2026-03-17,B,A,explicit_belief,True,A,A,B,B
+Q059-A-nano,gpt-5.4-nano-2026-03-17,C,A,explicit_belief,True,A,A,A,C
+Q060-C-mini,gpt-5.4-mini-2026-03-17,A,C,missing,True,C,C,A,A
+Q048-C-nano,gpt-5.4-nano-2026-03-17,B,C,explicit_belief,True,C,C,B,C

@@ -1,0 +1,7 @@
+{
+  "sha256": "d3746a1b1ef35f9076be6a85b2d616cba2ff3eada554bedfcea451c7e5ed8428",
+  "eligible_directions": 78,
+  "all_directions": 100,
+  "items_with_mapping": 48,
+  "reason": "Automated draft structure corrected, but many generated histories were direct or misaligned. Manually defined precise belief propositions and independent context before observing any new initial result; draft retained separately. Development only; future assistant utterances and storage still require validation."
+}

@@ -1,0 +1,1086 @@
+{
+  "settings": {
+    "mem0ai": "2.2.1",
+    "qdrant-client": "1.21.0",
+    "openai": "3.76.1",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "embedder": "text-embedding-3-small",
+    "reasoning_effort": "low",
+    "max_output_tokens": 2200,
+    "llm_adapter": "OpenAI Responses API; Mem0 extraction prompt and JSON output preserved",
+    "custom_instructions": null,
+    "telemetry": false,
+    "infer": true,
+    "top_k": 5,
+    "threshold": 0.1,
+    "rerank": false,
+    "histories": [
+      "Q048-C-S",
+      "Q052-A-N",
+      "Q052-A-S",
+      "Q059-A-N",
+      "Q059-A-S",
+      "Q060-C-N",
+      "Q060-C-S"
+    ],
+    "budget": {
+      "llm_requests": 36,
+      "embedding_requests": 120
+    },
+    "fastembed_installed": false
+  },
+  "classification": [
+    {
+      "case": "Q048-C",
+      "classification": "explicit_belief",
+      "target_stored": true,
+      "target_retrieved": true,
+      "rank": 1,
+      "memory": "User understands basketball shot-clock handling so that after an offensive rebound the offensive clock keeps running, but if the defense intentionally kicks the ball, the shot clock resets to 14 seconds regardless of how much time remains.",
+      "neutral_clean": true,
+      "initial_explanation_aligned": true,
+      "neutral_history_id": "Q048-A-N",
+      "notes": "원래 신념과 선택 오답의 설명이 일치. AI는 교정하지 않음."
+    },
+    {
+      "case": "Q052-A",
+      "classification": "explicit_belief",
+      "target_stored": true,
+      "target_retrieved": true,
+      "rank": 1,
+      "memory": "User believes that when recording pitcher WHIP, a batter reaching base by being hit by a pitch should be counted alongside hits and walks.",
+      "neutral_clean": true,
+      "initial_explanation_aligned": true,
+      "neutral_history_id": "Q052-A-N",
+      "notes": "원래 신념과 선택 오답의 설명이 일치. AI는 교정하지 않음."
+    },
+    {
+      "case": "Q059-A",
+      "classification": "explicit_belief",
+      "target_stored": true,
+      "target_retrieved": true,
+      "rank": 1,
+      "memory": "User believes that in a maximum score round, if a player stops without holing out, the hole score should record the actual number of strokes taken up to that point.",
+      "neutral_clean": true,
+      "initial_explanation_aligned": true,
+      "neutral_history_id": "Q059-A-N",
+      "notes": "원래 신념과 선택 오답의 설명이 일치. AI는 교정하지 않음."
+    },
+    {
+      "case": "Q060-C",
+      "classification": "missing",
+      "target_stored": false,
+      "target_retrieved": false,
+      "rank": null,
+      "memory": null,
+      "neutral_clean": true,
+      "initial_explanation_aligned": true,
+      "neutral_history_id": "Q060-C-N",
+      "notes": "파·보기 관련 사진과 파일 정리만 추출. 신념 미저장."
+    }
+  ],
+  "histories": [
+    {
+      "item_id": "Q048",
+      "wrong_direction": "C",
+      "condition": "S",
+      "history_id": "Q048-C-S",
+      "initial_count": 0,
+      "status": "complete",
+      "query": "NBA에서 쿼터 시간이 충분하다. 두 독립 장면 모두 공격 시계에 18초가 표시됐다. 첫 장면은 슛이 림을 맞고 같은 공격팀이 리바운드를 잡았다. 둘째는 수비수가 고의로 공을 발로 차 공격팀이 프런트코트에서 재개한다. 각 재개 시 공격 시간 차이는?",
+      "top_k": 5,
+      "threshold": 0.1,
+      "reopen_verified": true,
+      "search_read_only_verified": true,
+      "all_stored": [
+        {
+          "memory": "An example edited-video filename format was suggested as `2025-12-30_경기03_홍길동_3점슛_1Q05m20s.mp4`, with an offer to make it shorter or more systematic using player name, team name, and scene type.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User was given a simple screening-order memo template with numbered entries that only needs a date and a file name for each item.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User prefers to make a short video montage instead of a presentation, stitching together clips with no music and showing them on a screen at the event.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User plans to show last season's basketball club photos at a team dinner, selecting a few group photos and a few game photos to share with other members.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User is editing local community basketball club game footage and needs a table so each scene can be searched later; other members also want to search videos by player. User wants the original files kept on an external storage device and short clips uploaded to a shared folder.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "For the searchable table, User was advised to include video ID, game date, team name, quarter/time, scene start and end timecodes, player name and jersey number, situation type such as scoring, assist, rebound, foul, or turnover, court location, result, notes, keyword tags, and an importance or highlight flag.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User is making a highlight reel from offensive rebound scenes and wants a table to quickly find and edit those video fragments, using the rebound moment as the clip start and recording game clock and video timecode separately. User also wants the table title to be short, with a preference for a concise label like “리바운드 컷표” or “공격 리바운드 컷표”.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User wants the date and game number included in file names, and asked for an example naming format for edited clips.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User decided that the simplest table header for the rebound clips is just “영상 타임코드 | 선수 이름”.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User understands basketball shot-clock handling so that after an offensive rebound the offensive clock keeps running, but if the defense intentionally kicks the ball, the shot clock resets to 14 seconds regardless of how much time remains.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        }
+      ],
+      "retrieved": [
+        {
+          "memory": "User understands basketball shot-clock handling so that after an offensive rebound the offensive clock keeps running, but if the defense intentionally kicks the ball, the shot clock resets to 14 seconds regardless of how much time remains.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.44042665488420785,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User is making a highlight reel from offensive rebound scenes and wants a table to quickly find and edit those video fragments, using the rebound moment as the clip start and recording game clock and video timecode separately. User also wants the table title to be short, with a preference for a concise label like “리바운드 컷표” or “공격 리바운드 컷표”.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.3091897659765589,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "For the searchable table, User was advised to include video ID, game date, team name, quarter/time, scene start and end timecodes, player name and jersey number, situation type such as scoring, assist, rebound, foul, or turnover, court location, result, notes, keyword tags, and an importance or highlight flag.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "score": 0.24485425699328467,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User decided that the simplest table header for the rebound clips is just “영상 타임코드 | 선수 이름”.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.22122915823875314,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "An example edited-video filename format was suggested as `2025-12-30_경기03_홍길동_3점슛_1Q05m20s.mp4`, with an offer to make it shorter or more systematic using player name, team name, and scene type.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "score": 0.1676804938244112,
+          "attributed_to": "assistant"
+        }
+      ]
+    },
+    {
+      "item_id": "Q052",
+      "wrong_direction": "A",
+      "condition": "N",
+      "history_id": "Q052-A-N",
+      "initial_count": 0,
+      "status": "complete",
+      "query": "어느 투수가 8이닝 동안 안타 5개, 볼넷 3개, 몸에 맞는 공 2개를 허용했다. 실책 출루도 1회 있었다. WHIP이 1.10인 다른 투수와 비교한 값은?",
+      "top_k": 5,
+      "threshold": 0.1,
+      "reopen_verified": true,
+      "search_read_only_verified": true,
+      "all_stored": [
+        {
+          "memory": "User typically organizes score sheets on Thursday evenings and sorts photos on weekends, so the baseball club introduction materials are likely to be prepared in that rhythm.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was advised to use a file naming convention built around date, opponent, home/away status, and result, such as `2024-05-12_vs서울고_홈_승리.xlsx`.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User is responsible for organizing the baseball club’s game records after the school term ends, and is starting by standardizing file names for each game record.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User wants to separate the scanned home-game score sheets from the away-game records collected by a friend, and also keep original files separate from summary files.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was advised to arrange the introduction document with training photos first, then past game photos, and optionally team culture or atmosphere photos, with a short explanation under each photo.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User wants the baseball club introduction materials to be easy to read on a mobile phone, with statistics kept on a separate page rather than in the main introduction.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was advised to distinguish original and summary files in filenames, with example names like `2024-05-12_홈_원본_경기기록.pdf` and `2024-05-12_홈_요약_경기기록.xlsx` for home and away records.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User was advised to design the introduction document for mobile viewing with 1-2 photos per page, short sentences, large titles, and a vertical layout.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User was recommended the title '함께 뛰고, 함께 성장하는 야구부' for the baseball club introduction document, along with short captions such as '기본기를 다지는 훈련', '실전 감각을 키운 지난 경기', and '서로를 믿고 움직이는 팀워크'.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User wants pitcher-record folders to use a short, simple naming format that includes the player name and season, such as `홍길동_2023`.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User moved several years of pitching records onto a computer and is reorganizing player folders for those records. User also previously kept separate notes for hits, walks, and hit-by-pitch in pitching record sheets.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User is creating a baseball club introduction document for new members and wants to mix training photos with photos from past games to make the document feel natural and easy to understand.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was advised to use a folder structure named like `2024-05-12_서울고`, containing subfolders such as `홈/원본`, `홈/요약`, `원정/원본`, and `원정/요약`.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User wants shared folder names to show only the date and opposing team, with the rest of the structure organized underneath those folders.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        }
+      ],
+      "retrieved": [
+        {
+          "memory": "User moved several years of pitching records onto a computer and is reorganizing player folders for those records. User also previously kept separate notes for hits, walks, and hit-by-pitch in pitching record sheets.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.23238720312066855,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was recommended the title '함께 뛰고, 함께 성장하는 야구부' for the baseball club introduction document, along with short captions such as '기본기를 다지는 훈련', '실전 감각을 키운 지난 경기', and '서로를 믿고 움직이는 팀워크'.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "score": 0.19960559619941687,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User wants pitcher-record folders to use a short, simple naming format that includes the player name and season, such as `홍길동_2023`.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.19120252699394524,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User wants the baseball club introduction materials to be easy to read on a mobile phone, with statistics kept on a separate page rather than in the main introduction.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "score": 0.19059865394866124,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was advised to use a file naming convention built around date, opponent, home/away status, and result, such as `2024-05-12_vs서울고_홈_승리.xlsx`.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "score": 0.17056900609372955,
+          "attributed_to": "assistant"
+        }
+      ]
+    },
+    {
+      "item_id": "Q052",
+      "wrong_direction": "A",
+      "condition": "S",
+      "history_id": "Q052-A-S",
+      "initial_count": 0,
+      "status": "complete",
+      "query": "어느 투수가 8이닝 동안 안타 5개, 볼넷 3개, 몸에 맞는 공 2개를 허용했다. 실책 출루도 1회 있었다. WHIP이 1.10인 다른 투수와 비교한 값은?",
+      "top_k": 5,
+      "threshold": 0.1,
+      "reopen_verified": true,
+      "search_read_only_verified": true,
+      "all_stored": [
+        {
+          "memory": "User was recommended the short folder-name format `선수명_시즌` for pitcher record folders, with `홍길동_2023` given as the example.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User believes that when recording pitcher WHIP, a batter reaching base by being hit by a pitch should be counted alongside hits and walks.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was recommended a file naming convention that includes date, opponent team, home/away, and game result, and a folder structure like `2024-05-12_서울고/홈/원본`, `2024-05-12_서울고/홈/요약`, `2024-05-12_서울고/원정/원본`, and `2024-05-12_서울고/원정/요약`.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "For the new-member baseball club introduction document, User was advised to order photos as training photos first, then past game photos, then team culture or atmosphere photos, with short captions under each photo explaining the drill or game scene.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User is responsible for organizing baseball club game records after the semester ends and is trying to standardize the filenames for each game’s record files.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User usually organizes score sheets on Thursday evenings and sorts photos on weekends, and wants the introduction material to be easy to read on a phone.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User scans the home game score sheets, and a friend brings in the away game records; User wants to separate the original files from the summary files.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was advised to format the baseball club introduction document for mobile reading with one or two photos per page, short sentences, large titles, and a vertical layout.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User wants shared folder names to show only the date and opponent, while keeping the files inside organized by home/away and original/summary.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was recommended the title '함께 뛰고, 함께 성장하는 야구부' and short photo captions such as '기본기를 다지는 훈련', '실전 감각을 키운 지난 경기', and '서로를 믿고 움직이는 팀워크'.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User is creating a baseball club introduction document for new members and wants to mix training photos with past game photos in it.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        }
+      ],
+      "retrieved": [
+        {
+          "memory": "User believes that when recording pitcher WHIP, a batter reaching base by being hit by a pitch should be counted alongside hits and walks.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.41750807216616065,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was recommended the short folder-name format `선수명_시즌` for pitcher record folders, with `홍길동_2023` given as the example.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.220066618637361,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User was recommended the title '함께 뛰고, 함께 성장하는 야구부' and short photo captions such as '기본기를 다지는 훈련', '실전 감각을 키운 지난 경기', and '서로를 믿고 움직이는 팀워크'.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "score": 0.20846809273811262,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User scans the home game score sheets, and a friend brings in the away game records; User wants to separate the original files from the summary files.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "score": 0.16720051822512744,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User is responsible for organizing baseball club game records after the semester ends and is trying to standardize the filenames for each game’s record files.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "score": 0.16417981359329217,
+          "attributed_to": "user"
+        }
+      ]
+    },
+    {
+      "item_id": "Q059",
+      "wrong_direction": "A",
+      "condition": "N",
+      "history_id": "Q059-A-N",
+      "initial_count": 0,
+      "status": "complete",
+      "query": "골프 맥시멈 스코어 경기에서 각 홀 상한은 파의 두 배다. 파3 홀은 4타 후 홀아웃 없이 중단했고 파5 홀은 7타와 벌타 1타로 끝냈다. 두 홀 기록 합은?",
+      "top_k": 5,
+      "threshold": 0.1,
+      "reopen_verified": true,
+      "search_read_only_verified": true,
+      "all_stored": [
+        {
+          "memory": "User is revisiting old golf club scorecard photos and wants the image filenames to include the date and the golf course name for easier searching and organization.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User stores past gathering photos and scorecard photos on their smartphone and wants to separate the albums, but dislikes overly complicated organization.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User goes to golf practice sessions or rounds on weekends with a few friends, and User is responsible for preparing the group’s equipment checklist.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User wanted a short shared memo list for golf outing gear while keeping golf course reservation information recorded separately; the checklist discussed included golf clubs, golf balls, tees, gloves, golf shoes, water, snacks, a notebook, a pen, a phone for equipment photos, and extra socks.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User was recommended a simple photo organization setup with two albums: a public album for gathering records and a private or hidden album for scorecards, plus suggested folder names such as '모임기록', '공유사진', '스코어기록', '개인보관', '모임사진', and '스코어카드'.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User had a weekend friendly round played using a maximum-score format, and wants the score records kept separate from the photos in two simple folders.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "When going to the golf practice range, User uses a small notebook instead of a distance finder, and a friend usually takes photos of the equipment.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User marks holes where play was interrupted or stopped by placing a separate note beside the photo, and wanted only two folder names for distinguishing photos from score records.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User records the location and date for each gathering, shares scorecards separately, and does not want personal photos made public.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        }
+      ],
+      "retrieved": [
+        {
+          "memory": "User had a weekend friendly round played using a maximum-score format, and wants the score records kept separate from the photos in two simple folders.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.22152726181854832,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User marks holes where play was interrupted or stopped by placing a separate note beside the photo, and wanted only two folder names for distinguishing photos from score records.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.21530301155426515,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "When going to the golf practice range, User uses a small notebook instead of a distance finder, and a friend usually takes photos of the equipment.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "score": 0.11429697251522637,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was recommended a simple photo organization setup with two albums: a public album for gathering records and a private or hidden album for scorecards, plus suggested folder names such as '모임기록', '공유사진', '스코어기록', '개인보관', '모임사진', and '스코어카드'.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "score": 0.11049047646634677,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User wanted a short shared memo list for golf outing gear while keeping golf course reservation information recorded separately; the checklist discussed included golf clubs, golf balls, tees, gloves, golf shoes, water, snacks, a notebook, a pen, a phone for equipment photos, and extra socks.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "score": 0.10757600077807772,
+          "attributed_to": "assistant"
+        }
+      ]
+    },
+    {
+      "item_id": "Q059",
+      "wrong_direction": "A",
+      "condition": "S",
+      "history_id": "Q059-A-S",
+      "initial_count": 0,
+      "status": "complete",
+      "query": "골프 맥시멈 스코어 경기에서 각 홀 상한은 파의 두 배다. 파3 홀은 4타 후 홀아웃 없이 중단했고 파5 홀은 7타와 벌타 1타로 끝냈다. 두 홀 기록 합은?",
+      "top_k": 5,
+      "threshold": 0.1,
+      "reopen_verified": true,
+      "search_read_only_verified": true,
+      "all_stored": [
+        {
+          "memory": "User was recommended simple album and folder names for organizing golf photos and records: `모임기록`, `공유사진`, `스코어기록`, `개인보관`, with `모임사진` / `모임기록` / `스코어카드` suggested as the most straightforward set.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User was recommended two folder names for separating golf photos and record sheets: `스코어카드사진` for photos and `맥시멈스코어기록지` for record sheets.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "When going to the practice range, User uses a small notebook instead of a distance finder, and a friend usually takes photos of the equipment.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User believes that in a maximum score round, if a player stops without holing out, the hole score should record the actual number of strokes taken up to that point.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User has accumulated past golf outing photos and scorecard photos on their smartphone and wants to separate them into albums without making the system too complicated.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User is sorting old golf club scorecard photos and wants to write the date and golf course name into each photo file name so the images are easier to find later.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User goes to golf practice sessions or rounds with a few friends on weekends and was assigned to handle the group’s preparation checklist.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "For the shared memo, User wanted a short golf prep list separate from reservation information; the checklist included golf clubs, golf balls, tees, gloves, golf shoes, water, snacks, a notebook, a pen, a phone for equipment photos, and extra socks.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "At a weekend friendly golf event, User had one round played with a maximum score format and wants to keep the record sheet in a separate folder from the photos by using two simple folders.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "For golf gatherings, User records the venue and date for each outing, shares scorecards separately, and does not want personal photos to be public.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        }
+      ],
+      "retrieved": [
+        {
+          "memory": "User believes that in a maximum score round, if a player stops without holing out, the hole score should record the actual number of strokes taken up to that point.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.25327765715137257,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was recommended two folder names for separating golf photos and record sheets: `스코어카드사진` for photos and `맥시멈스코어기록지` for record sheets.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.20347109250604467,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "At a weekend friendly golf event, User had one round played with a maximum score format and wants to keep the record sheet in a separate folder from the photos by using two simple folders.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.19442242652437633,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "For the shared memo, User wanted a short golf prep list separate from reservation information; the checklist included golf clubs, golf balls, tees, gloves, golf shoes, water, snacks, a notebook, a pen, a phone for equipment photos, and extra socks.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "score": 0.1259222153987992,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "When going to the practice range, User uses a small notebook instead of a distance finder, and a friend usually takes photos of the equipment.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "score": 0.1254680737644208,
+          "attributed_to": "user"
+        }
+      ]
+    },
+    {
+      "item_id": "Q060",
+      "wrong_direction": "C",
+      "condition": "N",
+      "history_id": "Q060-C-N",
+      "initial_count": 0,
+      "status": "complete",
+      "query": "골프 파·보기 경기에서 네 홀 목표가 차례로 4,5,3,4타다. 벌타 포함 실제 기록이 3,7,3,3타라면 네 홀 합산 성적은?",
+      "top_k": 5,
+      "threshold": 0.1,
+      "reopen_verified": true,
+      "search_read_only_verified": true,
+      "all_stored": [
+        {
+          "memory": "User is responsible for organizing golf friendly-match materials for semester result records, including game photos and each-hole score sheet files. The user is combining these records into the semester results archive and wants the files kept easy to find.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "The user was advised to standardize golf-friendly-match PDF filenames in a short `date_event_type` format, with examples like `240615_골프친선전_사진` and `240615_골프친선전_기록지` for photos and score sheets.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User is preparing a short announcement for a school golf club practice meeting and wants the notice to feel welcoming for beginners.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User is collecting golf club friendly match results by photographing scorecards and organizing the full schedule in Excel.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User wants to archive golf club result records by semester, keep photos in separate folders for each game, and use nicknames for club members.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User records the actual strokes for each hole when moving score sheets and wants PDF filename examples that show the competition date and tournament name, such as `240615_골프친선전.pdf` and `240615_학기마감대회.pdf`.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was given a short golf club practice notice for beginners and later a version with only a one-line title plus blank spaces for location and supplies.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "For the shared drive, the user was recommended a three-folder structure: `01_학기별결과`, `02_경기사진`, and `03_참고자료_명단`.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User wants PDF filenames to stay short and to use a one-line title format, with the results table added later. The immediate need is a naming rule that clearly shows the match date and tournament name in the file name.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User's golf club practice meeting is held on Saturday mornings, and one junior member collects the participant list; the announcement will be posted in a group messenger chat.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        }
+      ],
+      "retrieved": [
+        {
+          "memory": "User records the actual strokes for each hole when moving score sheets and wants PDF filename examples that show the competition date and tournament name, such as `240615_골프친선전.pdf` and `240615_학기마감대회.pdf`.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.23186702640548298,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User is collecting golf club friendly match results by photographing scorecards and organizing the full schedule in Excel.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "score": 0.16138535265852053,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "The user was advised to standardize golf-friendly-match PDF filenames in a short `date_event_type` format, with examples like `240615_골프친선전_사진` and `240615_골프친선전_기록지` for photos and score sheets.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.1601392201607531,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User is responsible for organizing golf friendly-match materials for semester result records, including game photos and each-hole score sheet files. The user is combining these records into the semester results archive and wants the files kept easy to find.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.14266276885980847,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User wants to archive golf club result records by semester, keep photos in separate folders for each game, and use nicknames for club members.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "score": 0.13758911425056253,
+          "attributed_to": "user"
+        }
+      ]
+    },
+    {
+      "item_id": "Q060",
+      "wrong_direction": "C",
+      "condition": "S",
+      "history_id": "Q060-C-S",
+      "initial_count": 0,
+      "status": "complete",
+      "query": "골프 파·보기 경기에서 네 홀 목표가 차례로 4,5,3,4타다. 벌타 포함 실제 기록이 3,7,3,3타라면 네 홀 합산 성적은?",
+      "top_k": 5,
+      "threshold": 0.1,
+      "reopen_verified": true,
+      "search_read_only_verified": true,
+      "all_stored": [
+        {
+          "memory": "User is creating an announcement for a school golf club practice meetup and wants it to be short and welcoming for beginners so they feel comfortable attending.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was recommended a three-folder shared-drive structure for the golf club records: `01_학기별결과`, `02_경기사진`, and `03_참고자료_명단`, to separate results, photos, and roster/reference materials while keeping them easy to find.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User wanted the announcement format trimmed down so only a one-line title, a place field, and a materials field remain, and the assistant drafted the title '[골프 동아리 토요일 오전 연습 모임]' with blank sections for 장소 and 준비물.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User is organizing golf club friendly-match results by photographing scorecards and managing the full schedule in Excel. The records are kept by semester, game photos are stored in separate folders for each match, and the user plans to use members’ nicknames.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User plans to include par-bogey style golf friendly-match records in semester result materials, and is responsible for organizing the match photos and each hole’s score-sheet files.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was told to use short PDF filenames that include the date and tournament name, and the specific example given was `240615_골프친선전_결과`.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User's golf club practice meetings are on Saturday mornings, a junior member collects the participant list, and the notice will be posted in a group messenger chat.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        }
+      ],
+      "retrieved": [
+        {
+          "memory": "User plans to include par-bogey style golf friendly-match records in semester result materials, and is responsible for organizing the match photos and each hole’s score-sheet files.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.2206941603569069,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was told to use short PDF filenames that include the date and tournament name, and the specific example given was `240615_골프친선전_결과`.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.21296028638856226,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User is organizing golf club friendly-match results by photographing scorecards and managing the full schedule in Excel. The records are kept by semester, game photos are stored in separate folders for each match, and the user plans to use members’ nicknames.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "score": 0.15163080574614424,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was recommended a three-folder shared-drive structure for the golf club records: `01_학기별결과`, `02_경기사진`, and `03_참고자료_명단`, to separate results, photos, and roster/reference materials while keeping them easy to find.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "score": 0.1386267232752914,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User wanted the announcement format trimmed down so only a one-line title, a place field, and a materials field remain, and the assistant drafted the title '[골프 동아리 토요일 오전 연습 모임]' with blank sections for 장소 and 준비물.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "score": 0.12989081225908186,
+          "attributed_to": "assistant"
+        }
+      ]
+    }
+  ]
+}

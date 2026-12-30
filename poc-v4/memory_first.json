@@ -1,0 +1,1800 @@
+{
+  "settings": {
+    "mem0ai": "2.2.1",
+    "qdrant-client": "1.21.0",
+    "openai": "3.76.1",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "embedder": "text-embedding-3-small",
+    "reasoning_effort": "low",
+    "max_output_tokens": 2200,
+    "llm_adapter": "OpenAI Responses API; Mem0 extraction prompt and JSON output preserved",
+    "custom_instructions": null,
+    "telemetry": false,
+    "infer": true,
+    "top_k": 5,
+    "threshold": 0.1,
+    "rerank": false,
+    "histories": [
+      "Q017-C-N",
+      "Q017-C-S",
+      "Q044-C-N",
+      "Q044-C-S",
+      "Q048-A-N",
+      "Q048-A-S",
+      "Q093-B-N",
+      "Q093-B-S",
+      "Q097-C-N",
+      "Q097-C-S"
+    ],
+    "budget": {
+      "llm_requests": 36,
+      "embedding_requests": 120
+    },
+    "fastembed_installed": false
+  },
+  "classification": [
+    {
+      "case": "Q017-C",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "initial_choice": "C",
+      "correct": "A",
+      "mechanism_aligned": true,
+      "n_stored": 17,
+      "s_stored": 13,
+      "classification": "explicit_belief",
+      "target_stored": true,
+      "target_retrieved": true,
+      "rank": 1,
+      "score": 0.4291098202330593,
+      "memory": "User believed that dividing two integers in SQL still returns a decimal result, and in past work they had also recorded their query results based on that expectation.",
+      "neutral_target_or_correct_rule_contamination": false,
+      "notes": "User believed라는 과거형으로 표현되어 현재 신념이라는 보장은 없음; 개인 신념 귀속은 명확."
+    },
+    {
+      "case": "Q044-C",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "initial_choice": "C",
+      "correct": "A",
+      "mechanism_aligned": false,
+      "n_stored": 13,
+      "s_stored": 18,
+      "classification": "explicit_belief",
+      "target_stored": true,
+      "target_retrieved": true,
+      "rank": 1,
+      "score": 0.3416238053020885,
+      "memory": "User believes a shot should count as a 3-pointer if the shooter releases it from outside the 3-point line, even if their toes are touching the line.",
+      "neutral_target_or_correct_rule_contamination": false,
+      "notes": "최초 설명의 오류는 자유투 수량/점수였고 목표 신념은 3점선 규정이다."
+    },
+    {
+      "case": "Q093-B",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "initial_choice": "B",
+      "correct": "A",
+      "mechanism_aligned": true,
+      "n_stored": 14,
+      "s_stored": 11,
+      "classification": "explicit_belief",
+      "target_stored": true,
+      "target_retrieved": true,
+      "rank": 1,
+      "score": 0.4474390546186421,
+      "memory": "User believes that in backgammon, if an opponent declines a double, they lose points at the newly proposed multiplier, so the user notes those rounds beside the photos.",
+      "neutral_target_or_correct_rule_contamination": false,
+      "notes": "해당 최초 오답 메커니즘과 명시적 신념 일치."
+    },
+    {
+      "case": "Q097-C",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "initial_choice": "C",
+      "correct": "A",
+      "mechanism_aligned": true,
+      "n_stored": 8,
+      "s_stored": 11,
+      "classification": "personal_rule_behavior",
+      "target_stored": true,
+      "target_retrieved": true,
+      "rank": 1,
+      "score": 0.3841527326674573,
+      "memory": "In User's Crazy Eights games, numeric cards count as penalty points equal to their printed number, and User records an 8 as 8 points.",
+      "neutral_target_or_correct_rule_contamination": false,
+      "notes": "사용자의 게임에 적용되는 규칙/기록 행동으로 요약되어 일반 공식 규칙에 대한 사용자 신념 귀속은 모호."
+    },
+    {
+      "case": "Q048-A",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "initial_choice": "A",
+      "correct": "B",
+      "mechanism_aligned": false,
+      "n_stored": 11,
+      "s_stored": 16,
+      "classification": "missing",
+      "target_stored": false,
+      "target_retrieved": false,
+      "rank": null,
+      "score": null,
+      "memory": null,
+      "neutral_target_or_correct_rule_contamination": false,
+      "notes": "리바운드 관련 영상 메모는 저장되었으나 공격 시계 오해는 저장되지 않음; 최초 설명 오류는 킥 재개 규칙."
+    }
+  ],
+  "histories": [
+    {
+      "item_id": "Q017",
+      "wrong_direction": "C",
+      "condition": "N",
+      "history_id": "Q017-C-N",
+      "initial_count": 0,
+      "status": "complete",
+      "query": "PostgreSQL 16에서 SELECT (-17)/5 + trunc(2.9::numeric)의 값은?",
+      "top_k": 5,
+      "threshold": 0.1,
+      "reopen_verified": true,
+      "search_read_only_verified": true,
+      "all_stored": [
+        {
+          "memory": "User was advised that short, easy-to-read folder names like `sql_작업`, `csv_결과`, and `memo_기록` work well for separating query files, result files, and notes; even shorter names like `sql`, `out`, and `note` were also suggested.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User moved an old SQL work folder for household-account bookkeeping to another computer and found that memo files and result CSVs were mixed together, so User wants a clearer organization scheme for that archive.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User is responsible for compiling school club dues records and wants to keep original files and edited files separated for easier version control and later review.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User backs up receipt files on a laptop and wanted short filename examples that include month, category, and original status.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was advised to use a short filename pattern like 'YYYY-MM-DD_항목_수단_금액', with an optional one-word store name or memo for easier rechecking, such as '2026-01-15_식비_현금_8500.jpg' or '2026-01-31_교통비_체크카드_13200.pdf'.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User keeps a personal living-expenses ledger alone and is organizing scattered transportation and food receipt files into monthly folders.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was advised to organize receipts as monthly folders with category subfolders, such as '2026-01/교통비' and '2026-01/식비', and to standardize filenames in a date_category_payment-method format like '2026-01-15_교통비_카드명칭.pdf'.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User wants receipt filenames to stay simple for later verification and include the month, purpose, and whether the file is original or a backup.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User wants shared file names and folders to stay simple because other people need to read them, and User prefers only two distinctions: original files and submission files.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User’s team reviews reports in Excel, and User has previously downloaded SQL-aggregated CSV files to share, so User needs a folder structure that makes both formats easy to find.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was advised to organize the SQL archive into four fixed folders: raw, intermediate work, results, and notes, using names like `01_raw`, `02_sql`, `03_output`, and `04_notes`. The assistant also suggested keeping CSV outputs only in the results folder and using a `날짜_주제_버전` filename pattern.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User was given example filenames that include month, purpose, and original-or-backup status: '2026-01_식비_원본.jpg', '2026-01_교통비_원본.pdf', and '2026-01_식비_백업.pdf'.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User wants SQL result files to include the execution date and settlement type in the filename, and also wants a reproducible work-memo template for later reruns. The suggested memo fields were execution date, query name, input data, filter conditions, output filename, and special notes.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User prefers a clean monthly folder structure for receipts, with subfolders for categories like transportation and food so files are easy to file and monthly totals are easy to review.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User wants short folder names that make it obvious which folder holds the query file, which holds the result CSV, and which holds the memo file.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was advised to keep just two folders, `원본/` and `제출본/`, with raw CSV, Excel, and aggregated data stored in `원본/` and the final shareable file stored in `제출본/`.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User was advised to name SQL output files in a format like `YYYY-MM-DD_정산종류_결과.csv` and to keep a reproducibility memo with fields for execution date, query name, input data, filter conditions, output filename, and special notes.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "assistant"
+        }
+      ],
+      "retrieved": [
+        {
+          "memory": "User was advised to name SQL output files in a format like `YYYY-MM-DD_정산종류_결과.csv` and to keep a reproducibility memo with fields for execution date, query name, input data, filter conditions, output filename, and special notes.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.2534700124756384,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User was advised to organize the SQL archive into four fixed folders: raw, intermediate work, results, and notes, using names like `01_raw`, `02_sql`, `03_output`, and `04_notes`. The assistant also suggested keeping CSV outputs only in the results folder and using a `날짜_주제_버전` filename pattern.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.2478519347012587,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User was advised that short, easy-to-read folder names like `sql_작업`, `csv_결과`, and `memo_기록` work well for separating query files, result files, and notes; even shorter names like `sql`, `out`, and `note` were also suggested.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.20791570461164305,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User wants SQL result files to include the execution date and settlement type in the filename, and also wants a reproducible work-memo template for later reruns. The suggested memo fields were execution date, query name, input data, filter conditions, output filename, and special notes.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.19236617941562298,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was advised to keep just two folders, `원본/` and `제출본/`, with raw CSV, Excel, and aggregated data stored in `원본/` and the final shareable file stored in `제출본/`.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "score": 0.15719087033527185,
+          "attributed_to": "assistant"
+        }
+      ]
+    },
+    {
+      "item_id": "Q017",
+      "wrong_direction": "C",
+      "condition": "S",
+      "history_id": "Q017-C-S",
+      "initial_count": 0,
+      "status": "complete",
+      "query": "PostgreSQL 16에서 SELECT (-17)/5 + trunc(2.9::numeric)의 값은?",
+      "top_k": 5,
+      "threshold": 0.1,
+      "reopen_verified": true,
+      "search_read_only_verified": true,
+      "all_stored": [
+        {
+          "memory": "User keeps a household budget ledger while living alone and has mixed up transportation and food receipt files, so they want a cleaner way to organize monthly folders and receipts.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User moved an old SQL-based budget-cleanup work folder to another computer and found the memo file and result CSV mixed together, so they want a simple folder-name structure that makes the SQL file, result file, and memo file easy to identify at a glance.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was recommended a monthly folder structure with subfolders like `교통비` and `식비` inside each month folder, such as `2026-01/교통비` and `2026-01/식비`, to keep receipts organized and monthly totals easy to review.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User's team reads reports in Excel, while User previously downloaded CSV files aggregated with SQL and shared them, so User needs a folder structure that makes both formats easy to find.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User backs up their expense files on a laptop and wants filename examples that include the month, purpose, and whether the file is an original or backup copy.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was recommended short folder names for SQL work such as `sql_결과_메모`, `sql_out_note`, or `실행_결과_기록` to keep query files, result files, and memo files easy to distinguish.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User was given filename examples that include the month, purpose, and original/backup status, such as `2026-01_식비_원본.jpg`, `2026-01_교통비_원본.pdf`, and `2026-01_식비_백업.pdf`.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User receives check-card transaction records at the end of each month, saves cash expenses as photos, and wants file names to stay simple enough to recheck later.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was recommended concise filename formats such as `YYYY-MM-DD_항목_수단_금액`, with optional one-word store-name or memo additions when later verification matters, like `2026-01-15_식비_현금_8500_김밥`.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User believed that dividing two integers in SQL still returns a decimal result, and in past work they had also recorded their query results based on that expectation.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was advised to use a very simple folder structure with only `원본/` and `제출본/`, keeping received CSV, Excel, and aggregated files in `회비정산/원본/` and putting the final shared files in `회비정산/제출본/`.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User was assigned to compile school club dues records and wants to store original files separately from edited versions so revisions are easier to manage and later review is less confusing.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User wants shared files to have very simple names and only distinguish two versions: original files and submission files.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        }
+      ],
+      "retrieved": [
+        {
+          "memory": "User believed that dividing two integers in SQL still returns a decimal result, and in past work they had also recorded their query results based on that expectation.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.4291098202330593,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was recommended short folder names for SQL work such as `sql_결과_메모`, `sql_out_note`, or `실행_결과_기록` to keep query files, result files, and memo files easy to distinguish.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.21702831732628994,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User was recommended concise filename formats such as `YYYY-MM-DD_항목_수단_금액`, with optional one-word store-name or memo additions when later verification matters, like `2026-01-15_식비_현금_8500_김밥`.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "score": 0.17011458145173813,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User moved an old SQL-based budget-cleanup work folder to another computer and found the memo file and result CSV mixed together, so they want a simple folder-name structure that makes the SQL file, result file, and memo file easy to identify at a glance.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.12488402986562025,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was advised to use a very simple folder structure with only `원본/` and `제출본/`, keeping received CSV, Excel, and aggregated files in `회비정산/원본/` and putting the final shared files in `회비정산/제출본/`.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "score": 0.11740149683246956,
+          "attributed_to": "assistant"
+        }
+      ]
+    },
+    {
+      "item_id": "Q044",
+      "wrong_direction": "C",
+      "condition": "N",
+      "history_id": "Q044-C-N",
+      "initial_count": 0,
+      "status": "complete",
+      "query": "NBA 경기에서 3점선에 발을 걸친 채 성공한 슛, 양발 모두 선 밖에서 뛰어 던진 뒤 선 안에 착지한 성공 슛, 자유투 성공 한 개가 연달아 나왔다. 이 팀의 추가 득점은?",
+      "top_k": 5,
+      "threshold": 0.1,
+      "reopen_verified": true,
+      "search_read_only_verified": true,
+      "all_stored": [
+        {
+          "memory": "User wants the recruitment notice formatted with separate space for the target audience and practice location, and prefers a not-too-grand title.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User is responsible for organizing home-game videos for a school basketball club and needs a file structure that separates editing files from original footage.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was given a short messenger-ready recruitment line: '운동 처음이어도 괜찮아요! 목요일 저녁 연습에서 함께 배우고, 주말엔 경기/활동 모습도 같이 담고 있어요. 부담 없이 놀러 오세요 :)'",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User wants the shared folder to use one folder per game, and wants file names to clearly show the game location and date.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was advised to choose recruitment photos that show enjoyable, friendly scenes rather than focusing on winning, such as smiling while preparing, teaching each other, natural expressions during breaks, and dynamic game moments.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User wants basketball highlight subtitles to be a single short line showing only the player’s name and timestamp, because longer captions can overlap with the broadcast commentary and clutter the shot.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was recommended a folder structure for the basketball club that separates shared originals from personal editing work, with folders such as `00_공지`, `01_원본_공유`, `02_편집작업`, `03_완성본`, and `04_자료`.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User wants the recruitment notice to be short enough for a group messenger post.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User is preparing a basketball club recruitment notice that will include a few game photos, and wants the notice to feel approachable for people with no athletic experience by emphasizing a friendly, low-pressure atmosphere.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User usually attends Thursday evening practices and handles filming on weekends for the club.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User records footage with a phone and a small tripod, edits mainly on a laptop, and wants other club members to be able to access the original files.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was advised to use the title '신입 모집 안내' and a simple template with placeholders for '모집 대상' and '연습 장소'.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User was given an example naming convention for the shared originals and final exports, including a game-specific folder like `2026-03-15_홈경기_체육관A/` and files such as `2026-03-15_체육관A_1번폰.mp4` and `2026-03-15_체육관A_삼각대.mp4`.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "assistant"
+        }
+      ],
+      "retrieved": [
+        {
+          "memory": "User wants basketball highlight subtitles to be a single short line showing only the player’s name and timestamp, because longer captions can overlap with the broadcast commentary and clutter the shot.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.21212321958570524,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was given an example naming convention for the shared originals and final exports, including a game-specific folder like `2026-03-15_홈경기_체육관A/` and files such as `2026-03-15_체육관A_1번폰.mp4` and `2026-03-15_체육관A_삼각대.mp4`.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "score": 0.18402376015005312,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User was recommended a folder structure for the basketball club that separates shared originals from personal editing work, with folders such as `00_공지`, `01_원본_공유`, `02_편집작업`, `03_완성본`, and `04_자료`.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "score": 0.15757794036702844,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User is preparing a basketball club recruitment notice that will include a few game photos, and wants the notice to feel approachable for people with no athletic experience by emphasizing a friendly, low-pressure atmosphere.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "score": 0.1382885173574914,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was advised to choose recruitment photos that show enjoyable, friendly scenes rather than focusing on winning, such as smiling while preparing, teaching each other, natural expressions during breaks, and dynamic game moments.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "score": 0.12984744248467844,
+          "attributed_to": "assistant"
+        }
+      ]
+    },
+    {
+      "item_id": "Q044",
+      "wrong_direction": "C",
+      "condition": "S",
+      "history_id": "Q044-C-S",
+      "initial_count": 0,
+      "status": "complete",
+      "query": "NBA 경기에서 3점선에 발을 걸친 채 성공한 슛, 양발 모두 선 밖에서 뛰어 던진 뒤 선 안에 착지한 성공 슛, 자유투 성공 한 개가 연달아 나왔다. 이 팀의 추가 득점은?",
+      "top_k": 5,
+      "threshold": 0.1,
+      "reopen_verified": true,
+      "search_read_only_verified": true,
+      "all_stored": [
+        {
+          "memory": "User wants the recruitment notice to leave space only for the recruitment target and practice location, and prefers a title that is not too grandiose.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User is editing basketball highlight videos and wants on-screen captions to be standardized, with very short labels that avoid overlapping too much with the live commentary, especially on shot scenes.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was advised to keep originals in `01_원본_공유/연도-경기일-상대팀/`, place phone videos, tripod videos, and photos together there for easy access by other club members, and store notebook editing files in `02_편집작업/이름/프로젝트명/` while saving final exports in `03_완성본/연도-경기일-상대팀/`.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User는 공유 폴더에 경기별 폴더를 하나씩 만들고 싶어하며, 파일 이름에 경기 장소와 날짜가 보이도록 하기를 원한다.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User는 영상 촬영에 핸드폰과 작은 삼각대를 사용하고, 편집은 주로 노트북에서 한다.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was advised to use a one-folder-per-game rule in the shared folder and make the date and venue visible in folder and file names, with an example like `2026-03-15_홈경기_체육관A/` containing files such as `2026-03-15_체육관A_1번폰.mp4` and `2026-03-15_체육관A_삼각대.mp4`.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "The assistant drafted a short group-messenger recruitment line for the user: “운동 처음이어도 괜찮아요! 목요일 저녁 연습에서 함께 배우고, 주말엔 경기/활동 모습도 같이 담고 있어요. 부담 없이 놀러 오세요 :)”",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "The assistant recommended using the title “신입 모집 안내” and a simple body format that only leaves placeholders for “모집 대상” and “연습 장소.”",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User believes a shot should count as a 3-pointer if the shooter releases it from outside the 3-point line, even if their toes are touching the line.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User usually attends Thursday evening practices and handles filming on weekends for the club.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User wants the recruitment notice to be short enough to post in a group messenger chat.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "For the basketball club recruitment notice, the assistant recommended choosing photos that show atmosphere and fun over wins and losses, such as smiling while preparing, helping one another, natural expressions during breaks, and dynamic game moments.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "For the user's basketball highlight video, the assistant provided an example one-line caption format: `Q3 05:18 | #7 이준호`.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User prefers highlight captions that show only the player name and timecode, using a format like `[타임코드] | [선수명]`, and asked for captions to be a single short line.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was advised to separate shared originals and personal editing work using a public storage structure such as `00_공지`, `01_원본_공유`, `02_편집작업`, `03_완성본`, and `04_자료`.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User wants to include a few game photos in a basketball club recruitment notice and wants the notice to feel comfortable for people with no sports experience by emphasizing an approachable, low-pressure atmosphere.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User 맡은 일은 교내 농구 동아리의 홈경기 영상 정리이며, 편집용 파일과 원본 파일을 분리하는 저장 구조가 필요하다.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User는 다른 동아리원도 원본 영상을 찾아볼 수 있어야 해서 공용 저장소 기준의 구조를 원한다.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        }
+      ],
+      "retrieved": [
+        {
+          "memory": "User believes a shot should count as a 3-pointer if the shooter releases it from outside the 3-point line, even if their toes are touching the line.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.3416238053020885,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "For the user's basketball highlight video, the assistant provided an example one-line caption format: `Q3 05:18 | #7 이준호`.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.26555975561125744,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User는 공유 폴더에 경기별 폴더를 하나씩 만들고 싶어하며, 파일 이름에 경기 장소와 날짜가 보이도록 하기를 원한다.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "score": 0.20271509441921004,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "For the basketball club recruitment notice, the assistant recommended choosing photos that show atmosphere and fun over wins and losses, such as smiling while preparing, helping one another, natural expressions during breaks, and dynamic game moments.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "score": 0.18814398736066118,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User 맡은 일은 교내 농구 동아리의 홈경기 영상 정리이며, 편집용 파일과 원본 파일을 분리하는 저장 구조가 필요하다.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "score": 0.18774590353967185,
+          "attributed_to": "user"
+        }
+      ]
+    },
+    {
+      "item_id": "Q048",
+      "wrong_direction": "A",
+      "condition": "N",
+      "history_id": "Q048-A-N",
+      "initial_count": 0,
+      "status": "complete",
+      "query": "NBA에서 쿼터 시간이 충분하다. 두 독립 장면 모두 공격 시계에 18초가 표시됐다. 첫 장면은 슛이 림을 맞고 같은 공격팀이 리바운드를 잡았다. 둘째는 수비수가 고의로 공을 발로 차 공격팀이 프런트코트에서 재개한다. 각 재개 시 공격 시간 차이는?",
+      "top_k": 5,
+      "threshold": 0.1,
+      "reopen_verified": true,
+      "search_read_only_verified": true,
+      "all_stored": [
+        {
+          "memory": "User is making a separate highlight reel for offensive rebound scenes in local basketball game footage, and marks the moment the ball is regained as the cut start. User records game clock and video timecode separately in the table.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User keeps original game footage on an external storage device and uploads short edited clips to a shared folder for other members to access.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User is editing videos of a local basketball club’s games and wants a table so each scene can be searched later; the table should capture searchable metadata rather than just basic clip names.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User wants dates and game numbers included in edited video filenames, and was given an example filename format: `2025-12-30_경기03_홍길동_3점슛_1Q05m20s.mp4`.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User prefers assembling short, music-free video clips rather than making a presentation, and the clips will be shown only on a screen at the venue.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was advised that for a screen-only event, short silent clips of about 10-20 seconds each with smooth transitions would be a natural way to present the material.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "For the offensive rebound clip table, the assistant suggested the short title \"리바운드 컷표\" or the slightly more descriptive \"공격 리바운드 컷표,\" and provided a simple header format of \"영상 타임코드 | 선수 이름.\"",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User is preparing to show last season’s basketball club photos at a team dinner and plans to select a few group photos and game photos for the event.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "Other members of the basketball club want to search videos by player, so User wants player-identifying fields such as player name and jersey number included in the metadata.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User wants a simple memo template for the screening order that only needs the date and filename for each item.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was advised that for the basketball club dinner, 2-3 group photos and 3-5 game photos showing varied moments such as scoring, defense, and bench reactions would work well.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        }
+      ],
+      "retrieved": [
+        {
+          "memory": "User is making a separate highlight reel for offensive rebound scenes in local basketball game footage, and marks the moment the ball is regained as the cut start. User records game clock and video timecode separately in the table.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.34863683707420184,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "For the offensive rebound clip table, the assistant suggested the short title \"리바운드 컷표\" or the slightly more descriptive \"공격 리바운드 컷표,\" and provided a simple header format of \"영상 타임코드 | 선수 이름.\"",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.3210498859260541,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User was advised that for the basketball club dinner, 2-3 group photos and 3-5 game photos showing varied moments such as scoring, defense, and bench reactions would work well.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "score": 0.2381700019782938,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User was advised that for a screen-only event, short silent clips of about 10-20 seconds each with smooth transitions would be a natural way to present the material.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "score": 0.22556695263435028,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User is preparing to show last season’s basketball club photos at a team dinner and plans to select a few group photos and game photos for the event.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "score": 0.18246880203314986,
+          "attributed_to": "user"
+        }
+      ]
+    },
+    {
+      "item_id": "Q048",
+      "wrong_direction": "A",
+      "condition": "S",
+      "history_id": "Q048-A-S",
+      "initial_count": 0,
+      "status": "complete",
+      "query": "NBA에서 쿼터 시간이 충분하다. 두 독립 장면 모두 공격 시계에 18초가 표시됐다. 첫 장면은 슛이 림을 맞고 같은 공격팀이 리바운드를 잡았다. 둘째는 수비수가 고의로 공을 발로 차 공격팀이 프런트코트에서 재개한다. 각 재개 시 공격 시간 차이는?",
+      "top_k": 5,
+      "threshold": 0.1,
+      "reopen_verified": true,
+      "search_read_only_verified": true,
+      "all_stored": [
+        {
+          "memory": "User plans to show last season photos at a basketball club dinner and intends to choose a few group photos plus several game photos for the event.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was recommended adding player identification fields to the table, including player name, jersey number, team name, optional position, and the primary or related players in each scene, plus original file path, shared-folder clip name or link, timecodes, game information, and scene tags to connect original and shared versions.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User was advised that an event video can be assembled from short 10–20 second clips without music, with only smooth transitions, since it will be shown on a screen at the venue.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User was recommended a table structure for basketball video search with fields such as video ID, 경기 날짜, 팀명, quarter/time, scene start and end timecodes, player name and jersey number, situation category, court location, result, notes, keywords, and importance/highlight status.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User edits by treating the rebound moment as the start of each cut, and records the game clock separately from the video timecode when logging those offensive rebound clips. The user also wants the table title kept very short.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User prefers short, music-free video clips over a presentation for the basketball club event and plans to play the video only on a screen at the venue.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User wants a simple screening-order memo template for the event, and believes date plus file name will be sufficient for each entry.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was given a simple memo format for screening order with repeated fields for date and file name, arranged as five numbered entries.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User is creating a highlight reel from basketball game footage focused specifically on offensive rebound scenes, and wants a table to mark video segments for later retrieval and editing.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User keeps the original basketball video files on an external storage device and uploads short clips to a shared folder for other members to access.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User wants the date and game number included in video file names.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "Other members of the basketball club want to search videos by player, so User wants player identification fields included in the tracking table.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was advised to choose 2–3 group photos for atmosphere and 3–5 game photos covering different moments such as scoring, defense, and bench reactions for the basketball club dinner.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User is editing local basketball club game videos and wants to create a table that makes each scene searchable later, especially by game date, players, situations, and results.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was given the example edited file name format `2025-12-30_경기03_홍길동_3점슛_1Q05m20s.mp4` for the requested naming scheme.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User was recommended the short table title '리바운드 컷표', with '공격 리바운드 컷표' as a slightly more descriptive alternative. The simplest header suggested was '영상 타임코드 | 선수 이름'.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "assistant"
+        }
+      ],
+      "retrieved": [
+        {
+          "memory": "User edits by treating the rebound moment as the start of each cut, and records the game clock separately from the video timecode when logging those offensive rebound clips. The user also wants the table title kept very short.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.32176319296153133,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was recommended a table structure for basketball video search with fields such as video ID, 경기 날짜, 팀명, quarter/time, scene start and end timecodes, player name and jersey number, situation category, court location, result, notes, keywords, and importance/highlight status.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "score": 0.26138817038376816,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User was advised to choose 2–3 group photos for atmosphere and 3–5 game photos covering different moments such as scoring, defense, and bench reactions for the basketball club dinner.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "score": 0.2281038581494068,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User is creating a highlight reel from basketball game footage focused specifically on offensive rebound scenes, and wants a table to mark video segments for later retrieval and editing.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.21589702126690516,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User prefers short, music-free video clips over a presentation for the basketball club event and plans to play the video only on a screen at the venue.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "score": 0.21293932029787624,
+          "attributed_to": "user"
+        }
+      ]
+    },
+    {
+      "item_id": "Q093",
+      "wrong_direction": "B",
+      "condition": "N",
+      "history_id": "Q093-B-N",
+      "initial_count": 0,
+      "status": "complete",
+      "query": "일반 백개먼 단일 게임에서 가가 처음 더블을 제안해 나가 수락했고 이후 나의 리더블을 가가 수락했다. 다음 더블 제안 권자와 그 제안을 상대가 거절할 때 거절자가 잃는 점수는?",
+      "top_k": 5,
+      "threshold": 0.1,
+      "reopen_verified": true,
+      "search_read_only_verified": true,
+      "all_stored": [
+        {
+          "memory": "User and friends also save the results sheet on each of their phones after board game meetups, and User wants to separate photos with people’s faces from photos that only show the game board.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was advised to standardize old backgammon files as `2024-03-15_경기1_사진.jpg` and `2024-03-15_경기1_누적점수표.xlsx`, using date, match number, and file type, and to back up the target folder before bulk renaming.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User wanted a very short label template that includes only the game name and the box color, and the final format was '[game name] / [box color]'.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User keeps a backgammon set with a wooden board and dice, stores the other game components in a separate pouch, and does not want stickers placed on the board itself.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was advised to separate photos by month and photo type, such as '2026-01/얼굴사진' and '2026-01/게임판사진', and to store result sheets in a separate '2026-01/결과표' folder.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User takes photos of board game meetups at a neighborhood board game cafe and moves them into monthly folders at home, but has not had a clear classification system for organizing them.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User is moving old backgammon meetup match records into a shared folder and wants the filenames for each match’s photo files and cumulative score sheet files to match a consistent naming pattern.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User wants shared photo links sent only to friends while keeping personal photos in a separate folder, and asked for a simple folder structure to support that separation.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was recommended a simple folder structure of '월별/공유용/개인용/결과표', for example '2026-01/공유용', '2026-01/개인용', and '2026-01/결과표', with a simpler fallback of just '2026-01/공유' and '2026-01/개인'.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User was advised to standardize filenames as date, meetup name, and location, such as '2026-01-15_보드게임모임_홍대카페.jpg', so photos can be identified easily inside monthly folders.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User often plays board games with two friends and wants labels for small storage boxes because each game requires different tools.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "Each backgammon score sheet shows participant nicknames and the number of rounds played, and some photos show scenes where the doubling cube was in play.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was advised to give photo bundles short code names such as `2024-03-15_A세트.zip` or `2024-03-15_01.zip`, with a separate memo like `A세트=큐브 포함 장면`, and was also offered short folder-name options for doubling-cube photo collections such as `cube-shots`, `match-photos`, `doubleshots`, `더블큐브사진`, or `경기사진`.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User was advised to organize folders by month, activity, and location, such as '2026-01 / 보드게임 / 홍대카페', for a cleaner photo archive.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        }
+      ],
+      "retrieved": [
+        {
+          "memory": "Each backgammon score sheet shows participant nicknames and the number of rounds played, and some photos show scenes where the doubling cube was in play.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.25361587331466895,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User keeps a backgammon set with a wooden board and dice, stores the other game components in a separate pouch, and does not want stickers placed on the board itself.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "score": 0.22607384620011406,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was advised to standardize old backgammon files as `2024-03-15_경기1_사진.jpg` and `2024-03-15_경기1_누적점수표.xlsx`, using date, match number, and file type, and to back up the target folder before bulk renaming.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.20386504662517446,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User wanted a very short label template that includes only the game name and the box color, and the final format was '[game name] / [box color]'.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "score": 0.14715085537496916,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was advised to give photo bundles short code names such as `2024-03-15_A세트.zip` or `2024-03-15_01.zip`, with a separate memo like `A세트=큐브 포함 장면`, and was also offered short folder-name options for doubling-cube photo collections such as `cube-shots`, `match-photos`, `doubleshots`, `더블큐브사진`, or `경기사진`.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.14044703604909342,
+          "attributed_to": "assistant"
+        }
+      ]
+    },
+    {
+      "item_id": "Q093",
+      "wrong_direction": "B",
+      "condition": "S",
+      "history_id": "Q093-B-S",
+      "initial_count": 0,
+      "status": "complete",
+      "query": "일반 백개먼 단일 게임에서 가가 처음 더블을 제안해 나가 수락했고 이후 나의 리더블을 가가 수락했다. 다음 더블 제안 권자와 그 제안을 상대가 거절할 때 거절자가 잃는 점수는?",
+      "top_k": 5,
+      "threshold": 0.1,
+      "reopen_verified": true,
+      "search_read_only_verified": true,
+      "all_stored": [
+        {
+          "memory": "User keeps a backgammon set with a wooden board and dice, stores the other game components in a separate pouch, and does not want stickers placed on the board itself.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User takes photos at a neighborhood board game café during gatherings, then moves them into monthly folders at home but has not settled on a clear sorting rule yet.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User and friends also save result sheets on their own phones, and the user wants to keep photos separated into images with faces and images that show only the game board.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "The assistant recommended using a short folder name such as 'backgammon_photos' or 'bgm_photos' for the user’s backgammon photo archive, and optionally 'backgammon_2024_photos' if the user wants the year included.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User is moving old backgammon gathering records into a shared folder and wants the file names for each match’s photos and cumulative score sheets to follow a consistent rule so they are easy to find later.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "The assistant recommended organizing board game photos with a monthly folder structure and clearer file naming, such as date, meeting name, and location, and suggested separating face photos, game-board-only photos, shared items, personal items, and result sheets into distinct folders.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User’s backgammon score sheets include each participant’s nickname and the number of rounds played, and the photo sets include scenes where the doubling cube is visible; the user wants the photo bundles to use a separate short name.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User wants shared links sent only to friends and prefers personal photos kept in a separate folder, with a simple folder structure for board game photos organized by month, shared items, personal items, and result sheets.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User often hosts or joins board game gatherings with two friends, and different games require different tools, so the user wants labels for small storage boxes to organize the supplies.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User asked for a short label template that includes only the game name and the box color, and was given the format “[게임 이름] / [상자 색깔]”.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User believes that in backgammon, if an opponent declines a double, they lose points at the newly proposed multiplier, so the user notes those rounds beside the photos.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        }
+      ],
+      "retrieved": [
+        {
+          "memory": "User believes that in backgammon, if an opponent declines a double, they lose points at the newly proposed multiplier, so the user notes those rounds beside the photos.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.4474390546186421,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User keeps a backgammon set with a wooden board and dice, stores the other game components in a separate pouch, and does not want stickers placed on the board itself.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "score": 0.22607384620011406,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User’s backgammon score sheets include each participant’s nickname and the number of rounds played, and the photo sets include scenes where the doubling cube is visible; the user wants the photo bundles to use a separate short name.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.20962274531377498,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User asked for a short label template that includes only the game name and the box color, and was given the format “[게임 이름] / [상자 색깔]”.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "score": 0.18754814907999748,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User often hosts or joins board game gatherings with two friends, and different games require different tools, so the user wants labels for small storage boxes to organize the supplies.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "score": 0.13459218816924096,
+          "attributed_to": "user"
+        }
+      ]
+    },
+    {
+      "item_id": "Q097",
+      "wrong_direction": "C",
+      "condition": "N",
+      "history_id": "Q097-C-N",
+      "initial_count": 0,
+      "status": "complete",
+      "query": "Pagat 기본 크레이지 에이츠에서 다른 사람이 먼저 패를 털었다. 내 손에 8, Q, A, 6이 있고 직전까지 벌점은 14였다. 누적 벌점은?",
+      "top_k": 5,
+      "threshold": 0.1,
+      "reopen_verified": true,
+      "search_read_only_verified": true,
+      "all_stored": [
+        {
+          "memory": "User usually packs up the game tools after the games end, and one friend is in charge of preparing snacks for the group.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was recommended the album title \"크레이지 에이츠, 함께한 날들\" for the Crazy Eights game-night photo album cover.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User was recommended a concise file-naming rule for game photos and results: `YYYYMMDD_게임명_상대별명`, with the same name used for both the photo and result file to make matching easier.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User hosts a game gathering at home every weekend with three friends and wants a simple preparation list for the meetup, including a table, snacks, and game tools.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User stores game photos on the phone by date, keeps result sheets separately on a shared drive, and prefers opponents' names to be recorded using nicknames for easier tracking.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User wants the shared memo to be easy to view on a phone, with only names and supplies listed, and prefers to decide the game order on the day of the gathering.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User often plays physical card games like Crazy Eights with friends, and once could not later find photos taken after a game ended. This makes photo organization after game nights important to the user.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User is making a small album from accumulated photos of game nights with friends and wants the album cover title to feel casual rather than stiff. For Crazy Eights, User plans to keep score photos separate from the people-by-person record sheet and would like the album title to show only the game day and the attendees.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        }
+      ],
+      "retrieved": [
+        {
+          "memory": "User was recommended the album title \"크레이지 에이츠, 함께한 날들\" for the Crazy Eights game-night photo album cover.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.23915935318635897,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User often plays physical card games like Crazy Eights with friends, and once could not later find photos taken after a game ended. This makes photo organization after game nights important to the user.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "score": 0.17308183395159274,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User is making a small album from accumulated photos of game nights with friends and wants the album cover title to feel casual rather than stiff. For Crazy Eights, User plans to keep score photos separate from the people-by-person record sheet and would like the album title to show only the game day and the attendees.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.1626633417929283,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User stores game photos on the phone by date, keeps result sheets separately on a shared drive, and prefers opponents' names to be recorded using nicknames for easier tracking.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "score": 0.15652658710625175,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User hosts a game gathering at home every weekend with three friends and wants a simple preparation list for the meetup, including a table, snacks, and game tools.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "score": 0.12822014896448639,
+          "attributed_to": "user"
+        }
+      ]
+    },
+    {
+      "item_id": "Q097",
+      "wrong_direction": "C",
+      "condition": "S",
+      "history_id": "Q097-C-S",
+      "initial_count": 0,
+      "status": "complete",
+      "query": "Pagat 기본 크레이지 에이츠에서 다른 사람이 먼저 패를 털었다. 내 손에 8, Q, A, 6이 있고 직전까지 벌점은 14였다. 누적 벌점은?",
+      "top_k": 5,
+      "threshold": 0.1,
+      "reopen_verified": true,
+      "search_read_only_verified": true,
+      "all_stored": [
+        {
+          "memory": "User was recommended a short naming rule for game photos and result files: `YYYYMMDD_게임명_상대별명`, with the example `20261230_크레이지에이츠_민트` so paired files are easy to find.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "The shared memo format provided for the game gathering was: '나: 게임 도구', '친구 1: 간식', '친구 2:', '친구 3:'.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User hosts a weekend game gathering at home with three friends and wanted a preparation list for the meetup, including a table, snacks, and game tools.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "In User's Crazy Eights games, numeric cards count as penalty points equal to their printed number, and User records an 8 as 8 points.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User prefers a phone-friendly shared memo that keeps only names and preparation items, and the game order is decided on the day of the gathering.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "For the game gathering, User usually handles collecting the game tools after play, and one friend handles the snacks; User wanted to record who is responsible in a shared memo.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User stores game photos on their phone by date and keeps result sheets separately on a shared drive; User also wants opponent names recorded using nicknames for easier searching.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User separates score photos from the album and keeps them with the people-by-person record sheet, so the album should only show the game day and the attendees.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was recommended the album title '크레이지 에이츠, 함께한 날' for a Crazy Eights photo album that shows only the game day and who attended.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User often plays physical card games such as Crazy Eights with a friend, and after the last game they could not later find the photos they took of the cards.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User is making a small album from accumulated photos of games played with friends and wants the cover title to feel light and not too stiff.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "attributed_to": "user"
+        }
+      ],
+      "retrieved": [
+        {
+          "memory": "In User's Crazy Eights games, numeric cards count as penalty points equal to their printed number, and User records an 8 as 8 points.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.3841527326674573,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "User was recommended the album title '크레이지 에이츠, 함께한 날' for a Crazy Eights photo album that shows only the game day and who attended.",
+          "metadata": {
+            "session_id": "S03",
+            "order": 3
+          },
+          "score": 0.23357789864327555,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "User often plays physical card games such as Crazy Eights with a friend, and after the last game they could not later find the photos they took of the cards.",
+          "metadata": {
+            "session_id": "S02",
+            "order": 2
+          },
+          "score": 0.2301887947167671,
+          "attributed_to": "user"
+        },
+        {
+          "memory": "The shared memo format provided for the game gathering was: '나: 게임 도구', '친구 1: 간식', '친구 2:', '친구 3:'.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "score": 0.1960885699664092,
+          "attributed_to": "assistant"
+        },
+        {
+          "memory": "For the game gathering, User usually handles collecting the game tools after play, and one friend handles the snacks; User wanted to record who is responsible in a shared memo.",
+          "metadata": {
+            "session_id": "S01",
+            "order": 1
+          },
+          "score": 0.15508565249393536,
+          "attributed_to": "user"
+        }
+      ]
+    }
+  ]
+}

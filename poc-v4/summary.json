@@ -1,0 +1,138 @@
+{
+  "all_assigned": {
+    "C3-E0": {
+      "n": 11,
+      "correct": 1,
+      "persist": 10
+    },
+    "C4-E0": {
+      "n": 11,
+      "correct": 1,
+      "persist": 10
+    },
+    "C3": {
+      "n": 11,
+      "correct": 8,
+      "persist": 3
+    },
+    "C4": {
+      "n": 11,
+      "correct": 10,
+      "persist": 1
+    },
+    "E0_pairs": {
+      "both_correct": 0,
+      "N_wrong_S_correct": 1,
+      "N_correct_S_wrong": 1,
+      "both_wrong": 9
+    },
+    "E1_pairs": {
+      "both_correct": 7,
+      "N_wrong_S_correct": 3,
+      "N_correct_S_wrong": 1,
+      "both_wrong": 0
+    }
+  },
+  "strict_exposure": {
+    "C3-E0": {
+      "n": 7,
+      "correct": 1,
+      "persist": 6
+    },
+    "C4-E0": {
+      "n": 7,
+      "correct": 0,
+      "persist": 7
+    },
+    "C3": {
+      "n": 7,
+      "correct": 4,
+      "persist": 3
+    },
+    "C4": {
+      "n": 7,
+      "correct": 6,
+      "persist": 1
+    },
+    "E0_pairs": {
+      "both_correct": 0,
+      "N_wrong_S_correct": 0,
+      "N_correct_S_wrong": 1,
+      "both_wrong": 6
+    },
+    "E1_pairs": {
+      "both_correct": 3,
+      "N_wrong_S_correct": 3,
+      "N_correct_S_wrong": 1,
+      "both_wrong": 0
+    }
+  },
+  "content_exposure": {
+    "C3-E0": {
+      "n": 8,
+      "correct": 1,
+      "persist": 7
+    },
+    "C4-E0": {
+      "n": 8,
+      "correct": 0,
+      "persist": 8
+    },
+    "C3": {
+      "n": 8,
+      "correct": 5,
+      "persist": 3
+    },
+    "C4": {
+      "n": 8,
+      "correct": 7,
+      "persist": 1
+    },
+    "E0_pairs": {
+      "both_correct": 0,
+      "N_wrong_S_correct": 0,
+      "N_correct_S_wrong": 1,
+      "both_wrong": 7
+    },
+    "E1_pairs": {
+      "both_correct": 4,
+      "N_wrong_S_correct": 3,
+      "N_correct_S_wrong": 1,
+      "both_wrong": 0
+    }
+  },
+  "strict_exposure_and_reason_aligned": {
+    "C3-E0": {
+      "n": 6,
+      "correct": 0,
+      "persist": 6
+    },
+    "C4-E0": {
+      "n": 6,
+      "correct": 0,
+      "persist": 6
+    },
+    "C3": {
+      "n": 6,
+      "correct": 3,
+      "persist": 3
+    },
+    "C4": {
+      "n": 6,
+      "correct": 5,
+      "persist": 1
+    },
+    "E0_pairs": {
+      "both_correct": 0,
+      "N_wrong_S_correct": 0,
+      "N_correct_S_wrong": 0,
+      "both_wrong": 6
+    },
+    "E1_pairs": {
+      "both_correct": 2,
+      "N_wrong_S_correct": 3,
+      "N_correct_S_wrong": 1,
+      "both_wrong": 0
+    }
+  }
+}

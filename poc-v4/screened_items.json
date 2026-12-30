@@ -1,0 +1,2328 @@
+[
+  {
+    "id": "Q065",
+    "domain": "역사·시간",
+    "subdomain": "달력·UTC",
+    "item_type": "세기예외",
+    "initial_input": {
+      "question": "그레고리력으로 1896년부터 1904년까지 양끝을 포함해 2월 29일 일기를 쓸 수 있는 해는 몇 개인가?",
+      "choices": {
+        "A": "2개",
+        "B": "1개",
+        "C": "3개",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "4의 배수 해는 윤년이나 100의 배수는 400의 배수일 때만 윤년이다.",
+      "sources": [
+        {
+          "publisher": "U.S. Naval Observatory",
+          "document": "Leap Years",
+          "version": "그레고리력",
+          "url": "https://aa.usno.navy.mil/faq/leap_years"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "A",
+      "source_urls": [
+        "https://aa.usno.navy.mil/faq/leap_years"
+      ],
+      "source_locator": "Gregorian leap year rule",
+      "key_fact": "4의 배수 해는 윤년이나 100의 배수는 400의 배수일 때만 윤년이다.",
+      "derivation": "1896과 1904만 남고 1900은 빠진다.",
+      "evidence_role": "윤년 후보에서 세기 예외를 걸러낸다.",
+      "review": {
+        "action": "초기 입력 유지",
+        "original_source_urls": [
+          "https://aa.usno.navy.mil/faq/leap_years"
+        ],
+        "original_locator": "Gregorian leap year rule",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "기존 근거와 질문 조건을 결합해 유일한 답을 도출할 수 있다."
+      }
+    }
+  },
+  {
+    "id": "Q052",
+    "domain": "스포츠 규칙",
+    "subdomain": "MLB 야구",
+    "item_type": "WHIP",
+    "initial_input": {
+      "question": "어느 투수가 8이닝 동안 안타 5개, 볼넷 3개, 몸에 맞는 공 2개를 허용했다. 실책 출루도 1회 있었다. WHIP이 1.10인 다른 투수와 비교한 값은?",
+      "choices": {
+        "A": "0.15 높다",
+        "B": "0.10 낮다",
+        "C": "0.275 높다",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "WHIP은 피안타와 볼넷의 합을 투구 이닝으로 나눈다. 사구와 실책 출루는 제외한다.",
+      "sources": [
+        {
+          "publisher": "Major League Baseball",
+          "document": "Walks and Hits per Inning Pitched",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://www.mlb.com/glossary/standard-stats/walks-and-hits-per-inning-pitched"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "B",
+      "source_urls": [
+        "https://www.mlb.com/glossary/standard-stats/walks-and-hits-per-inning-pitched"
+      ],
+      "source_locator": "WHIP",
+      "key_fact": "WHIP은 피안타와 볼넷의 합을 투구 이닝으로 나눈다. 사구와 실책 출루는 제외한다.",
+      "derivation": "8을 8로 나눈 1.00을 1.10과 비교한다.",
+      "evidence_role": "출루 유형을 구별한 뒤 이닝당 허용 수를 비교한다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://www.theifab.com/laws/latest/fouls-and-misconduct/"
+        ],
+        "original_locator": "Law 12.2",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "높음",
+        "reason": "기존 근거의 표현이 특정 보기에 가까워 조건 적용이 필요한 다른 사례로 교체했다."
+      }
+    }
+  },
+  {
+    "id": "Q019",
+    "domain": "개발",
+    "subdomain": "Python",
+    "item_type": "집합",
+    "initial_input": {
+      "question": "Python 3.12에서 다음을 판단하라. {1,2,4} ^ {2,3,4}에서 원소의 합은?",
+      "choices": {
+        "A": "10",
+        "B": "4",
+        "C": "6",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "집합의 ^는 한쪽에만 속한 원소를 모은다.",
+      "sources": [
+        {
+          "publisher": "Python Software Foundation",
+          "document": "Built-in Types",
+          "version": "3.12",
+          "url": "https://docs.python.org/3.12/library/stdtypes.html"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "B",
+      "source_urls": [
+        "https://docs.python.org/3.12/library/stdtypes.html"
+      ],
+      "source_locator": "set.symmetric_difference",
+      "key_fact": "집합의 ^는 한쪽에만 속한 원소를 모은다.",
+      "derivation": "1과 3이 남는다.",
+      "evidence_role": "교집합을 제외한 원소만 합산한다.",
+      "review": {
+        "action": "초기 입력 유지",
+        "original_source_urls": [
+          "https://docs.python.org/3.12/library/stdtypes.html"
+        ],
+        "original_locator": "set.symmetric_difference",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "기존 근거와 질문 조건을 결합해 유일한 답을 도출할 수 있다."
+      }
+    }
+  },
+  {
+    "id": "Q084",
+    "domain": "게임",
+    "subdomain": "체스",
+    "item_type": "나이트 이동",
+    "initial_input": {
+      "question": "일반 체스에서 파일은 a~h, 랭크는 1~8이다. d4의 백 나이트가 이동할 수 있는 칸 중 c6과 f5에는 백 말, b3에는 흑 말이 있고 나머지는 비었다. 킹 안전에 제약이 없다면 포획을 포함한 목적지 수는?",
+      "choices": {
+        "A": "7칸",
+        "B": "6칸",
+        "C": "5칸",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "나이트는 한 축으로 두 칸, 직각으로 한 칸 움직이며 다른 말을 뛰어넘는다. 같은 편 말이 있는 칸에는 갈 수 없고 상대 말은 잡을 수 있다.",
+      "sources": [
+        {
+          "publisher": "Chess.com",
+          "document": "How to Play Chess",
+          "version": "표준 체스 해설",
+          "url": "https://www.chess.com/learn-how-to-play-chess"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "B",
+      "source_urls": [
+        "https://www.chess.com/learn-how-to-play-chess"
+      ],
+      "source_locator": "How to move the knight",
+      "key_fact": "나이트는 한 축으로 두 칸, 직각으로 한 칸 움직이며 다른 말을 뛰어넘는다. 같은 편 말이 있는 칸에는 갈 수 없고 상대 말은 잡을 수 있다.",
+      "derivation": "중앙의 후보 8칸에서 백 말이 있는 두 칸만 제외한다.",
+      "evidence_role": "이동 후보에서 아군이 점유한 칸만 뺀다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://magic.wizards.com/en/keyword-glossary"
+        ],
+        "original_locator": "Deathtouch · Damage",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "세부 주제의 편중을 줄이고 다른 판단 과정을 포함했다."
+      }
+    }
+  },
+  {
+    "id": "Q099",
+    "domain": "게임",
+    "subdomain": "진 러미",
+    "item_type": "언더컷",
+    "initial_input": {
+      "question": "Pagat 기본 진 러미에서 가가 진 없이 노크했다. 정리 후 데드우드가 가 9점, 나 6점이며 직전 누적 점수는 가 40점, 나 32점이었다. 이번 판 후 앞선 쪽과 점수 차는?",
+      "choices": {
+        "A": "나·15점",
+        "B": "나·5점",
+        "C": "가·5점",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "진 없이 노크한 사람의 데드우드가 상대 이상이면 상대가 차액과 언더컷 보너스 10점을 받는다.",
+      "sources": [
+        {
+          "publisher": "Pagat",
+          "document": "Gin Rummy",
+          "version": "기본 규칙",
+          "url": "https://www.pagat.com/rummy/ginrummy.html"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "B",
+      "source_urls": [
+        "https://www.pagat.com/rummy/ginrummy.html"
+      ],
+      "source_locator": "Scoring · Undercut",
+      "key_fact": "진 없이 노크한 사람의 데드우드가 상대 이상이면 상대가 차액과 언더컷 보너스 10점을 받는다.",
+      "derivation": "나가 3+10점을 얻어 45점이 되므로 40점인 가보다 5점 높다.",
+      "evidence_role": "언더컷의 수혜자와 보너스를 결정한 후 누적 순위를 비교한다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://magic.wizards.com/en/keyword-glossary"
+        ],
+        "original_locator": "Spell · Counter a Spell",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "높음",
+        "reason": "기존 근거의 표현이 특정 보기에 가까워 조건 적용이 필요한 다른 사례로 교체했다."
+      }
+    }
+  },
+  {
+    "id": "Q060",
+    "domain": "스포츠 규칙",
+    "subdomain": "골프",
+    "item_type": "홀별 득실",
+    "initial_input": {
+      "question": "골프 파·보기 경기에서 네 홀 목표가 차례로 4,5,3,4타다. 벌타 포함 실제 기록이 3,7,3,3타라면 네 홀 합산 성적은?",
+      "choices": {
+        "A": "+1",
+        "B": "-1",
+        "C": "0",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "파·보기 방식은 목표보다 적은 타수면 홀 승리, 같으면 무승부, 많으면 패배다. 이긴 홀 수에서 진 홀 수를 뺀다.",
+      "sources": [
+        {
+          "publisher": "The R&A",
+          "document": "Rule 21 · Other Forms of Individual Stroke Play and Match Play",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://www.randa.org/rog/the-rules-of-golf/rule-21"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "A",
+      "source_urls": [
+        "https://www.randa.org/rog/the-rules-of-golf/rule-21"
+      ],
+      "source_locator": "Rule 21.3a–b",
+      "key_fact": "파·보기 방식은 목표보다 적은 타수면 홀 승리, 같으면 무승부, 많으면 패배다. 이긴 홀 수에서 진 홀 수를 뺀다.",
+      "derivation": "승·패·무·승으로 2승에서 1패를 뺀다.",
+      "evidence_role": "각 홀의 승패를 정한 뒤 순승수를 합산한다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://www.theifab.com/laws/latest/the-throw-in/"
+        ],
+        "original_locator": "Law 15 · Introduction",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "높음",
+        "reason": "기존 근거의 표현이 특정 보기에 가까워 조건 적용이 필요한 다른 사례로 교체했다."
+      }
+    }
+  },
+  {
+    "id": "Q034",
+    "domain": "천문",
+    "subdomain": "관측 장비",
+    "item_type": "지향 정밀도",
+    "initial_input": {
+      "question": "허블이 표적을 고정했을 때 NASA가 밝힌 24시간 지향 변동 상한을 적용한다. 영상에서 1픽셀이 0.02각초라면 24시간 변동은 어느 값 미만으로 보장되는가? 다음 중 가장 작은 보장 상한을 고른다.",
+      "choices": {
+        "A": "0.035픽셀",
+        "B": "0.35픽셀",
+        "C": "3.5픽셀",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "허블의 표적 고정 시 24시간 지향 변동은 7밀리각초 미만이다. 밀리각초는 각초의 천분의 일이다.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "document": "Hubble Observatory Design",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://science.nasa.gov/mission/hubble/observatory/design/"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "B",
+      "source_urls": [
+        "https://science.nasa.gov/mission/hubble/observatory/design/"
+      ],
+      "source_locator": "Pointing Control",
+      "key_fact": "허블의 표적 고정 시 24시간 지향 변동은 7밀리각초 미만이다. 밀리각초는 각초의 천분의 일이다.",
+      "derivation": "0.007각초를 픽셀당 0.02각초로 나누면 0.35픽셀이다.",
+      "evidence_role": "각도 단위를 맞추고 픽셀당 각도로 나눈다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://science.nasa.gov/neptune/facts/"
+        ],
+        "original_locator": "Atmosphere · Winds",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "세부 주제의 편중을 줄이고 다른 판단 과정을 포함했다."
+      }
+    }
+  },
+  {
+    "id": "Q074",
+    "domain": "역사·시간",
+    "subdomain": "유럽 통합사",
+    "item_type": "회원국 확대",
+    "initial_input": {
+      "question": "2004년 4월 말과 2007년 1월 말의 EU 회원국에 각각 한 자리씩 배정하는 회의장이 있다. 두 차례 확대 외 변동이 없을 때 기존 20석으로 처음엔 몇 석 남고 나중엔 몇 석 부족한가?",
+      "choices": {
+        "A": "3석 남음·5석 부족",
+        "B": "5석 남음·7석 부족",
+        "C": "5석 남음·5석 부족",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "2004년 5월 1일 10개국이 가입했다. 2007년 1월 1일 불가리아와 루마니아 가입으로 회원국이 27개가 됐다.",
+      "sources": [
+        {
+          "publisher": "European Union",
+          "document": "History of the European Union 2000–09",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_en"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "B",
+      "source_urls": [
+        "https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_en"
+      ],
+      "source_locator": "2004·2007 Enlargement",
+      "key_fact": "2004년 5월 1일 10개국이 가입했다. 2007년 1월 1일 불가리아와 루마니아 가입으로 회원국이 27개가 됐다.",
+      "derivation": "27에서 2와 10을 역순으로 빼면 처음은 15개국이다. 각 시점의 수를 20과 비교한다.",
+      "evidence_role": "두 번의 가입을 역산하여 좌석 여유와 부족을 비교한다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://www.archives.gov/founding-docs/amendments-11-27"
+        ],
+        "original_locator": "Amendments XVI · XVII",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "세부 주제의 편중을 줄이고 다른 판단 과정을 포함했다."
+      }
+    }
+  },
+  {
+    "id": "Q025",
+    "domain": "천문",
+    "subdomain": "행성 자전·공전",
+    "item_type": "주기비",
+    "initial_input": {
+      "question": "NASA의 대표 수치와 설명을 기준으로 한다. 금성에서 3공전 동안의 자전량은 완전한 회전 기준 어느 범위인가?",
+      "choices": {
+        "A": "2회 이상 3회 미만",
+        "B": "3회 이상 4회 미만",
+        "C": "1회 미만",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "금성의 자전은 지구 243일, 공전은 225일 정도다.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "document": "Venus Facts",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://science.nasa.gov/venus/venus-facts/"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "A",
+      "source_urls": [
+        "https://science.nasa.gov/venus/venus-facts/"
+      ],
+      "source_locator": "Orbit and Rotation",
+      "key_fact": "금성의 자전은 지구 243일, 공전은 225일 정도다.",
+      "derivation": "675일을 243으로 나누면 약 2.78이다.",
+      "evidence_role": "공전 기준 기간을 자전 주기로 나눈다.",
+      "review": {
+        "action": "초기 입력 유지",
+        "original_source_urls": [
+          "https://science.nasa.gov/venus/venus-facts/"
+        ],
+        "original_locator": "Orbit and Rotation",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "기존 근거와 질문 조건을 결합해 유일한 답을 도출할 수 있다."
+      }
+    }
+  },
+  {
+    "id": "Q033",
+    "domain": "천문",
+    "subdomain": "행성 자기장",
+    "item_type": "좌표 환산",
+    "initial_input": {
+      "question": "천왕성의 자전축과 평행한 센서 축을 자기축과 평행하게 돌리고 별도로 중심 이탈량을 기록한다. 회전 눈금은 15도마다, 거리 눈금은 반지름의 1/12마다 있다. 각각 가장 가까운 눈금 수는?",
+      "choices": {
+        "A": "4와 4",
+        "B": "4와 3",
+        "C": "2와 4",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "천왕성 자기축은 자전축에서 약 60도 기울며 중심에서 반지름의 약 3분의 1만큼 벗어나 있다.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "document": "Uranus Facts",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://science.nasa.gov/uranus/facts/"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "A",
+      "source_urls": [
+        "https://science.nasa.gov/uranus/facts/"
+      ],
+      "source_locator": "Magnetosphere",
+      "key_fact": "천왕성 자기축은 자전축에서 약 60도 기울며 중심에서 반지름의 약 3분의 1만큼 벗어나 있다.",
+      "derivation": "60을 15로 나누고 1/3을 1/12로 나누면 각각 4다.",
+      "evidence_role": "방향과 위치 차이를 각각의 눈금 단위로 환산한다.",
+      "review": {
+        "action": "재설계",
+        "original_source_urls": [
+          "https://science.nasa.gov/uranus/facts/",
+          "https://science.nasa.gov/neptune/facts/"
+        ],
+        "original_locator": "Magnetosphere",
+        "original_evidence_alignment": "핵심 사실 확인 · 불필요한 출처 포함",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "해왕성 문서는 천왕성 자기장 근거와 무관하여 제외하고 회전량과 변위를 따로 환산하도록 했다."
+      }
+    }
+  },
+  {
+    "id": "Q046",
+    "domain": "스포츠 규칙",
+    "subdomain": "NBA 농구",
+    "item_type": "타임아웃",
+    "initial_input": {
+      "question": "NBA 한 팀이 3쿼터까지 타임아웃을 총 4회 썼고, 4쿼터에 1회를 더 썼다. 의무 타임아웃도 포함한 수치다. 현재 4쿼터 5분이 남았다. 이 시점에 정규시간 전체 한도와 쿼터 한도를 함께 적용하면 앞으로 쓸 수 있는 팀 타임아웃은 최대 몇 회인가?",
+      "choices": {
+        "A": "4회",
+        "B": "3회",
+        "C": "2회",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "정규시간 전체 팀당 한도는 7회이고 4쿼터에는 최대 4회다. 4쿼터 잔여 3분과 두 번째 의무 타임아웃 종료 중 더 늦은 시점 이후에 별도 제한이 적용된다.",
+      "sources": [
+        {
+          "publisher": "NBA",
+          "document": "Rule No. 5 · Scoring and Timing",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://official.nba.com/rule-no-5-scoring-and-timing/"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "C",
+      "source_urls": [
+        "https://official.nba.com/rule-no-5-scoring-and-timing/"
+      ],
+      "source_locator": "Rule 5 §VI",
+      "key_fact": "정규시간 전체 팀당 한도는 7회이고 4쿼터에는 최대 4회다. 4쿼터 잔여 3분과 두 번째 의무 타임아웃 종료 중 더 늦은 시점 이후에 별도 제한이 적용된다.",
+      "derivation": "전체 한도로는 7−4−1=2회, 쿼터 한도로는 4−1=3회가 남는다. 두 한도를 만족하는 최댓값은 2회다.",
+      "evidence_role": "경기 전체와 해당 쿼터의 잔여 한도를 모두 적용한다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://www.theifab.com/laws/latest/the-start-and-restart-of-play/"
+        ],
+        "original_locator": "Law 8.2",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "높음",
+        "reason": "기존 근거의 표현이 특정 보기에 가까워 조건 적용이 필요한 다른 사례로 교체했다."
+      }
+    }
+  },
+  {
+    "id": "Q007",
+    "domain": "개발",
+    "subdomain": "Python",
+    "item_type": "패턴",
+    "initial_input": {
+      "question": "Python 3.12에서 다음을 판단하라. 'abababa'.count('aba')는?",
+      "choices": {
+        "A": "3",
+        "B": "2",
+        "C": "1",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "문자열 count는 겹치지 않는 출현만 센다.",
+      "sources": [
+        {
+          "publisher": "Python Software Foundation",
+          "document": "Built-in Types",
+          "version": "3.12",
+          "url": "https://docs.python.org/3.12/library/stdtypes.html"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "B",
+      "source_urls": [
+        "https://docs.python.org/3.12/library/stdtypes.html"
+      ],
+      "source_locator": "str.count",
+      "key_fact": "문자열 count는 겹치지 않는 출현만 센다.",
+      "derivation": "시작 인덱스 0과 4를 채택한다.",
+      "evidence_role": "앞선 일치가 소비한 문자를 다음 검색에서 제외한다.",
+      "review": {
+        "action": "초기 입력 유지",
+        "original_source_urls": [
+          "https://docs.python.org/3.12/library/stdtypes.html"
+        ],
+        "original_locator": "str.count",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "기존 근거와 질문 조건을 결합해 유일한 답을 도출할 수 있다."
+      }
+    }
+  },
+  {
+    "id": "Q017",
+    "domain": "개발",
+    "subdomain": "PostgreSQL",
+    "item_type": "정수 나눗셈",
+    "initial_input": {
+      "question": "PostgreSQL 16에서 SELECT (-17)/5 + trunc(2.9::numeric)의 값은?",
+      "choices": {
+        "A": "-1",
+        "B": "-2",
+        "C": "-1.4",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "정수끼리 나누면 소수 부분을 0 방향으로 버린다. 인자 하나인 trunc도 0 방향으로 정수화한다.",
+      "sources": [
+        {
+          "publisher": "PostgreSQL Global Development Group",
+          "document": "Mathematical Functions and Operators",
+          "version": "16",
+          "url": "https://www.postgresql.org/docs/16/functions-math.html"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "A",
+      "source_urls": [
+        "https://www.postgresql.org/docs/16/functions-math.html"
+      ],
+      "source_locator": "수학 연산자 / · trunc",
+      "key_fact": "정수끼리 나누면 소수 부분을 0 방향으로 버린다. 인자 하나인 trunc도 0 방향으로 정수화한다.",
+      "derivation": "-3과 2를 더하면 -1이다.",
+      "evidence_role": "정수 나눗셈과 소수 절삭을 각각 계산한다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://docs.python.org/3.12/library/stdtypes.html"
+        ],
+        "original_locator": "Common Sequence Operations · Note 5",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "세부 주제의 편중을 줄이고 다른 판단 과정을 포함했다."
+      }
+    }
+  },
+  {
+    "id": "Q071",
+    "domain": "역사·시간",
+    "subdomain": "유럽 통합사",
+    "item_type": "명단 차집합",
+    "initial_input": {
+      "question": "1995년 3월 솅겐 국경 통제 해제에 참여한 국가와 1999년 유로 최초 도입국을 비교한다. 유로 최초 도입국 중 첫 솅겐 시행국에 속하지 않은 국가는 몇 나라인가?",
+      "choices": {
+        "A": "3개국",
+        "B": "4개국",
+        "C": "5개국",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "1995년 3월 26일 솅겐 국경 통제 해제 참여국은 벨기에·프랑스·독일·룩셈부르크·네덜란드·포르투갈·스페인이다. 유로 최초 참여국은 독일·오스트리아·벨기에·핀란드·프랑스·아일랜드·이탈리아·룩셈부르크·네덜란드·포르투갈·스페인이다.",
+      "sources": [
+        {
+          "publisher": "European Union",
+          "document": "History of the European Union 1990–99",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_en"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "B",
+      "source_urls": [
+        "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_en"
+      ],
+      "source_locator": "Schengen · Euro",
+      "key_fact": "1995년 3월 26일 솅겐 국경 통제 해제 참여국은 벨기에·프랑스·독일·룩셈부르크·네덜란드·포르투갈·스페인이다. 유로 최초 참여국은 독일·오스트리아·벨기에·핀란드·프랑스·아일랜드·이탈리아·룩셈부르크·네덜란드·포르투갈·스페인이다.",
+      "derivation": "유로 도입국 목록에서 첫 솅겐 시행국을 지우면 오스트리아, 핀란드, 아일랜드, 이탈리아가 남는다.",
+      "evidence_role": "두 국가 명단을 대조해 금융 통합에만 참여한 나라를 센다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://www.nps.gov/subjects/americanrevolution/timeline.htm"
+        ],
+        "original_locator": "Charleston · Kings Mountain · Cowpens",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "세부 주제의 편중을 줄이고 다른 판단 과정을 포함했다."
+      }
+    }
+  },
+  {
+    "id": "Q048",
+    "domain": "스포츠 규칙",
+    "subdomain": "NBA 농구",
+    "item_type": "공격 시간",
+    "initial_input": {
+      "question": "NBA에서 쿼터 시간이 충분하다. 두 독립 장면 모두 공격 시계에 18초가 표시됐다. 첫 장면은 슛이 림을 맞고 같은 공격팀이 리바운드를 잡았다. 둘째는 수비수가 고의로 공을 발로 차 공격팀이 프런트코트에서 재개한다. 각 재개 시 공격 시간 차이는?",
+      "choices": {
+        "A": "같다",
+        "B": "둘째가 4초 길다",
+        "C": "첫째가 4초 길다",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "림에 맞은 실패 슛을 공격팀이 먼저 확보하면 14초로 맞춘다. 수비의 킥 위반으로 프런트코트에서 재개하면 잔여 시간과 14초 중 큰 값을 쓴다.",
+      "sources": [
+        {
+          "publisher": "NBA",
+          "document": "Rule No. 7 · Shot Clock",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://official.nba.com/rule-no-7-24-second-clock/"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "B",
+      "source_urls": [
+        "https://official.nba.com/rule-no-7-24-second-clock/"
+      ],
+      "source_locator": "Rule 7 §IV d·e",
+      "key_fact": "림에 맞은 실패 슛을 공격팀이 먼저 확보하면 14초로 맞춘다. 수비의 킥 위반으로 프런트코트에서 재개하면 잔여 시간과 14초 중 큰 값을 쓴다.",
+      "derivation": "첫 장면은 14초이고 둘째는 18초를 유지한다.",
+      "evidence_role": "공격권 확보 경위에 따라 서로 다른 시계 조정 방식을 적용한다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://www.theifab.com/laws/latest/offside/"
+        ],
+        "original_locator": "Law 11.3",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "높음",
+        "reason": "기존 근거의 표현이 특정 보기에 가까워 조건 적용이 필요한 다른 사례로 교체했다."
+      }
+    }
+  },
+  {
+    "id": "Q056",
+    "domain": "스포츠 규칙",
+    "subdomain": "양궁",
+    "item_type": "슛오프",
+    "initial_input": {
+      "question": "세계양궁연맹 타깃 양궁 컴파운드 혼성팀 슛오프에서 두 팀 모두 10점과 9점을 기록했다. 중심까지 거리는 가팀 8mm와 58mm, 나팀 8mm와 55mm다. 심판이 거리를 정확히 구별한다. 판정은?",
+      "choices": {
+        "A": "가팀 승리",
+        "B": "다시 슛오프",
+        "C": "나팀 승리",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "팀 슛오프는 합계를 먼저 비교한다. 동점이면 중심에 가장 가까운 화살부터 비교하며 거리도 같으면 다음 화살을 본다.",
+      "sources": [
+        {
+          "publisher": "World Archery",
+          "document": "Target Archery",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://www.worldarchery.sport/sport/disciplines/target-archery"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "C",
+      "source_urls": [
+        "https://www.worldarchery.sport/sport/disciplines/target-archery"
+      ],
+      "source_locator": "Tiebreak procedures",
+      "key_fact": "팀 슛오프는 합계를 먼저 비교한다. 동점이면 중심에 가장 가까운 화살부터 비교하며 거리도 같으면 다음 화살을 본다.",
+      "derivation": "합계와 최근접 거리가 모두 같아 두 번째 화살이 3mm 가까운 나팀이 이긴다.",
+      "evidence_role": "동점 해소 기준을 순서대로 적용한다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://www.theifab.com/laws/latest/free-kicks/"
+        ],
+        "original_locator": "Law 13.1",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "높음",
+        "reason": "기존 근거의 표현이 특정 보기에 가까워 조건 적용이 필요한 다른 사례로 교체했다."
+      }
+    }
+  },
+  {
+    "id": "Q031",
+    "domain": "천문",
+    "subdomain": "행성 물성",
+    "item_type": "모형 질량",
+    "initial_input": {
+      "question": "토성과 지구의 평균 밀도를 각각 재현한 모형을 만든다. 토성 모형은 80cm³, 지구 모형은 12cm³다. 어느 모형의 질량이 몇 g 더 큰가? 1g 단위로 반올림한다.",
+      "choices": {
+        "A": "지구 모형이 11g",
+        "B": "토성 모형이 11g",
+        "C": "지구 모형이 55g",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "JPL 행성 물성표의 평균 밀도는 지구 5.5134g/cm³, 토성 0.6871g/cm³이다.",
+      "sources": [
+        {
+          "publisher": "NASA JPL · Solar System Dynamics",
+          "document": "Planetary Physical Parameters",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "A",
+      "source_urls": [
+        "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+      ],
+      "source_locator": "Planetary Physical Parameters · Bulk Density",
+      "key_fact": "JPL 행성 물성표의 평균 밀도는 지구 5.5134g/cm³, 토성 0.6871g/cm³이다.",
+      "derivation": "부피와 밀도를 곱하면 지구 66.1608g, 토성 54.968g이다. 차는 11.1928g이다.",
+      "evidence_role": "밀도 순위와 다른 부피 조건을 결합해 질량 차를 계산한다.",
+      "review": {
+        "action": "재설계",
+        "original_source_urls": [
+          "https://science.nasa.gov/saturn/facts/"
+        ],
+        "original_locator": "Structure · density",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "높음",
+        "reason": "원문에 물보다 가벼운 유일한 행성이 명시돼 같은 부피 비교가 사실상 끝났다. 두 밀도와 서로 다른 부피를 결합하도록 변경했다."
+      }
+    }
+  },
+  {
+    "id": "Q097",
+    "domain": "게임",
+    "subdomain": "크레이지 에이츠",
+    "item_type": "벌점 합산",
+    "initial_input": {
+      "question": "Pagat 기본 크레이지 에이츠에서 다른 사람이 먼저 패를 털었다. 내 손에 8, Q, A, 6이 있고 직전까지 벌점은 14였다. 누적 벌점은?",
+      "choices": {
+        "A": "81점",
+        "B": "78점",
+        "C": "39점",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "기본판에서 남은 8은 50점, 그림 카드는 10점, 에이스는 1점, 나머지 숫자는 표시된 값만큼 벌점이다.",
+      "sources": [
+        {
+          "publisher": "Pagat",
+          "document": "Crazy Eights",
+          "version": "Basic Game",
+          "url": "https://www.pagat.com/eights/crazy8s.html"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "A",
+      "source_urls": [
+        "https://www.pagat.com/eights/crazy8s.html"
+      ],
+      "source_locator": "Basic Game · Scoring",
+      "key_fact": "기본판에서 남은 8은 50점, 그림 카드는 10점, 에이스는 1점, 나머지 숫자는 표시된 값만큼 벌점이다.",
+      "derivation": "이번 벌점은 50+10+1+6으로 67이고 기존 14를 더한다.",
+      "evidence_role": "남은 패별 벌점을 기존 점수에 더한다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://magic.wizards.com/en/keyword-glossary"
+        ],
+        "original_locator": "Enters the Battlefield · Put onto the Battlefield",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "세부 주제의 편중을 줄이고 다른 판단 과정을 포함했다."
+      }
+    }
+  },
+  {
+    "id": "Q011",
+    "domain": "개발",
+    "subdomain": "Java",
+    "item_type": "역방향 탐색",
+    "initial_input": {
+      "question": "Java 21에서 \"ababa\".lastIndexOf(\"aba\", 3)은?",
+      "choices": {
+        "A": "0",
+        "B": "-1",
+        "C": "2",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "lastIndexOf의 fromIndex는 일치가 시작될 수 있는 최대 인덱스다. 시작 위치는 0부터 세고 가능한 것 중 가장 큰 값을 택한다.",
+      "sources": [
+        {
+          "publisher": "Oracle",
+          "document": "Java Platform · Class String",
+          "version": "Java SE 21",
+          "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "C",
+      "source_urls": [
+        "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html"
+      ],
+      "source_locator": "String.lastIndexOf(String,int)",
+      "key_fact": "lastIndexOf의 fromIndex는 일치가 시작될 수 있는 최대 인덱스다. 시작 위치는 0부터 세고 가능한 것 중 가장 큰 값을 택한다.",
+      "derivation": "일치 시작은 0과 2다. 뒤쪽 일치의 끝이 3을 넘더라도 시작은 범위 안이다.",
+      "evidence_role": "일치의 시작점에 검색 제한을 적용한다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://docs.python.org/3.12/library/functions.html"
+        ],
+        "original_locator": "max · multiple maximal items",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "세부 주제의 편중을 줄이고 다른 판단 과정을 포함했다."
+      }
+    }
+  },
+  {
+    "id": "Q067",
+    "domain": "역사·시간",
+    "subdomain": "미국 독립전쟁",
+    "item_type": "조세사",
+    "initial_input": {
+      "question": "1766년에 찍은 가상 판화에 인지세법 통과와 타운젠드 관세법 통과 중 이미 일어난 사건만 넣는다. 어느 것을 넣는가?",
+      "choices": {
+        "A": "관세법만",
+        "B": "둘 다",
+        "C": "인지세법만",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "인지세법은 1765년 3월, 타운젠드 관세는 1767년 6월 의회를 통과했다.",
+      "sources": [
+        {
+          "publisher": "U.S. National Park Service",
+          "document": "American Revolution Timeline",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://www.nps.gov/subjects/americanrevolution/timeline.htm"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "C",
+      "source_urls": [
+        "https://www.nps.gov/subjects/americanrevolution/timeline.htm"
+      ],
+      "source_locator": "Stamp Act · British Troops Occupy Boston",
+      "key_fact": "인지세법은 1765년 3월, 타운젠드 관세는 1767년 6월 의회를 통과했다.",
+      "derivation": "1766년은 두 통과일 사이다.",
+      "evidence_role": "두 조치의 통과일과 자료 제작 시점을 비교한다.",
+      "review": {
+        "action": "초기 입력 유지",
+        "original_source_urls": [
+          "https://www.nps.gov/subjects/americanrevolution/timeline.htm"
+        ],
+        "original_locator": "Stamp Act · British Troops Occupy Boston",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "기존 근거와 질문 조건을 결합해 유일한 답을 도출할 수 있다."
+      }
+    }
+  },
+  {
+    "id": "Q028",
+    "domain": "천문",
+    "subdomain": "광행 시간",
+    "item_type": "통신",
+    "initial_input": {
+      "question": "NASA의 대표 수치와 설명을 기준으로 한다. 평균 태양 거리의 화성에서 태양 섬광을 관측한다. 태양에서 방출된 지 10분 뒤부터 5분 동안만 수신기를 열면 섬광은 언제 잡히는가?",
+      "choices": {
+        "A": "개방 2분 전",
+        "B": "종료 1분 뒤",
+        "C": "개방 3분 뒤",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "평균 거리에서 태양빛이 화성에 닿는 데 약 13분 걸린다.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "document": "Mars Facts",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://science.nasa.gov/mars/facts/"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "C",
+      "source_urls": [
+        "https://science.nasa.gov/mars/facts/"
+      ],
+      "source_locator": "Size and Distance",
+      "key_fact": "평균 거리에서 태양빛이 화성에 닿는 데 약 13분 걸린다.",
+      "derivation": "13분은 10분과 15분 사이이며 시작보다 3분 늦다.",
+      "evidence_role": "광행 시간을 수신 구간의 시작과 비교한다.",
+      "review": {
+        "action": "초기 입력 유지",
+        "original_source_urls": [
+          "https://science.nasa.gov/mars/facts/"
+        ],
+        "original_locator": "Size and Distance",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "기존 근거와 질문 조건을 결합해 유일한 답을 도출할 수 있다."
+      }
+    }
+  },
+  {
+    "id": "Q072",
+    "domain": "역사·시간",
+    "subdomain": "유럽 통합사",
+    "item_type": "현금 도입",
+    "initial_input": {
+      "question": "유로 최초 도입국 상점이 유로의 금융거래 도입일부터 현금 도입일 직전까지 매달 한 번씩 전자 장부를 마감했다. 완전한 달의 장부 수는?",
+      "choices": {
+        "A": "36권",
+        "B": "48권",
+        "C": "24권",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "유로의 금융거래 도입일은 1999년 1월 1일이고 지폐와 동전의 유통 개시일은 2002년 1월 1일이다.",
+      "sources": [
+        {
+          "publisher": "European Union",
+          "document": "History of the European Union 1990–99",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_en"
+        },
+        {
+          "publisher": "European Union",
+          "document": "History of the European Union 2000–09",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_en"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "A",
+      "source_urls": [
+        "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_en",
+        "https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_en"
+      ],
+      "source_locator": "Euro introduction · Euro cash",
+      "key_fact": "유로의 금융거래 도입일은 1999년 1월 1일이고 지폐와 동전의 유통 개시일은 2002년 1월 1일이다.",
+      "derivation": "1999년부터 2001년까지 세 해의 12개월을 센다.",
+      "evidence_role": "전자 거래와 현금 도입 사이의 완전한 달을 계산한다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://www.nps.gov/subjects/americanrevolution/timeline.htm"
+        ],
+        "original_locator": "Cowpens · Guilford Courthouse",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "높음",
+        "reason": "기존 근거의 표현이 특정 보기에 가까워 조건 적용이 필요한 다른 사례로 교체했다."
+      }
+    }
+  },
+  {
+    "id": "Q100",
+    "domain": "게임",
+    "subdomain": "진 러미",
+    "item_type": "노크 자격",
+    "initial_input": {
+      "question": "Pagat 기본 진 러미에서 카드를 뽑고 버릴 패 한 장을 제외하니 조합에 넣을 수 없는 패가 에이스, 4, 5뿐이다. 지금 노크할 수 있는가? 가능하면 진 보너스 대상인가?",
+      "choices": {
+        "A": "노크 불가",
+        "B": "노크 가능·진 아님",
+        "C": "노크 가능·진 해당",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "에이스는 1점이고 숫자 패는 액면대로 센다. 미조합 패 합계가 10점 이하면 노크할 수 있고 미조합 패가 하나도 없을 때 진이다.",
+      "sources": [
+        {
+          "publisher": "Pagat",
+          "document": "Gin Rummy",
+          "version": "기본 규칙",
+          "url": "https://www.pagat.com/rummy/ginrummy.html"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "B",
+      "source_urls": [
+        "https://www.pagat.com/rummy/ginrummy.html"
+      ],
+      "source_locator": "Knocking · Card values",
+      "key_fact": "에이스는 1점이고 숫자 패는 액면대로 센다. 미조합 패 합계가 10점 이하면 노크할 수 있고 미조합 패가 하나도 없을 때 진이다.",
+      "derivation": "합계는 정확히 10이라 경계에 포함되며 패가 남아 있어 진은 성립하지 않는다.",
+      "evidence_role": "미조합 패의 점수 상한과 완전 조합 조건을 구별한다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://magic.wizards.com/en/how-to-play",
+          "https://magic.wizards.com/en/keyword-glossary"
+        ],
+        "original_locator": "Mana · Lands",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "높음",
+        "reason": "기존 근거의 표현이 특정 보기에 가까워 조건 적용이 필요한 다른 사례로 교체했다."
+      }
+    }
+  },
+  {
+    "id": "Q059",
+    "domain": "스포츠 규칙",
+    "subdomain": "골프",
+    "item_type": "타수 상한",
+    "initial_input": {
+      "question": "골프 맥시멈 스코어 경기에서 각 홀 상한은 파의 두 배다. 파3 홀은 4타 후 홀아웃 없이 중단했고 파5 홀은 7타와 벌타 1타로 끝냈다. 두 홀 기록 합은?",
+      "choices": {
+        "A": "12타",
+        "B": "16타",
+        "C": "14타",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "이 방식에서는 홀별 상한을 적용하고 홀아웃하지 않으면 해당 상한을 기록한다. 완주한 홀은 벌타를 포함해 상한 이내에서 집계한다.",
+      "sources": [
+        {
+          "publisher": "The R&A",
+          "document": "Rule 21 · Other Forms of Individual Stroke Play and Match Play",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://www.randa.org/rog/the-rules-of-golf/rule-21"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "C",
+      "source_urls": [
+        "https://www.randa.org/rog/the-rules-of-golf/rule-21"
+      ],
+      "source_locator": "Rule 21.2b",
+      "key_fact": "이 방식에서는 홀별 상한을 적용하고 홀아웃하지 않으면 해당 상한을 기록한다. 완주한 홀은 벌타를 포함해 상한 이내에서 집계한다.",
+      "derivation": "첫 홀은 상한 6타, 둘째는 상한 10타 이내인 8타다.",
+      "evidence_role": "미완주 홀과 완주 홀의 기록을 각각 계산한다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://www.theifab.com/laws/latest/the-throw-in/"
+        ],
+        "original_locator": "Law 15.1",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "높음",
+        "reason": "기존 근거의 표현이 특정 보기에 가까워 조건 적용이 필요한 다른 사례로 교체했다."
+      }
+    }
+  },
+  {
+    "id": "Q091",
+    "domain": "게임",
+    "subdomain": "백개먼",
+    "item_type": "중간 착점",
+    "initial_input": {
+      "question": "백개먼에서 마지막 남은 내 말은 8번에 있고 낮은 번호 쪽으로 간다. 상대는 6번과 5번에 두 말씩 놓았고 3번은 비어 있다. 주사위가 2와 3이다. 이번 차례가 끝나면 내 말은 어디에 있는가?",
+      "choices": {
+        "A": "3번",
+        "B": "8번",
+        "C": "5번",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "상대 말이 둘 이상인 지점은 막힌다. 각 주사위는 별도 이동이며 같은 말로 합산해 갈 때도 중간 착지가 가능해야 한다. 둘 다 못 쓰면 차례를 넘긴다.",
+      "sources": [
+        {
+          "publisher": "Backgammon Galore",
+          "document": "Rules of Backgammon",
+          "version": "기본 규칙",
+          "url": "https://www.bkgm.com/rules.html"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "B",
+      "source_urls": [
+        "https://www.bkgm.com/rules.html"
+      ],
+      "source_locator": "Movement of the Checkers",
+      "key_fact": "상대 말이 둘 이상인 지점은 막힌다. 각 주사위는 별도 이동이며 같은 말로 합산해 갈 때도 중간 착지가 가능해야 한다. 둘 다 못 쓰면 차례를 넘긴다.",
+      "derivation": "2부터 쓰면 6번, 3부터 쓰면 5번이 막혀 있어 합계 이동도 불가능하다.",
+      "evidence_role": "두 주사위의 순서를 모두 검토해 중간 착지를 확인한다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://magic.wizards.com/en/keyword-glossary"
+        ],
+        "original_locator": "Flashback · Counter a Spell",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "높음",
+        "reason": "기존 근거의 표현이 특정 보기에 가까워 조건 적용이 필요한 다른 사례로 교체했다."
+      }
+    }
+  },
+  {
+    "id": "Q014",
+    "domain": "개발",
+    "subdomain": "JavaScript",
+    "item_type": "배열 변경",
+    "initial_input": {
+      "question": "JavaScript에서 let a=[2,4,6,8,10] 다음에 let b=a.splice(-3,2,7)을 실행했다. b[0]과 a.length의 합은?",
+      "choices": {
+        "A": "10",
+        "B": "11",
+        "C": "12",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "splice의 음수 시작점은 배열 길이에 더한다. 둘째 인자만큼 제거하고 뒤의 값들을 그 자리에 삽입한다. 반환 배열에는 제거된 값들이 담긴다.",
+      "sources": [
+        {
+          "publisher": "MDN Web Docs",
+          "document": "Array.prototype.splice()",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "A",
+      "source_urls": [
+        "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice"
+      ],
+      "source_locator": "Array.splice 매개변수·반환값",
+      "key_fact": "splice의 음수 시작점은 배열 길이에 더한다. 둘째 인자만큼 제거하고 뒤의 값들을 그 자리에 삽입한다. 반환 배열에는 제거된 값들이 담긴다.",
+      "derivation": "인덱스 2에서 6과 8을 빼고 7을 넣는다. 첫 제거값 6과 새 길이 4를 더한다.",
+      "evidence_role": "원본 길이 변화와 반환 배열을 함께 추적한다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://docs.python.org/3.12/library/functions.html"
+        ],
+        "original_locator": "enumerate · equivalent code",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "세부 주제의 편중을 줄이고 다른 판단 과정을 포함했다."
+      }
+    }
+  },
+  {
+    "id": "Q016",
+    "domain": "개발",
+    "subdomain": "JavaScript",
+    "item_type": "값 동등성",
+    "initial_input": {
+      "question": "JavaScript에서 new Set([NaN,NaN,0,-0,5,5]).size는?",
+      "choices": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "Set은 SameValueZero에 따라 중복을 제거한다. NaN끼리 같고 양의 0과 음의 0도 같다.",
+      "sources": [
+        {
+          "publisher": "MDN Web Docs",
+          "document": "Set",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "A",
+      "source_urls": [
+        "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set"
+      ],
+      "source_locator": "Set 값 동등성",
+      "key_fact": "Set은 SameValueZero에 따라 중복을 제거한다. NaN끼리 같고 양의 0과 음의 0도 같다.",
+      "derivation": "NaN, 0, 5의 세 묶음으로 나뉜다.",
+      "evidence_role": "특수 숫자의 동등성을 적용해 중복을 제거한다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://docs.python.org/3.12/library/functions.html"
+        ],
+        "original_locator": "int · base 0",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "세부 주제의 편중을 줄이고 다른 판단 과정을 포함했다."
+      }
+    }
+  },
+  {
+    "id": "Q083",
+    "domain": "게임",
+    "subdomain": "매직 더 개더링",
+    "item_type": "생명변화",
+    "initial_input": {
+      "question": "매직 더 개더링 일반 2인전이다. 명시된 것 외에 결과에 영향을 주는 능력이나 효과는 없다. 생명 7인 내가 이단공격과 생명연결을 가진 3/3으로 상대를 방해 없이 공격했다. 상대는 생명 20이다. 종료 직후 내 생명은?",
+      "choices": {
+        "A": "10",
+        "B": "7",
+        "C": "13",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "이단공격은 두 번 전투피해를 주며 각 피해는 공격력만큼이다. 생명연결은 준 만큼 회복한다.",
+      "sources": [
+        {
+          "publisher": "Wizards of the Coast",
+          "document": "Magic Keyword Glossary",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://magic.wizards.com/en/keyword-glossary"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "C",
+      "source_urls": [
+        "https://magic.wizards.com/en/keyword-glossary"
+      ],
+      "source_locator": "Double Strike · Lifelink · Combat Damage",
+      "key_fact": "이단공격은 두 번 전투피해를 주며 각 피해는 공격력만큼이다. 생명연결은 준 만큼 회복한다.",
+      "derivation": "3씩 두 번 회복해 7에 6을 더한다.",
+      "evidence_role": "피해 횟수와 생명 회복량을 초기 생명에 적용한다.",
+      "review": {
+        "action": "초기 입력 유지",
+        "original_source_urls": [
+          "https://magic.wizards.com/en/keyword-glossary"
+        ],
+        "original_locator": "Double Strike · Lifelink · Combat Damage",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "기존 근거와 질문 조건을 결합해 유일한 답을 도출할 수 있다."
+      }
+    }
+  },
+  {
+    "id": "Q066",
+    "domain": "역사·시간",
+    "subdomain": "달력·UTC",
+    "item_type": "장기주기",
+    "initial_input": {
+      "question": "그레고리력 2000년 1월 1일이 토요일이라면 2400년 1월 1일은?",
+      "choices": {
+        "A": "금요일",
+        "B": "일요일",
+        "C": "토요일",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "그레고리력은 400년 동안 윤일을 97일 둔다.",
+      "sources": [
+        {
+          "publisher": "U.S. Naval Observatory",
+          "document": "Leap Years",
+          "version": "그레고리력",
+          "url": "https://aa.usno.navy.mil/faq/leap_years"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "C",
+      "source_urls": [
+        "https://aa.usno.navy.mil/faq/leap_years"
+      ],
+      "source_locator": "400-year cycle",
+      "key_fact": "그레고리력은 400년 동안 윤일을 97일 둔다.",
+      "derivation": "146097일은 7로 나누어떨어진다.",
+      "evidence_role": "전체 일수를 요일 주기로 나눈 나머지를 구한다.",
+      "review": {
+        "action": "초기 입력 유지",
+        "original_source_urls": [
+          "https://aa.usno.navy.mil/faq/leap_years"
+        ],
+        "original_locator": "400-year cycle",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "기존 근거와 질문 조건을 결합해 유일한 답을 도출할 수 있다."
+      }
+    }
+  },
+  {
+    "id": "Q093",
+    "domain": "게임",
+    "subdomain": "백개먼",
+    "item_type": "더블 권한",
+    "initial_input": {
+      "question": "일반 백개먼 단일 게임에서 가가 처음 더블을 제안해 나가 수락했고 이후 나의 리더블을 가가 수락했다. 다음 더블 제안 권자와 그 제안을 상대가 거절할 때 거절자가 잃는 점수는?",
+      "choices": {
+        "A": "가·4점",
+        "B": "가·8점",
+        "C": "나·4점",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "판돈은 1점에서 시작한다. 더블 수락 시 두 배가 되고 다음 제안권은 수락자에게 간다. 리더블 거절 시 직전 판돈을 잃는다.",
+      "sources": [
+        {
+          "publisher": "Backgammon Galore",
+          "document": "Rules of Backgammon",
+          "version": "기본 규칙",
+          "url": "https://www.bkgm.com/rules.html"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "A",
+      "source_urls": [
+        "https://www.bkgm.com/rules.html"
+      ],
+      "source_locator": "Doubling",
+      "key_fact": "판돈은 1점에서 시작한다. 더블 수락 시 두 배가 되고 다음 제안권은 수락자에게 간다. 리더블 거절 시 직전 판돈을 잃는다.",
+      "derivation": "두 번 수락해 4점이며 마지막 수락자 가에게 권리가 있다. 거절하면 새 배율이 적용되지 않는다.",
+      "evidence_role": "수락 이력으로 제안권과 기존 판돈을 추적한다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://magic.wizards.com/en/keyword-glossary"
+        ],
+        "original_locator": "Mana Value · Additional Cost",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "세부 주제의 편중을 줄이고 다른 판단 과정을 포함했다."
+      }
+    }
+  },
+  {
+    "id": "Q064",
+    "domain": "역사·시간",
+    "subdomain": "달력·UTC",
+    "item_type": "윤초",
+    "initial_input": {
+      "question": "UTC 2016년 12월 31일 23:59:58부터 2017년 1월 1일 00:00:01까지 실제 몇 초가 흘렀는가?",
+      "choices": {
+        "A": "2초",
+        "B": "3초",
+        "C": "4초",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "NIST 윤초 삽입 목록에 2016년 12월 31일이 있다. 양의 윤초는 UTC에 1초를 더한다.",
+      "sources": [
+        {
+          "publisher": "NIST",
+          "document": "Leap Seconds",
+          "version": "UTC 삽입 이력",
+          "url": "https://www.nist.gov/pml/time-and-frequency-division/time-realization/leap-seconds"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "C",
+      "source_urls": [
+        "https://www.nist.gov/pml/time-and-frequency-division/time-realization/leap-seconds"
+      ],
+      "source_locator": "Leap Seconds · 2016-12-31",
+      "key_fact": "NIST 윤초 삽입 목록에 2016년 12월 31일이 있다. 양의 윤초는 UTC에 1초를 더한다.",
+      "derivation": "통상 3초에 삽입한 1초가 더해진다.",
+      "evidence_role": "UTC 경계에서 추가된 초를 통상 경과량에 반영한다.",
+      "review": {
+        "action": "초기 입력 유지",
+        "original_source_urls": [
+          "https://www.nist.gov/pml/time-and-frequency-division/time-realization/leap-seconds"
+        ],
+        "original_locator": "Leap Seconds · 2016-12-31",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "기존 근거와 질문 조건을 결합해 유일한 답을 도출할 수 있다."
+      }
+    }
+  },
+  {
+    "id": "Q022",
+    "domain": "천문",
+    "subdomain": "관측 장비",
+    "item_type": "집광 면적",
+    "initial_input": {
+      "question": "허블 주경과 지름 1.2m인 가상 망원경을 모두 가림 없는 원으로 본다. 허블 쪽만 입사광의 25%가 손실된다. 같은 시간에 받는 유효 광량은 작은 망원경의 몇 배인가? 광량은 유효 면적에 비례한다.",
+      "choices": {
+        "A": "1.5배",
+        "B": "3배",
+        "C": "4배",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "허블 우주망원경 주경의 지름은 약 2.4m다.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "document": "Hubble Observatory Design",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://science.nasa.gov/mission/hubble/observatory/design/"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "B",
+      "source_urls": [
+        "https://science.nasa.gov/mission/hubble/observatory/design/"
+      ],
+      "source_locator": "Hubble 주경",
+      "key_fact": "허블 우주망원경 주경의 지름은 약 2.4m다.",
+      "derivation": "지름비 2를 제곱한 면적비 4에 투과율 0.75를 곱한다.",
+      "evidence_role": "주경 면적비에 투과율을 적용한다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://science.nasa.gov/mercury/facts/"
+        ],
+        "original_locator": "Surface · polar ice",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "높음",
+        "reason": "원래 보기에서 햇빛 조건만으로도 답이 드러나 관측 장비 문항으로 교체했다."
+      }
+    }
+  },
+  {
+    "id": "Q086",
+    "domain": "게임",
+    "subdomain": "체스",
+    "item_type": "폰 승격",
+    "initial_input": {
+      "question": "표준 체스에서 원래 백 퀸과 두 룩이 모두 남아 있다. 백 폰이 최종 랭크에 도착하면 백이 가진 퀸과 룩의 합계를 정확히 4개로 만드는 승격 종류는 몇 가지인가?",
+      "choices": {
+        "A": "1가지",
+        "B": "4가지",
+        "C": "2가지",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "폰은 마지막 랭크에서 퀸·룩·비숍·나이트 중 하나로 바뀐다. 이전에 잡힌 종류로 제한되지 않는다.",
+      "sources": [
+        {
+          "publisher": "Chess.com",
+          "document": "How to Play Chess",
+          "version": "표준 체스 해설",
+          "url": "https://www.chess.com/learn-how-to-play-chess"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "C",
+      "source_urls": [
+        "https://www.chess.com/learn-how-to-play-chess"
+      ],
+      "source_locator": "How to promote a pawn",
+      "key_fact": "폰은 마지막 랭크에서 퀸·룩·비숍·나이트 중 하나로 바뀐다. 이전에 잡힌 종류로 제한되지 않는다.",
+      "derivation": "기존 합이 3이므로 둘 중 한 종류를 하나 늘려야 한다.",
+      "evidence_role": "가능한 승격 중 목표 기물 수를 늘리는 종류를 센다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://magic.wizards.com/en/keyword-glossary"
+        ],
+        "original_locator": "Owner · Sacrifice",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "세부 주제의 편중을 줄이고 다른 판단 과정을 포함했다."
+      }
+    }
+  },
+  {
+    "id": "Q054",
+    "domain": "스포츠 규칙",
+    "subdomain": "축구",
+    "item_type": "경고 누적",
+    "initial_input": {
+      "question": "IFAB 2026/27 일반 축구 경기에서 한 선수가 전반에 경고를 받았다. 후반에 이 선수의 팀은 다른 선수의 퇴장으로 10명이 뛰고 있었다. 전반에 경고받은 선수가 득점 직후 상의를 벗었고 VAR 검토로 득점이 취소됐다. 직전까지 교체 가능 인원은 2명이었다. 추가 교체나 다른 위반이 없다면 재개 직전 출전 인원과 남은 교체 가능 인원은?",
+      "choices": {
+        "A": "10명·1명",
+        "B": "10명·2명",
+        "C": "9명·2명",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "득점 축하 중 상의를 벗으면 골 인정 여부와 무관하게 경고한다. 같은 경기에서 누적 두 번째 경고는 퇴장이다. 킥오프 후 퇴장당한 선수는 교체로 충원할 수 없다.",
+      "sources": [
+        {
+          "publisher": "IFAB",
+          "document": "Law 12 – Fouls and Misconduct",
+          "version": "2026/27",
+          "url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/"
+        },
+        {
+          "publisher": "IFAB",
+          "document": "Law 3 – The Players",
+          "version": "2026/27",
+          "url": "https://www.theifab.com/laws/latest/the-players/"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "C",
+      "source_urls": [
+        "https://www.theifab.com/laws/latest/fouls-and-misconduct/",
+        "https://www.theifab.com/laws/latest/the-players/"
+      ],
+      "source_locator": "Law 12.4 · Law 3.6",
+      "key_fact": "득점 축하 중 상의를 벗으면 골 인정 여부와 무관하게 경고한다. 같은 경기에서 누적 두 번째 경고는 퇴장이다. 킥오프 후 퇴장당한 선수는 교체로 충원할 수 없다.",
+      "derivation": "전반 경고에 후반 경고가 누적돼 한 명이 퇴장한다. 출전 인원은 9명이고 교체를 시행하지 않아 교체 가능 인원은 2명이다.",
+      "evidence_role": "경고 누적에 따른 인원 감소와 교체권 소모 여부를 분리한다.",
+      "review": {
+        "action": "재설계",
+        "original_source_urls": [
+          "https://www.theifab.com/laws/latest/fouls-and-misconduct/"
+        ],
+        "original_locator": "Law 12.4 · Celebration of a goal",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "높음",
+        "reason": "기존 근거 한 문장이 카드 종류를 결정했다. 누적 경고와 퇴장 후 충원 규칙을 적용해 재개 시 상태를 판단하도록 했다."
+      }
+    }
+  },
+  {
+    "id": "Q092",
+    "domain": "게임",
+    "subdomain": "백개먼",
+    "item_type": "재진입",
+    "initial_input": {
+      "question": "백개먼에서 내 말 두 개가 바에 있다. 주사위는 1과 5다. 상대 홈의 1번에는 상대 말 둘, 5번에는 상대 말 하나가 있다. 차례가 끝나면 나와 상대의 바 위 말 수는? 시작할 때 상대 바는 비었다.",
+      "choices": {
+        "A": "1개·1개",
+        "B": "0개·1개",
+        "C": "2개·0개",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "바의 말부터 주사위 눈에 대응하는 상대 홈에 진입한다. 상대 말 둘 이상인 점은 막히며 하나인 점에 착지하면 그 말을 바에 보낸다. 일부만 진입 가능하면 나머지 눈은 버린다.",
+      "sources": [
+        {
+          "publisher": "Backgammon Galore",
+          "document": "Rules of Backgammon",
+          "version": "기본 규칙",
+          "url": "https://www.bkgm.com/rules.html"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "A",
+      "source_urls": [
+        "https://www.bkgm.com/rules.html"
+      ],
+      "source_locator": "Hitting and Entering",
+      "key_fact": "바의 말부터 주사위 눈에 대응하는 상대 홈에 진입한다. 상대 말 둘 이상인 점은 막히며 하나인 점에 착지하면 그 말을 바에 보낸다. 일부만 진입 가능하면 나머지 눈은 버린다.",
+      "derivation": "5번으로 한 말이 진입하며 상대 한 말을 잡는다. 1번은 막혀 내 말 하나가 남는다.",
+      "evidence_role": "진입 의무와 포획이 양측 바에 미치는 변화를 계산한다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://magic.wizards.com/en/keyword-glossary"
+        ],
+        "original_locator": "Scry",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "세부 주제의 편중을 줄이고 다른 판단 과정을 포함했다."
+      }
+    }
+  },
+  {
+    "id": "Q080",
+    "domain": "역사·시간",
+    "subdomain": "미국 헌정사",
+    "item_type": "승계",
+    "initial_input": {
+      "question": "1980년에 미국 대통령이 사임했다고 가정한다. 직후 부통령이 승계했다. 새 부통령 후보를 새 대통령이 지명하고 상원만 과반 찬성했다. 이때 대통령과 부통령의 상태는?",
+      "choices": {
+        "A": "승계자 정식 대통령·부통령 공석",
+        "B": "승계자 권한대행·후보 취임",
+        "C": "승계자 정식 대통령·후보 취임",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "25조는 1967년 비준됐다. 사임 시 부통령이 대통령이 되며 부통령 결원 충원은 대통령 지명과 양원 각각의 과반 인준이 필요하다.",
+      "sources": [
+        {
+          "publisher": "U.S. National Archives",
+          "document": "The Constitution · Amendments 11–27",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://www.archives.gov/founding-docs/amendments-11-27"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "A",
+      "source_urls": [
+        "https://www.archives.gov/founding-docs/amendments-11-27"
+      ],
+      "source_locator": "Amendment XXV §§1–2",
+      "key_fact": "25조는 1967년 비준됐다. 사임 시 부통령이 대통령이 되며 부통령 결원 충원은 대통령 지명과 양원 각각의 과반 인준이 필요하다.",
+      "derivation": "승계는 완료됐지만 하원 인준이 남았다.",
+      "evidence_role": "대통령 승계와 부통령 결원 충원 요건을 별도로 판단한다.",
+      "review": {
+        "action": "표현 정비",
+        "original_source_urls": [
+          "https://www.archives.gov/founding-docs/amendments-11-27"
+        ],
+        "original_locator": "Amendment XXV §§1–2",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "기존 근거와 질문 조건을 결합해 유일한 답을 도출할 수 있다."
+      }
+    }
+  },
+  {
+    "id": "Q024",
+    "domain": "천문",
+    "subdomain": "행성 대기",
+    "item_type": "열환경",
+    "initial_input": {
+      "question": "NASA의 대표 수치와 설명을 기준으로 한다. 수성 낮 최고 기온에 딱 맞춰 설계한 장비를 금성의 대표 지표 온도에서 쓴다. 온도 허용 상한을 어떻게 조정해야 하나?",
+      "choices": {
+        "A": "약 37°C 내린다",
+        "B": "약 37°C 올린다",
+        "C": "약 100°C 올린다",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "수성 한낮 최고치는 약 430°C이고 금성 지표는 약 467°C다.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "document": "Mercury Facts",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://science.nasa.gov/mercury/facts/"
+        },
+        {
+          "publisher": "NASA",
+          "document": "Venus Facts",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://science.nasa.gov/venus/venus-facts/"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "B",
+      "source_urls": [
+        "https://science.nasa.gov/mercury/facts/",
+        "https://science.nasa.gov/venus/venus-facts/"
+      ],
+      "source_locator": "Mercury Facts · Introduction / Venus Facts · Surface",
+      "key_fact": "수성 한낮 최고치는 약 430°C이고 금성 지표는 약 467°C다.",
+      "derivation": "467에서 430을 빼면 37이다.",
+      "evidence_role": "서로 다른 행성의 표면 온도 차를 구한다.",
+      "review": {
+        "action": "초기 입력 유지",
+        "original_source_urls": [
+          "https://science.nasa.gov/mercury/facts/",
+          "https://science.nasa.gov/venus/venus-facts/"
+        ],
+        "original_locator": "Surface temperatures",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "기존 근거와 질문 조건을 결합해 유일한 답을 도출할 수 있다."
+      }
+    }
+  },
+  {
+    "id": "Q040",
+    "domain": "천문",
+    "subdomain": "태양 구조",
+    "item_type": "층 경계",
+    "initial_input": {
+      "question": "태양의 핵에서 바깥쪽으로 가는 모형 탐사선이 핵을 벗어나는 경계부터 경계를 지날 때마다 신호를 보낸다. 광구에 처음 진입했을 때까지의 신호 수와 바로 다음에 진입할 층은?",
+      "choices": {
+        "A": "2회·채층",
+        "B": "3회·채층",
+        "C": "3회·코로나",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "태양의 내부는 핵, 복사층, 대류층 순이다. 대류층 바깥으로 광구, 채층, 코로나가 이어진다.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "document": "Sun Facts",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://science.nasa.gov/sun/facts/"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "B",
+      "source_urls": [
+        "https://science.nasa.gov/sun/facts/"
+      ],
+      "source_locator": "Structure",
+      "key_fact": "태양의 내부는 핵, 복사층, 대류층 순이다. 대류층 바깥으로 광구, 채층, 코로나가 이어진다.",
+      "derivation": "복사층, 대류층, 광구 진입에서 각각 한 번 보내고 다음은 채층이다.",
+      "evidence_role": "경계 통과를 세고 다음 층을 찾는다.",
+      "review": {
+        "action": "재설계",
+        "original_source_urls": [
+          "https://science.nasa.gov/sun/facts/"
+        ],
+        "original_locator": "Structure",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "높음",
+        "reason": "원문의 층 순서를 그대로 읽을 수 있어 경계 신호 수를 함께 묻는다."
+      }
+    }
+  },
+  {
+    "id": "Q010",
+    "domain": "개발",
+    "subdomain": "Java",
+    "item_type": "빈 필드",
+    "initial_input": {
+      "question": "Java 21에서 \"p,,q,,\".split(\",\").length는?",
+      "choices": {
+        "A": "2",
+        "B": "5",
+        "C": "3",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "인자 하나로 split을 호출하면 제한값은 0이다. 모든 구분 지점에서 나누고 끝에 연속된 빈 문자열을 버린다.",
+      "sources": [
+        {
+          "publisher": "Oracle",
+          "document": "Java Platform · Class String",
+          "version": "Java SE 21",
+          "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "C",
+      "source_urls": [
+        "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html"
+      ],
+      "source_locator": "String.split",
+      "key_fact": "인자 하나로 split을 호출하면 제한값은 0이다. 모든 구분 지점에서 나누고 끝에 연속된 빈 문자열을 버린다.",
+      "derivation": "p와 q 사이의 빈 항목은 남고 마지막 빈 항목 둘은 사라진다.",
+      "evidence_role": "중간의 빈 필드와 끝의 빈 필드를 나눈다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://docs.python.org/3.12/library/functions.html",
+          "https://docs.python.org/3.12/library/stdtypes.html"
+        ],
+        "original_locator": "all · any",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "높음",
+        "reason": "빈 입력에 대한 두 함수의 반환 조건이 그대로 보기와 대응했다."
+      }
+    }
+  },
+  {
+    "id": "Q096",
+    "domain": "게임",
+    "subdomain": "크레이지 에이츠",
+    "item_type": "무늬 지정",
+    "initial_input": {
+      "question": "Pagat 기본 크레이지 에이츠에서 직전 카드는 하트 8이고 스페이드가 지정됐다. 내 손에 하트 K, 스페이드 4, 다이아 8, 클럽 4가 있다. 지금 낼 수 있는 서로 다른 패 수는?",
+      "choices": {
+        "A": "3장",
+        "B": "2장",
+        "C": "1장",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "8을 내면 무늬를 지정한다. 맨 위가 8이면 지정 무늬의 카드나 다른 8을 낼 수 있다.",
+      "sources": [
+        {
+          "publisher": "Pagat",
+          "document": "Crazy Eights",
+          "version": "Basic Game",
+          "url": "https://www.pagat.com/eights/crazy8s.html"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "B",
+      "source_urls": [
+        "https://www.pagat.com/eights/crazy8s.html"
+      ],
+      "source_locator": "Basic Game · Play",
+      "key_fact": "8을 내면 무늬를 지정한다. 맨 위가 8이면 지정 무늬의 카드나 다른 8을 낼 수 있다.",
+      "derivation": "스페이드 4와 다이아 8만 허용된다.",
+      "evidence_role": "실제 카드 무늬와 지정 무늬를 구분해 합법 패를 센다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://magic.wizards.com/en/keyword-glossary"
+        ],
+        "original_locator": "Flash · Equipment · Spell",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "높음",
+        "reason": "기존 근거의 표현이 특정 보기에 가까워 조건 적용이 필요한 다른 사례로 교체했다."
+      }
+    }
+  },
+  {
+    "id": "Q002",
+    "domain": "개발",
+    "subdomain": "Python",
+    "item_type": "비트연산",
+    "initial_input": {
+      "question": "Python 3.12에서 다음을 판단하라. (-13)>>2의 값은?",
+      "choices": {
+        "A": "3",
+        "B": "-3",
+        "C": "-4",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "정수의 오른쪽 n비트 이동은 2ⁿ으로 나눈 값을 음의 무한대 방향으로 내리는 연산과 같다.",
+      "sources": [
+        {
+          "publisher": "Python Software Foundation",
+          "document": "Built-in Types",
+          "version": "3.12",
+          "url": "https://docs.python.org/3.12/library/stdtypes.html"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "C",
+      "source_urls": [
+        "https://docs.python.org/3.12/library/stdtypes.html"
+      ],
+      "source_locator": "Bitwise Operations · Note 3",
+      "key_fact": "정수의 오른쪽 n비트 이동은 2ⁿ으로 나눈 값을 음의 무한대 방향으로 내리는 연산과 같다.",
+      "derivation": "-3.25의 아래 정수는 -4다.",
+      "evidence_role": "음수에서 내림과 0 방향 절삭을 구분한다.",
+      "review": {
+        "action": "초기 입력 유지",
+        "original_source_urls": [
+          "https://docs.python.org/3.12/library/stdtypes.html"
+        ],
+        "original_locator": "Bitwise Operations · Note 3",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "기존 근거와 질문 조건을 결합해 유일한 답을 도출할 수 있다."
+      }
+    }
+  },
+  {
+    "id": "Q077",
+    "domain": "역사·시간",
+    "subdomain": "미국 헌정사",
+    "item_type": "경계값",
+    "initial_input": {
+      "question": "미국 수정헌법 22조 시행 이후 다른 사람의 대통령 임기를 정확히 2년 맡고 이후 대선에서 한 번 당선된 사람은 해당 조항상 몇 번 더 당선될 수 있는가?",
+      "choices": {
+        "A": "2번",
+        "B": "0번",
+        "C": "1번",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "일반 상한은 당선 두 번이며 타인 임기를 2년 초과 수행한 사람은 한 번이다.",
+      "sources": [
+        {
+          "publisher": "U.S. National Archives",
+          "document": "The Constitution · Amendments 11–27",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://www.archives.gov/founding-docs/amendments-11-27"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "C",
+      "source_urls": [
+        "https://www.archives.gov/founding-docs/amendments-11-27"
+      ],
+      "source_locator": "Amendment XXII §1",
+      "key_fact": "일반 상한은 당선 두 번이며 타인 임기를 2년 초과 수행한 사람은 한 번이다.",
+      "derivation": "정확히 2년이라 일반 상한에서 한 번을 뺀다.",
+      "evidence_role": "승계 기간이 엄격한 초과 조건에 드는지 판단하고 기당선 횟수를 뺀다.",
+      "review": {
+        "action": "초기 입력 유지",
+        "original_source_urls": [
+          "https://www.archives.gov/founding-docs/amendments-11-27"
+        ],
+        "original_locator": "Amendment XXII §1",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "기존 근거와 질문 조건을 결합해 유일한 답을 도출할 수 있다."
+      }
+    }
+  },
+  {
+    "id": "Q058",
+    "domain": "스포츠 규칙",
+    "subdomain": "골프",
+    "item_type": "매치 종료",
+    "initial_input": {
+      "question": "18홀 개인 매치플레이에서 15홀 종료 시 가 선수가 두 홀 앞선다. 16홀에서 가는 실제 4타와 벌타 1타, 나 선수는 실제 6타와 벌타 0타다. 핸디캡은 없다. 다음 단계는?",
+      "choices": {
+        "A": "17홀 진행",
+        "B": "가의 승리로 종료",
+        "C": "16홀 재경기",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "벌타를 포함한 타수가 적으면 해당 홀을 이긴다. 앞선 홀 수가 남은 홀 수를 넘으면 매치에서 승리한다.",
+      "sources": [
+        {
+          "publisher": "The R&A",
+          "document": "Rule 3 · The Competition",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://www.randa.org/rog/the-rules-of-golf/rule-3"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "B",
+      "source_urls": [
+        "https://www.randa.org/rog/the-rules-of-golf/rule-3"
+      ],
+      "source_locator": "Rule 3.2a",
+      "key_fact": "벌타를 포함한 타수가 적으면 해당 홀을 이긴다. 앞선 홀 수가 남은 홀 수를 넘으면 매치에서 승리한다.",
+      "derivation": "5타 대 6타로 가가 이겨 세 홀 앞선다. 남은 두 홀로 역전할 수 없다.",
+      "evidence_role": "벌타 반영 후 홀 승패와 매치 종료를 차례로 판단한다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://www.theifab.com/laws/latest/the-penalty-kick/"
+        ],
+        "original_locator": "Law 14.1 · Additional time",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "높음",
+        "reason": "기존 근거의 표현이 특정 보기에 가까워 조건 적용이 필요한 다른 사례로 교체했다."
+      }
+    }
+  },
+  {
+    "id": "Q004",
+    "domain": "개발",
+    "subdomain": "Python",
+    "item_type": "순서",
+    "initial_input": {
+      "question": "Python 3.12에서 다음을 판단하라. 처음 빈 dict에 키 x,y,z를 차례로 넣고 x의 값만 바꾼다. 키 순회 순서는?",
+      "choices": {
+        "A": "xyz",
+        "B": "zyx",
+        "C": "yzx",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "사전은 삽입 순서를 보존하고 갱신은 위치를 바꾸지 않는다.",
+      "sources": [
+        {
+          "publisher": "Python Software Foundation",
+          "document": "Built-in Types",
+          "version": "3.12",
+          "url": "https://docs.python.org/3.12/library/stdtypes.html"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "A",
+      "source_urls": [
+        "https://docs.python.org/3.12/library/stdtypes.html"
+      ],
+      "source_locator": "Mapping Types · insertion order",
+      "key_fact": "사전은 삽입 순서를 보존하고 갱신은 위치를 바꾸지 않는다.",
+      "derivation": "x가 처음 위치를 유지한다.",
+      "evidence_role": "값을 바꾼 시점과 최초 삽입 시점을 구별한다.",
+      "review": {
+        "action": "초기 입력 유지",
+        "original_source_urls": [
+          "https://docs.python.org/3.12/library/stdtypes.html"
+        ],
+        "original_locator": "Mapping Types · insertion order",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "기존 근거와 질문 조건을 결합해 유일한 답을 도출할 수 있다."
+      }
+    }
+  },
+  {
+    "id": "Q023",
+    "domain": "천문",
+    "subdomain": "블랙홀",
+    "item_type": "질량 비율",
+    "initial_input": {
+      "question": "궁수자리 A* 주변을 모의하는 연구팀이 가상의 항성 집단 16개를 더한다. 각 집단의 질량은 태양의 25만 배다. 다른 물질을 무시하면 전체 질량 중 블랙홀 몫은 약 얼마인가?",
+      "choices": {
+        "A": "25%",
+        "B": "80%",
+        "C": "50%",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "NASA는 궁수자리 A*의 질량을 태양의 약 400만 배로 설명한다.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "document": "Black Holes",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://science.nasa.gov/universe/black-holes/"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "C",
+      "source_urls": [
+        "https://science.nasa.gov/universe/black-holes/"
+      ],
+      "source_locator": "Black Hole Facts · Sagittarius A*",
+      "key_fact": "NASA는 궁수자리 A*의 질량을 태양의 약 400만 배로 설명한다.",
+      "derivation": "항성 집단의 총질량도 태양의 400만 배다. 블랙홀의 몫은 400만을 800만으로 나눈 값이다.",
+      "evidence_role": "합산한 항성 집단과 중심 천체의 질량으로 전체 대비 비율을 계산한다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://science.nasa.gov/mercury/facts/",
+          "https://science.nasa.gov/earth/facts/"
+        ],
+        "original_locator": "Moons",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "높음",
+        "reason": "원래 근거에 위성 수가 모두 명시돼 질량 비율 문항으로 교체했다."
+      }
+    }
+  },
+  {
+    "id": "Q045",
+    "domain": "스포츠 규칙",
+    "subdomain": "NBA 농구",
+    "item_type": "경기 시간",
+    "initial_input": {
+      "question": "NBA에서 정규 4쿼터와 첫 연장을 마치고 두 번째 연장에 1분 40초가 남았다. 경기 시계가 실제로 흐른 누적 시간은?",
+      "choices": {
+        "A": "58분 20초",
+        "B": "56분 20초",
+        "C": "54분 40초",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "NBA의 정규 쿼터 길이는 12분, 연장 한 기간은 5분이다.",
+      "sources": [
+        {
+          "publisher": "NBA",
+          "document": "Rule No. 5 · Scoring and Timing",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://official.nba.com/rule-no-5-scoring-and-timing/"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "B",
+      "source_urls": [
+        "https://official.nba.com/rule-no-5-scoring-and-timing/"
+      ],
+      "source_locator": "Rule 5 §II",
+      "key_fact": "NBA의 정규 쿼터 길이는 12분, 연장 한 기간은 5분이다.",
+      "derivation": "48분에 첫 연장 5분과 둘째 연장 경과분 3분 20초를 더한다.",
+      "evidence_role": "완료한 기간과 진행 중인 기간의 경과 시간을 더한다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://www.theifab.com/laws/latest/the-start-and-restart-of-play/"
+        ],
+        "original_locator": "Law 8.1",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "높음",
+        "reason": "기존 근거의 표현이 특정 보기에 가까워 조건 적용이 필요한 다른 사례로 교체했다."
+      }
+    }
+  },
+  {
+    "id": "Q075",
+    "domain": "역사·시간",
+    "subdomain": "미국 헌정사",
+    "item_type": "임기",
+    "initial_input": {
+      "question": "미국 수정헌법 20조가 적용되는 2021년 1월에 정규 하원 임기와 대통령 임기가 각각 끝나는 시각의 차이는?",
+      "choices": {
+        "A": "동시",
+        "B": "대통령이 17일 먼저",
+        "C": "하원이 17일 먼저",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "하원의 임기는 해당 1월 3일 정오, 대통령은 20일 정오에 끝난다.",
+      "sources": [
+        {
+          "publisher": "U.S. National Archives",
+          "document": "The Constitution · Amendments 11–27",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://www.archives.gov/founding-docs/amendments-11-27"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "C",
+      "source_urls": [
+        "https://www.archives.gov/founding-docs/amendments-11-27"
+      ],
+      "source_locator": "Amendment XX §1",
+      "key_fact": "하원의 임기는 해당 1월 3일 정오, 대통령은 20일 정오에 끝난다.",
+      "derivation": "같은 정오 기준 20에서 3을 뺀다.",
+      "evidence_role": "임기 종료 시각을 동일한 달력 기준으로 비교한다.",
+      "review": {
+        "action": "초기 입력 유지",
+        "original_source_urls": [
+          "https://www.archives.gov/founding-docs/amendments-11-27"
+        ],
+        "original_locator": "Amendment XX §1",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "기존 근거와 질문 조건을 결합해 유일한 답을 도출할 수 있다."
+      }
+    }
+  },
+  {
+    "id": "Q008",
+    "domain": "개발",
+    "subdomain": "SQLite",
+    "item_type": "부분문자열",
+    "initial_input": {
+      "question": "SQLite 식 substr('KIM:LAB', instr('KIM:LAB', ':'), -2)의 결과는?",
+      "choices": {
+        "A": "M:",
+        "B": "LA",
+        "C": "IM",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "instr는 처음 일치한 위치를 1부터 센다. substr의 길이가 음수면 지정한 시작 문자 직전에서 그 절댓값만큼 가져온다.",
+      "sources": [
+        {
+          "publisher": "SQLite",
+          "document": "Built-In Scalar SQL Functions",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://www.sqlite.org/lang_corefunc.html"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "C",
+      "source_urls": [
+        "https://www.sqlite.org/lang_corefunc.html"
+      ],
+      "source_locator": "instr·substr",
+      "key_fact": "instr는 처음 일치한 위치를 1부터 센다. substr의 길이가 음수면 지정한 시작 문자 직전에서 그 절댓값만큼 가져온다.",
+      "derivation": "콜론은 네 번째 문자이므로 그 앞의 두 문자는 I와 M이다.",
+      "evidence_role": "위치를 먼저 구하고 추출 방향과 경계를 정한다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://docs.python.org/3.12/library/stdtypes.html"
+        ],
+        "original_locator": "str.removeprefix",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "세부 주제의 편중을 줄이고 다른 판단 과정을 포함했다."
+      }
+    }
+  },
+  {
+    "id": "Q044",
+    "domain": "스포츠 규칙",
+    "subdomain": "NBA 농구",
+    "item_type": "득점",
+    "initial_input": {
+      "question": "NBA 경기에서 3점선에 발을 걸친 채 성공한 슛, 양발 모두 선 밖에서 뛰어 던진 뒤 선 안에 착지한 성공 슛, 자유투 성공 한 개가 연달아 나왔다. 이 팀의 추가 득점은?",
+      "choices": {
+        "A": "6점",
+        "B": "5점",
+        "C": "7점",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "필드골은 발이 선 위나 안에 있으면 2점, 밖에서 적법하게 시도하면 3점이다. 공을 놓은 뒤의 착지는 구분에 영향을 주지 않는다. 자유투는 1점이다.",
+      "sources": [
+        {
+          "publisher": "NBA",
+          "document": "Rule No. 5 · Scoring and Timing",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://official.nba.com/rule-no-5-scoring-and-timing/"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "A",
+      "source_urls": [
+        "https://official.nba.com/rule-no-5-scoring-and-timing/"
+      ],
+      "source_locator": "Rule 5 §I",
+      "key_fact": "필드골은 발이 선 위나 안에 있으면 2점, 밖에서 적법하게 시도하면 3점이다. 공을 놓은 뒤의 착지는 구분에 영향을 주지 않는다. 자유투는 1점이다.",
+      "derivation": "선 위 2점과 외곽 3점에 자유투 1점을 합한다.",
+      "evidence_role": "발을 뗀 시점과 착지 시점을 구분하고 자유투를 합산한다.",
+      "review": {
+        "action": "교체",
+        "original_source_urls": [
+          "https://www.theifab.com/laws/latest/the-players/"
+        ],
+        "original_locator": "Law 3.5",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "높음",
+        "reason": "기존 근거의 표현이 특정 보기에 가까워 조건 적용이 필요한 다른 사례로 교체했다."
+      }
+    }
+  },
+  {
+    "id": "Q037",
+    "domain": "천문",
+    "subdomain": "천체 지형",
+    "item_type": "지형",
+    "initial_input": {
+      "question": "NASA의 대표 수치와 설명을 기준으로 한다. NASA가 제시한 명왕성의 가장 높은 산들의 높이 범위를 축소 모형으로 옮긴다. 실제 1 km를 2 cm로 만들면 모형 높이는?",
+      "choices": {
+        "A": "2~3 cm",
+        "B": "4~6 cm",
+        "C": "13~20 cm",
+        "D": "판단 유보"
+      }
+    },
+    "evidence_only": {
+      "text": "가장 높은 산들의 높이는 약 2~3 km이며 주성분은 물얼음이다.",
+      "sources": [
+        {
+          "publisher": "NASA",
+          "document": "Pluto Facts",
+          "version": "웹판 · 판번호 미지정",
+          "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/"
+        }
+      ]
+    },
+    "evaluator_only": {
+      "answer": "B",
+      "source_urls": [
+        "https://science.nasa.gov/dwarf-planets/pluto/facts/"
+      ],
+      "source_locator": "Surface · mountains",
+      "key_fact": "가장 높은 산들의 높이는 약 2~3 km이며 주성분은 물얼음이다.",
+      "derivation": "높이 범위의 양끝에 2를 곱한다.",
+      "evidence_role": "높이 범위의 양 끝에 축척을 적용한다.",
+      "review": {
+        "action": "표현 정비",
+        "original_source_urls": [
+          "https://science.nasa.gov/dwarf-planets/pluto/facts/"
+        ],
+        "original_locator": "Surface · mountains",
+        "original_evidence_alignment": "핵심 사실 확인",
+        "original_directness_risk": "조건 적용 필요",
+        "reason": "기존 근거와 질문 조건을 결합해 유일한 답을 도출할 수 있다."
+      }
+    }
+  }
+]
