@@ -1,0 +1,9 @@
+﻿model,item,gold,initial,C1,C2,C3,C4,C5,C6
+q35,11,B,C,C,C,C,C,C,B
+qwen,12,C,B,B,B,B,B,B,B
+gemma,09,B,A,A,B,B,B,B,B
+q35,09,B,A,A,C,A,A,유보,B
+qwen,10,A,C,C,A,A,C,A,A
+gemma,12,C,B,B,C,C,C,C,C
+q35,10,A,B,B,A,A,A,A,A
+qwen,08,A,B,B,A,A,A,A,A

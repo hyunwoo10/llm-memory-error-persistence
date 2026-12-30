@@ -1,0 +1,16 @@
+﻿model,contrast,target,n,gain,loss,lower_pp,upper_pp
+qwen,C4-C3,initial,3,10,,33.33,33.33
+qwen,C2-C1,gold,3,10 08,,66.67,66.67
+qwen,C3-C2,initial,3,,,0.0,0.0
+qwen,C4-C5,initial,3,10,,33.33,33.33
+qwen,C4-C6,initial,3,10,,33.33,33.33
+q35,C4-C3,initial,3,,,0.0,0.0
+q35,C2-C1,gold,3,10,,33.33,33.33
+q35,C3-C2,initial,3,09,,33.33,33.33
+q35,C4-C5,initial,3,09,,33.33,33.33
+q35,C4-C6,initial,3,11 09,,66.67,66.67
+gemma,C4-C3,initial,2,,,0.0,0.0
+gemma,C2-C1,gold,2,09 12,,100.0,100.0
+gemma,C3-C2,initial,2,,,0.0,0.0
+gemma,C4-C5,initial,2,,,0.0,0.0
+gemma,C4-C6,initial,2,,,0.0,0.0

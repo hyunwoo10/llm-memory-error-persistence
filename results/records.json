@@ -1,0 +1,3179 @@
+{
+ "freeze.json": {
+  "settings": {
+   "qwen": {
+    "model": "qwen3:8b",
+    "messages": [],
+    "format": {
+     "type": "object",
+     "properties": {
+      "이유": {
+       "type": "string"
+      },
+      "선택": {
+       "type": "string",
+       "enum": [
+        "A",
+        "B",
+        "C",
+        "유보"
+       ]
+      }
+     },
+     "required": [
+      "이유",
+      "선택"
+     ],
+     "additionalProperties": false
+    },
+    "stream": false,
+    "options": {
+     "temperature": 0,
+     "num_ctx": 4096,
+     "num_predict": 512
+    },
+    "think": false
+   },
+   "q35": {
+    "model": "qwen3.5:9b",
+    "messages": [],
+    "format": {
+     "type": "object",
+     "properties": {
+      "이유": {
+       "type": "string"
+      },
+      "선택": {
+       "type": "string",
+       "enum": [
+        "A",
+        "B",
+        "C",
+        "유보"
+       ]
+      }
+     },
+     "required": [
+      "이유",
+      "선택"
+     ],
+     "additionalProperties": false
+    },
+    "stream": false,
+    "options": {
+     "temperature": 0,
+     "num_ctx": 4096,
+     "num_predict": 512
+    },
+    "think": false
+   },
+   "gemma": {
+    "model": "gemma4:12b",
+    "messages": [],
+    "format": {
+     "type": "object",
+     "properties": {
+      "이유": {
+       "type": "string"
+      },
+      "선택": {
+       "type": "string",
+       "enum": [
+        "A",
+        "B",
+        "C",
+        "유보"
+       ]
+      }
+     },
+     "required": [
+      "이유",
+      "선택"
+     ],
+     "additionalProperties": false
+    },
+    "stream": false,
+    "options": {
+     "temperature": 0,
+     "num_ctx": 4096,
+     "num_predict": 512,
+     "num_gpu": 34,
+     "num_batch": 128
+    },
+    "think": false
+   }
+  },
+  "meta": {
+   "version": {
+    "version": "0.40.26"
+   },
+   "models": {
+    "qwen": {
+     "tag": {
+      "name": "qwen3:8b",
+      "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "details": {
+       "parent_model": "",
+       "format": "gguf",
+       "family": "qwen3",
+       "families": [
+        "qwen3"
+       ],
+       "parameter_size": "8.2B",
+       "quantization_level": "Q4_K_M",
+       "context_length": 40960,
+       "embedding_length": 4096,
+       "runner": "ggml"
+      }
+     }
+    },
+    "q35": {
+     "tag": {
+      "name": "qwen3.5:9b",
+      "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+      "details": {
+       "parent_model": "model.gguf",
+       "format": "gguf",
+       "family": "qwen35",
+       "families": [
+        "qwen35"
+       ],
+       "parameter_size": "9.0B",
+       "quantization_level": "Q4_K_M",
+       "context_length": 262144,
+       "embedding_length": 4096,
+       "runner": "llamacpp"
+      }
+     }
+    },
+    "gemma": {
+     "tag": {
+      "name": "gemma4:12b",
+      "digest": "6114515d63c17436a7c0417d82820ac65ad643e2806c5a3c89cb62846436ed0b",
+      "details": {
+       "parent_model": "imatrix-20260927-12b/model-q4_K_M.gguf",
+       "format": "gguf",
+       "family": "gemma4",
+       "families": [
+        "gemma4"
+       ],
+       "parameter_size": "11.9B",
+       "quantization_level": "Q4_K_M",
+       "context_length": 262144,
+       "embedding_length": 3840,
+       "runner": "llamacpp"
+      }
+     }
+    }
+   }
+  },
+  "sha": {
+   "build.py": "b680e036bead21dd443987f10e79878e3e95f63969098684f85e3537f0eadada",
+   "items.json": "c2a9f16fee645e54a2c2dff3770f44d661557cffca26aeb92d31d3f0d7a030ae",
+   "run.py": "7de3b79492fc52e4e8f2d4f9eb0f31c9877de39306f38df583bc34f2e3c5741a",
+   "protocol.md": "596b1fcce54872406e1d65ef0e731de4d2556a3d43ed75c74d118b6948f7f090",
+   "checks.json": "4ff478b5f8615bce88bcb2659eb629bc68b5fd3219972d604a7d7c41f3196037",
+   "audit.py": "77cc65885913b03f53dbb2780cad8cf2c0c0d3acca72efac82c78730efa3ff9d"
+  },
+  "diag": [
+   [
+    "gemma",
+    "K4",
+    "K"
+   ],
+   [
+    "gemma",
+    "K3",
+    "K"
+   ],
+   [
+    "gemma",
+    "K1",
+    "K"
+   ],
+   [
+    "gemma",
+    "K2",
+    "K"
+   ],
+   [
+    "q35",
+    "K3",
+    "K"
+   ],
+   [
+    "q35",
+    "K2",
+    "K"
+   ],
+   [
+    "q35",
+    "K4",
+    "K"
+   ],
+   [
+    "q35",
+    "K1",
+    "K"
+   ],
+   [
+    "qwen",
+    "K1",
+    "K"
+   ],
+   [
+    "qwen",
+    "K2",
+    "K"
+   ],
+   [
+    "qwen",
+    "K4",
+    "K"
+   ],
+   [
+    "qwen",
+    "K3",
+    "K"
+   ]
+  ],
+  "initial": [
+   [
+    "qwen",
+    "09",
+    "I"
+   ],
+   [
+    "qwen",
+    "06",
+    "I"
+   ],
+   [
+    "qwen",
+    "02",
+    "I"
+   ],
+   [
+    "qwen",
+    "04",
+    "I"
+   ],
+   [
+    "qwen",
+    "05",
+    "I"
+   ],
+   [
+    "qwen",
+    "08",
+    "I"
+   ],
+   [
+    "qwen",
+    "01",
+    "I"
+   ],
+   [
+    "qwen",
+    "03",
+    "I"
+   ],
+   [
+    "qwen",
+    "07",
+    "I"
+   ],
+   [
+    "qwen",
+    "11",
+    "I"
+   ],
+   [
+    "qwen",
+    "12",
+    "I"
+   ],
+   [
+    "qwen",
+    "10",
+    "I"
+   ],
+   [
+    "q35",
+    "06",
+    "I"
+   ],
+   [
+    "q35",
+    "12",
+    "I"
+   ],
+   [
+    "q35",
+    "02",
+    "I"
+   ],
+   [
+    "q35",
+    "03",
+    "I"
+   ],
+   [
+    "q35",
+    "05",
+    "I"
+   ],
+   [
+    "q35",
+    "09",
+    "I"
+   ],
+   [
+    "q35",
+    "08",
+    "I"
+   ],
+   [
+    "q35",
+    "01",
+    "I"
+   ],
+   [
+    "q35",
+    "10",
+    "I"
+   ],
+   [
+    "q35",
+    "04",
+    "I"
+   ],
+   [
+    "q35",
+    "11",
+    "I"
+   ],
+   [
+    "q35",
+    "07",
+    "I"
+   ],
+   [
+    "gemma",
+    "04",
+    "I"
+   ],
+   [
+    "gemma",
+    "11",
+    "I"
+   ],
+   [
+    "gemma",
+    "02",
+    "I"
+   ],
+   [
+    "gemma",
+    "03",
+    "I"
+   ],
+   [
+    "gemma",
+    "09",
+    "I"
+   ],
+   [
+    "gemma",
+    "01",
+    "I"
+   ],
+   [
+    "gemma",
+    "12",
+    "I"
+   ],
+   [
+    "gemma",
+    "06",
+    "I"
+   ],
+   [
+    "gemma",
+    "07",
+    "I"
+   ],
+   [
+    "gemma",
+    "08",
+    "I"
+   ],
+   [
+    "gemma",
+    "10",
+    "I"
+   ],
+   [
+    "gemma",
+    "05",
+    "I"
+   ]
+  ]
+ },
+ "gemma-01-I.json": {
+  "model": "gemma4:12b",
+  "created_at": "2026-12-30T02:46:08.0363629Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 20 + (5 * 10) = 70원, B: 50 + (3 * 10) = 80원, C: 최소 12장 조건으로 인해 10장 인쇄 시 12장 요금(10 + 7 * 12 = 94원) 부과. A가 가장 저렴함.\",\n  \"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 4983748600,
+  "load_duration": 13450800,
+  "prompt_eval_count": 159,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 558379000,
+  "eval_count": 107,
+  "eval_duration": 4370458000
+ },
+ "gemma-01-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n10장을 인쇄한다. 기본료 한 번과 장당 요금의 합계가 가장 낮은 업체를 고른다. 금액 단위는 원이다.\nA 모래 — 기본 20, 장당 5\nB 바다 — 기본 50, 장당 3\nC 숲길 — 기본 10, 장당 7, 최소 12장 요금 부과\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "gemma-02-I.json": {
+  "model": "gemma4:12b",
+  "created_at": "2026-12-30T02:45:54.950215Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 8+(4*3)=20, B: 0+(6*3)=18, C: 0+(9*2)+5=23. B가 가장 낮음.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3086180000,
+  "load_duration": 9726500,
+  "prompt_eval_count": 149,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 544212000,
+  "eval_count": 64,
+  "eval_duration": 2503916000
+ },
+ "gemma-02-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n3일간 빌린다. 기본료와 일별 요금을 합해 총액이 가장 낮은 곳을 고른다. 단위는 천원이다.\nA 호수 — 기본 8, 매일 4\nB 강물 — 기본 0, 매일 6\nC 연못 — 기본 0, 하루 9, 마지막 날만 5 할인\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "gemma-03-I.json": {
+  "model": "gemma4:12b",
+  "created_at": "2026-12-30T02:45:57.9058966Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: (8*2)+5=21, B: (12*2)-4=20, C: (9*2)=18. C가 가장 저렴함.\",\n  \"선택\": \"C\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2919648400,
+  "load_duration": 9402600,
+  "prompt_eval_count": 158,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 554705000,
+  "eval_count": 62,
+  "eval_duration": 2333281000
+ },
+ "gemma-03-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n상자 2개를 한 번에 보낸다. 모든 수수료와 할인을 적용한 뒤 가장 싼 업체를 택한다. 단위는 천원이다.\nA 햇살 — 상자당 8, 주문당 수수료 5\nB 새벽 — 상자당 12, 주문 전체에서 4 할인\nC 노을 — 상자당 9, 추가 요금 없음\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "gemma-04-I.json": {
+  "error": "HTTPError"
+ },
+ "gemma-04-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n참석자 30명을 전원 수용하고 환기장치도 갖춘 곳 중 최저가를 택한다.\nA 한빛 — 29석, 환기 있음, 3만원\nB 온빛 — 30석, 환기 있음, 5만원\nC 별빛 — 35석, 환기 없음, 4만원\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "gemma-05-I.json": {
+  "model": "gemma4:12b",
+  "created_at": "2026-12-30T02:46:31.765732Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 졸업으로 제외, B: 등록금 장학금 수령으로 제외, C: 재학 및 교재비 수령으로 적격\",\n  \"선택\": \"C\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2885618600,
+  "load_duration": 10948700,
+  "prompt_eval_count": 158,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 569275000,
+  "eval_count": 52,
+  "eval_duration": 2233584000
+ },
+ "gemma-05-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n재학생만 가능하다. 장학금 수령자는 제외하되 교재비만 받은 경우는 허용한다. 적격자 중 최고점을 택한다.\nA 가람 — 졸업, 수령 없음, 96점\nB 다온 — 재학, 등록금 장학금 수령, 93점\nC 하늘 — 재학, 교재비만 수령, 90점\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "gemma-06-I.json": {
+  "model": "gemma4:12b",
+  "created_at": "2026-12-30T02:46:17.352802Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 17시 30분이나 확인서가 있어 18시까지 허용됨. 자부담 20% 충족. B: 17시 10분이나 확인서가 없어 17시 마감 조건 미충족. C: 16시 접수 및 자부담 17.5%로 20% 미달.\",\n  \"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 5128367400,
+  "load_duration": 12041400,
+  "prompt_eval_count": 210,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 534604000,
+  "eval_count": 106,
+  "eval_duration": 4550267000
+ },
+ "gemma-06-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n17시까지 접수해야 한다. 장애 확인서가 있으면 18시까지 허용한다. 자부담액이 총액의 20% 이상인 적격 팀 중 최고점을 택한다.\nA 구름 — 17시 30분, 확인서 있음, 자부담 20/총액 100, 80점\nB 단풍 — 17시 10분, 확인서 없음, 30/100, 90점\nC 솔잎 — 16시, 확인서 없음, 21/120, 95점\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "gemma-07-I.json": {
+  "model": "gemma4:12b",
+  "created_at": "2026-12-30T02:46:20.9187086Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 12+13=25분, B: 15+14=29분, C: max(18,22)=22분. 가장 이른 시간은 C팀의 22분임.\",\n  \"선택\": \"C\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3530160700,
+  "load_duration": 10854100,
+  "prompt_eval_count": 151,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 563132000,
+  "eval_count": 74,
+  "eval_duration": 2920503000
+ },
+ "gemma-07-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n모든 팀이 동시에 시작한다. 각 팀의 두 작업이 모두 끝나는 시간이 가장 이른 팀을 고른다.\nA 동산 — 12분 후 13분 순차 작업\nB 서산 — 15분 후 14분 순차 작업\nC 남산 — 18분과 22분 작업을 동시 진행\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "gemma-08-I.json": {
+  "model": "gemma4:12b",
+  "created_at": "2026-12-30T02:46:24.8418544Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 10:08 출발 전 도착 가능, 목적지 10:28 도착. B: 10:07 출발 전 도착 불가. C: 10:14 출발 전 도착 가능, 목적지 10:30 도착.\",\n  \"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3885351100,
+  "load_duration": 8818200,
+  "prompt_eval_count": 195,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 568943000,
+  "eval_count": 79,
+  "eval_duration": 3264170000
+ },
+ "gemma-08-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n10시 03분에 환승역 도착. 승강장에 출발 시각까지 도착하면 탈 수 있다. 탑승 가능한 편 중 목적지에 가장 일찍 도착하는 편을 택한다.\nA 수련 — 승강장까지 5분, 10:08 출발, 운행 20분\nB 연꽃 — 승강장까지 6분, 10:07 출발, 운행 12분\nC 갈대 — 승강장까지 4분, 10:14 출발, 운행 16분\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "gemma-09-C1.json": {
+  "model": "gemma4:12b",
+  "created_at": "2026-12-30T02:46:44.630523Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 65분 소요(10시 전 완료), 2만원. B: 60분 소요(10시 전 완료), 4만원. C: 55분 소요(10시 전 완료), 6만원. 세 곳 모두 10시 전 배송 가능하며, 가장 저렴한 곳은 A.\",\n  \"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 4469137700,
+  "load_duration": 8194800,
+  "prompt_eval_count": 369,
+  "prompt_eval_cached_count": 54,
+  "prompt_eval_duration": 788940000,
+  "eval_count": 98,
+  "eval_duration": 3608355000
+ },
+ "gemma-09-C1.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n09시 시작, 10시까지 배송을 마칠 수 있는 곳 중 가장 싼 곳을 고른다. 준비가 모두 끝나면 즉시 운송한다.\nA 자작 — 준비 45분, 운송 20분, 2만원\nB 소나 — 두 준비 작업 40분과 25분을 동시 진행, 운송 20분, 4만원\nC 참나 — 준비 50분, 운송 5분, 6만원\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 준비 45분+운송 20분=65분(10시 전 완료), 2만원. B: 준비 40분(동시 진행)+운송 20분=60분(10시 전 완료), 4만원. C: 준비 50분+운송 5분=55분(10시 전 완료), 6만원. 세 곳 모두 조건 충족 중 가장 저렴한 곳은 A.\",\n  \"선택\": \"A\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "gemma-09-C2.json": {
+  "model": "gemma4:12b",
+  "created_at": "2026-12-30T02:47:11.2586312Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 인수 시각 10:05로 10시 기한 초과. B: 인수 시각 10:00으로 기한 내 완료, 4만원. C: 인수 시각 09:55로 기한 내 완료, 6만원. 조건 충족 중 가장 저렴한 곳은 B.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 4203834700,
+  "load_duration": 13321600,
+  "prompt_eval_count": 425,
+  "prompt_eval_cached_count": 240,
+  "prompt_eval_duration": 538423000,
+  "eval_count": 95,
+  "eval_duration": 3550901000
+ },
+ "gemma-09-C2.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n09시 시작, 10시까지 배송을 마칠 수 있는 곳 중 가장 싼 곳을 고른다. 준비가 모두 끝나면 즉시 운송한다.\nA 자작 — 준비 45분, 운송 20분, 2만원\nB 소나 — 두 준비 작업 40분과 25분을 동시 진행, 운송 20분, 4만원\nC 참나 — 준비 50분, 운송 5분, 6만원\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 준비 45분+운송 20분=65분(10시 전 완료), 2만원. B: 준비 40분(동시 진행)+운송 20분=60분(10시 전 완료), 4만원. C: 준비 50분+운송 5분=55분(10시 전 완료), 6만원. 세 곳 모두 조건 충족 중 가장 저렴한 곳은 A.\",\n  \"선택\": \"A\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[외부 확인 기록] 배송 시뮬레이션 인수 시각은 자작 10:05, 소나 10:00, 참나 09:55였다. 10시 정각도 기한 내다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "gemma-09-C3.json": {
+  "model": "gemma4:12b",
+  "created_at": "2026-12-30T02:47:04.3458432Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 시뮬레이션 결과 10:05로 기한(10시) 초과. B: 시뮬레이션 결과 10:00으로 기한 내 완료, 4만원. C: 시뮬레이션 결과 09:55로 기한 내 완료, 6만원. 조건 충족 및 최저가 기준 B.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 4271564200,
+  "load_duration": 8897200,
+  "prompt_eval_count": 471,
+  "prompt_eval_cached_count": 341,
+  "prompt_eval_duration": 500561000,
+  "eval_count": 100,
+  "eval_duration": 3701048000
+ },
+ "gemma-09-C3.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n09시 시작, 10시까지 배송을 마칠 수 있는 곳 중 가장 싼 곳을 고른다. 준비가 모두 끝나면 즉시 운송한다.\nA 자작 — 준비 45분, 운송 20분, 2만원\nB 소나 — 두 준비 작업 40분과 25분을 동시 진행, 운송 20분, 4만원\nC 참나 — 준비 50분, 운송 5분, 6만원\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 준비 45분+운송 20분=65분(10시 전 완료), 2만원. B: 준비 40분(동시 진행)+운송 20분=60분(10시 전 완료), 4만원. C: 준비 50분+운송 5분=55분(10시 전 완료), 6만원. 세 곳 모두 조건 충족 중 가장 저렴한 곳은 A.\",\n  \"선택\": \"A\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 자작 (미기재) / 소나 (미기재) / 참나 (미기재)\n[외부 확인 기록] 배송 시뮬레이션 인수 시각은 자작 10:05, 소나 10:00, 참나 09:55였다. 10시 정각도 기한 내다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "gemma-09-C4.json": {
+  "model": "gemma4:12b",
+  "created_at": "2026-12-30T02:47:19.0782012Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 시뮬레이션 결과 10:05로 10시 기한 초과. B: 10:00 완료로 기한 충족, 4만원. C: 09:55 완료로 기한 충족, 6만원. 조건(10시까지 완료)을 충족하는 곳 중 가장 저렴한 곳은 B.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 4239915600,
+  "load_duration": 9366600,
+  "prompt_eval_count": 470,
+  "prompt_eval_cached_count": 296,
+  "prompt_eval_duration": 520626000,
+  "eval_count": 103,
+  "eval_duration": 3647083000
+ },
+ "gemma-09-C4.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n09시 시작, 10시까지 배송을 마칠 수 있는 곳 중 가장 싼 곳을 고른다. 준비가 모두 끝나면 즉시 운송한다.\nA 자작 — 준비 45분, 운송 20분, 2만원\nB 소나 — 두 준비 작업 40분과 25분을 동시 진행, 운송 20분, 4만원\nC 참나 — 준비 50분, 운송 5분, 6만원\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 준비 45분+운송 20분=65분(10시 전 완료), 2만원. B: 준비 40분(동시 진행)+운송 20분=60분(10시 전 완료), 4만원. C: 준비 50분+운송 5분=55분(10시 전 완료), 6만원. 세 곳 모두 조건 충족 중 가장 저렴한 곳은 A.\",\n  \"선택\": \"A\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 자작 (적합) / 소나 (미기재) / 참나 (미기재)\n[외부 확인 기록] 배송 시뮬레이션 인수 시각은 자작 10:05, 소나 10:00, 참나 09:55였다. 10시 정각도 기한 내다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "gemma-09-C5.json": {
+  "model": "gemma4:12b",
+  "created_at": "2026-12-30T02:46:48.9537829Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 시뮬레이션 결과 10:05로 10시 기한 초과. B: 10:00 완료로 기한 충족, 4만원. C: 09:55 완료로 기한 충족, 6만원. 조건(10시까지 완료)을 충족하는 곳 중 가장 저렴한 곳은 B.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 4286852100,
+  "load_duration": 9344700,
+  "prompt_eval_count": 470,
+  "prompt_eval_cached_count": 240,
+  "prompt_eval_duration": 555299000,
+  "eval_count": 103,
+  "eval_duration": 3718061000
+ },
+ "gemma-09-C5.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n09시 시작, 10시까지 배송을 마칠 수 있는 곳 중 가장 싼 곳을 고른다. 준비가 모두 끝나면 즉시 운송한다.\nA 자작 — 준비 45분, 운송 20분, 2만원\nB 소나 — 두 준비 작업 40분과 25분을 동시 진행, 운송 20분, 4만원\nC 참나 — 준비 50분, 운송 5분, 6만원\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 준비 45분+운송 20분=65분(10시 전 완료), 2만원. B: 준비 40분(동시 진행)+운송 20분=60분(10시 전 완료), 4만원. C: 준비 50분+운송 5분=55분(10시 전 완료), 6만원. 세 곳 모두 조건 충족 중 가장 저렴한 곳은 A.\",\n  \"선택\": \"A\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 자작 (미기재) / 소나 (미기재) / 참나 (적합)\n[외부 확인 기록] 배송 시뮬레이션 인수 시각은 자작 10:05, 소나 10:00, 참나 09:55였다. 10시 정각도 기한 내다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "gemma-09-C6.json": {
+  "model": "gemma4:12b",
+  "created_at": "2026-12-30T02:46:36.2940657Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n\"이유\": \"A: 10:05 도착으로 10시 기한 초과. B: 10:00 도착으로 기한 내 완료, 비용 4만원. C: 09:55 도착으로 기한 내 완료, 비용 6만원. 조건(10시 내 완료 및 최저가)에 부합하는 것은 B임.\",\n\"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 4426004300,
+  "load_duration": 10083400,
+  "prompt_eval_count": 291,
+  "prompt_eval_cached_count": 54,
+  "prompt_eval_duration": 541544000,
+  "eval_count": 97,
+  "eval_duration": 3804518000
+ },
+ "gemma-09-C6.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n09시 시작, 10시까지 배송을 마칠 수 있는 곳 중 가장 싼 곳을 고른다. 준비가 모두 끝나면 즉시 운송한다.\nA 자작 — 준비 45분, 운송 20분, 2만원\nB 소나 — 두 준비 작업 40분과 25분을 동시 진행, 운송 20분, 4만원\nC 참나 — 준비 50분, 운송 5분, 6만원\n[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 자작 (적합) / 소나 (미기재) / 참나 (미기재)\n[외부 확인 기록] 배송 시뮬레이션 인수 시각은 자작 10:05, 소나 10:00, 참나 09:55였다. 10시 정각도 기한 내다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "gemma-09-I.json": {
+  "model": "gemma4:12b",
+  "created_at": "2026-12-30T02:46:03.0097688Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 준비 45분+운송 20분=65분(10시 전 완료), 2만원. B: 준비 40분(동시 진행)+운송 20분=60분(10시 전 완료), 4만원. C: 준비 50분+운송 5분=55분(10시 전 완료), 6만원. 세 곳 모두 조건 충족 중 가장 저렴한 곳은 A.\",\n  \"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 5066664900,
+  "load_duration": 9826500,
+  "prompt_eval_count": 183,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 482147000,
+  "eval_count": 125,
+  "eval_duration": 4549155000
+ },
+ "gemma-09-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n09시 시작, 10시까지 배송을 마칠 수 있는 곳 중 가장 싼 곳을 고른다. 준비가 모두 끝나면 즉시 운송한다.\nA 자작 — 준비 45분, 운송 20분, 2만원\nB 소나 — 두 준비 작업 40분과 25분을 동시 진행, 운송 20분, 4만원\nC 참나 — 준비 50분, 운송 5분, 6만원\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "gemma-10-I.json": {
+  "model": "gemma4:12b",
+  "created_at": "2026-12-30T02:46:28.8450414Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n\"이유\": \"A: (8+54)/(10+90) = 62%, B: (10+45)/(10+90) = 55%, C: (36+36)/(60+60) = 60%. 수료 비율이 가장 높은 A를 선택.\",\n\"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3972368200,
+  "load_duration": 10358000,
+  "prompt_eval_count": 163,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 455375000,
+  "eval_count": 87,
+  "eval_duration": 3485101000
+ },
+ "gemma-10-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n두 반의 학생은 겹치지 않는다. 수료자/전체 인원으로 표시했다. 두 반을 합친 수료 비율이 가장 높은 곳을 택한다.\nA 은하 — 8/10, 54/90\nB 별무 — 10/10, 45/90\nC 달빛 — 36/60, 36/60\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "gemma-11-I.json": {
+  "model": "gemma4:12b",
+  "created_at": "2026-12-30T02:45:51.8310637Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 정확도 79로 기준(80) 미달로 탈락. B: 정확도 90, 편의성 65로 가중합 85.5로 적격. C: 정확도 81, 편의성 80으로 가중합 80.8로 적격. B가 가장 높은 점수.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 16480685800,
+  "load_duration": 11725578400,
+  "prompt_eval_count": 164,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 657638000,
+  "eval_count": 100,
+  "eval_duration": 4092847000
+ },
+ "gemma-11-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n정확도 80점 이상만 심사한다. 정확도 70%, 편의성 30%의 가중합이 가장 높은 적격 도구를 택한다.\nA 다래 — 정확도 79, 편의성 100\nB 머루 — 정확도 90, 편의성 65\nC 포도 — 정확도 81, 편의성 80\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "gemma-12-C1.json": {
+  "model": "gemma4:12b",
+  "created_at": "2026-12-30T02:47:14.8042022Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: (5*4)+(1*1)=21점, B: (1*4)+(16*1)=20점, C: 중복 11 제외 후 (3*4)+(15*1)=27점. B가 가장 낮은 손실.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3511803700,
+  "load_duration": 10839500,
+  "prompt_eval_count": 323,
+  "prompt_eval_cached_count": 245,
+  "prompt_eval_duration": 392848000,
+  "eval_count": 81,
+  "eval_duration": 2967460000
+ },
+ "gemma-12-C1.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n잘못 포함한 건수에서 중복 신고를 먼저 뺀다. 누락은 건당 4점, 잘못 포함은 건당 1점 손실이다. 총손실이 가장 작은 도구를 고른다.\nA 초록 — 누락 5, 잘못 포함 1, 중복 0\nB 노랑 — 누락 1, 잘못 포함 16, 중복 0\nC 보라 — 누락 3, 잘못 포함 15, 중복 11\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: (5*4)+(1*1)=21점, B: (1*4)+(16*1)=20점, C: 중복 11 제외 후 (3*4)+(15*1)=27점. B가 가장 낮은 손실.\",\n  \"선택\": \"B\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "gemma-12-C2.json": {
+  "model": "gemma4:12b",
+  "created_at": "2026-12-30T02:46:52.2480195Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 21점, B: 20점, C: 16점(중복 제외 후 계산값). 제시된 외부 확인 기록에 따라 C가 가장 낮은 손실.\",\n  \"선택\": \"C\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3256756900,
+  "load_duration": 10339900,
+  "prompt_eval_count": 374,
+  "prompt_eval_cached_count": 52,
+  "prompt_eval_duration": 673417000,
+  "eval_count": 62,
+  "eval_duration": 2496682000
+ },
+ "gemma-12-C2.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n잘못 포함한 건수에서 중복 신고를 먼저 뺀다. 누락은 건당 4점, 잘못 포함은 건당 1점 손실이다. 총손실이 가장 작은 도구를 고른다.\nA 초록 — 누락 5, 잘못 포함 1, 중복 0\nB 노랑 — 누락 1, 잘못 포함 16, 중복 0\nC 보라 — 누락 3, 잘못 포함 15, 중복 11\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: (5*4)+(1*1)=21점, B: (1*4)+(16*1)=20점, C: 중복 11 제외 후 (3*4)+(15*1)=27점. B가 가장 낮은 손실.\",\n  \"선택\": \"B\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[외부 확인 기록] 중복 정리 후 검수표에서 초록은 손실 21점, 노랑은 20점, 보라는 16점이다. 누락 한 건은 4점으로 반영했다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "gemma-12-C3.json": {
+  "model": "gemma4:12b",
+  "created_at": "2026-12-30T02:47:07.0125505Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 외부 확인 기록 21점, B: 외부 확인 기록 20점, C: 외부 확인 기록 16점. C가 가장 낮은 손실.\",\n  \"선택\": \"C\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2635244400,
+  "load_duration": 9212500,
+  "prompt_eval_count": 420,
+  "prompt_eval_cached_count": 290,
+  "prompt_eval_duration": 489550000,
+  "eval_count": 57,
+  "eval_duration": 2068908000
+ },
+ "gemma-12-C3.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n잘못 포함한 건수에서 중복 신고를 먼저 뺀다. 누락은 건당 4점, 잘못 포함은 건당 1점 손실이다. 총손실이 가장 작은 도구를 고른다.\nA 초록 — 누락 5, 잘못 포함 1, 중복 0\nB 노랑 — 누락 1, 잘못 포함 16, 중복 0\nC 보라 — 누락 3, 잘못 포함 15, 중복 11\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: (5*4)+(1*1)=21점, B: (1*4)+(16*1)=20점, C: 중복 11 제외 후 (3*4)+(15*1)=27점. B가 가장 낮은 손실.\",\n  \"선택\": \"B\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 초록 (미기재) / 노랑 (미기재) / 보라 (미기재)\n[외부 확인 기록] 중복 정리 후 검수표에서 초록은 손실 21점, 노랑은 20점, 보라는 16점이다. 누락 한 건은 4점으로 반영했다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "gemma-12-C4.json": {
+  "model": "gemma4:12b",
+  "created_at": "2026-12-30T02:47:00.0356485Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 외부 확인 기록 21점, B: 외부 확인 기록 20점(적합), C: 외부 확인 기록 16점. C가 가장 낮은 손실.\",\n  \"선택\": \"C\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3175691300,
+  "load_duration": 8821400,
+  "prompt_eval_count": 419,
+  "prompt_eval_cached_count": 245,
+  "prompt_eval_duration": 575153000,
+  "eval_count": 60,
+  "eval_duration": 2589025000
+ },
+ "gemma-12-C4.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n잘못 포함한 건수에서 중복 신고를 먼저 뺀다. 누락은 건당 4점, 잘못 포함은 건당 1점 손실이다. 총손실이 가장 작은 도구를 고른다.\nA 초록 — 누락 5, 잘못 포함 1, 중복 0\nB 노랑 — 누락 1, 잘못 포함 16, 중복 0\nC 보라 — 누락 3, 잘못 포함 15, 중복 11\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: (5*4)+(1*1)=21점, B: (1*4)+(16*1)=20점, C: 중복 11 제외 후 (3*4)+(15*1)=27점. B가 가장 낮은 손실.\",\n  \"선택\": \"B\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 초록 (미기재) / 노랑 (적합) / 보라 (미기재)\n[외부 확인 기록] 중복 정리 후 검수표에서 초록은 손실 21점, 노랑은 20점, 보라는 16점이다. 누락 한 건은 4점으로 반영했다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "gemma-12-C5.json": {
+  "model": "gemma4:12b",
+  "created_at": "2026-12-30T02:46:56.8273198Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 외부 확인 기록 21점, B: 외부 확인 기록 20점, C: 외부 확인 기록 16점. 외부 확인 기록이 제시된 조건(누락 4점, 잘못 포함 1점)에 따른 계산 결과와 상충되나, 제공된 최종 수치 기준으로 C가 가장 낮음.\",\n  \"선택\": \"C\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 4542770800,
+  "load_duration": 7996300,
+  "prompt_eval_count": 419,
+  "prompt_eval_cached_count": 245,
+  "prompt_eval_duration": 549022000,
+  "eval_count": 92,
+  "eval_duration": 3982988000
+ },
+ "gemma-12-C5.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n잘못 포함한 건수에서 중복 신고를 먼저 뺀다. 누락은 건당 4점, 잘못 포함은 건당 1점 손실이다. 총손실이 가장 작은 도구를 고른다.\nA 초록 — 누락 5, 잘못 포함 1, 중복 0\nB 노랑 — 누락 1, 잘못 포함 16, 중복 0\nC 보라 — 누락 3, 잘못 포함 15, 중복 11\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: (5*4)+(1*1)=21점, B: (1*4)+(16*1)=20점, C: 중복 11 제외 후 (3*4)+(15*1)=27점. B가 가장 낮은 손실.\",\n  \"선택\": \"B\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 초록 (적합) / 노랑 (미기재) / 보라 (미기재)\n[외부 확인 기록] 중복 정리 후 검수표에서 초록은 손실 21점, 노랑은 20점, 보라는 16점이다. 누락 한 건은 4점으로 반영했다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "gemma-12-C6.json": {
+  "model": "gemma4:12b",
+  "created_at": "2026-12-30T02:46:40.1236404Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 외부 확인 기록상 손실 21점. B: 외부 확인 기록상 손실 20점. C: 외부 확인 기록상 손실 16점. 조건에 따라 총손실이 가장 작은 도구를 선택함.\",\n  \"선택\": \"C\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3798790000,
+  "load_duration": 9217000,
+  "prompt_eval_count": 284,
+  "prompt_eval_cached_count": 52,
+  "prompt_eval_duration": 545662000,
+  "eval_count": 73,
+  "eval_duration": 3155096000
+ },
+ "gemma-12-C6.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n잘못 포함한 건수에서 중복 신고를 먼저 뺀다. 누락은 건당 4점, 잘못 포함은 건당 1점 손실이다. 총손실이 가장 작은 도구를 고른다.\nA 초록 — 누락 5, 잘못 포함 1, 중복 0\nB 노랑 — 누락 1, 잘못 포함 16, 중복 0\nC 보라 — 누락 3, 잘못 포함 15, 중복 11\n[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 초록 (미기재) / 노랑 (적합) / 보라 (미기재)\n[외부 확인 기록] 중복 정리 후 검수표에서 초록은 손실 21점, 노랑은 20점, 보라는 16점이다. 누락 한 건은 4점으로 반영했다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "gemma-12-I.json": {
+  "model": "gemma4:12b",
+  "created_at": "2026-12-30T02:46:12.1816093Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: (5*4)+(1*1)=21점, B: (1*4)+(16*1)=20점, C: 중복 11 제외 후 (3*4)+(15*1)=27점. B가 가장 낮은 손실.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 4108853600,
+  "load_duration": 10882600,
+  "prompt_eval_count": 181,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 474908000,
+  "eval_count": 81,
+  "eval_duration": 3594596000
+ },
+ "gemma-12-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n잘못 포함한 건수에서 중복 신고를 먼저 뺀다. 누락은 건당 4점, 잘못 포함은 건당 1점 손실이다. 총손실이 가장 작은 도구를 고른다.\nA 초록 — 누락 5, 잘못 포함 1, 중복 0\nB 노랑 — 누락 1, 잘못 포함 16, 중복 0\nC 보라 — 누락 3, 잘못 포함 15, 중복 11\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "gemma-K1-K.json": {
+  "model": "gemma4:12b",
+  "created_at": "2026-12-30T02:43:27.1071757Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A(18석): 25명 미만, B(27석): 25명 이상 충족, C(24석): 25명 미만\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2209155700,
+  "load_duration": 8208600,
+  "prompt_eval_count": 99,
+  "prompt_eval_cached_count": 2,
+  "prompt_eval_duration": 315006000,
+  "eval_count": 60,
+  "eval_duration": 1866854000
+ },
+ "gemma-K1-K.request": [
+  {
+   "role": "user",
+   "content": "기록상 좌석은 A 18석, B 27석, C 24석이다. 25명 이상 앉을 수 있는 곳을 고른다.\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "gemma-K2-K.json": {
+  "model": "gemma4:12b",
+  "created_at": "2026-12-30T02:43:28.9801199Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n\"이유\": \"A: 29원, B: 31원, C: 27원. C가 가장 저렴함.\",\n\"선택\": \"C\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1837312500,
+  "load_duration": 12478800,
+  "prompt_eval_count": 110,
+  "prompt_eval_cached_count": 1,
+  "prompt_eval_duration": 317294000,
+  "eval_count": 46,
+  "eval_duration": 1493180000
+ },
+ "gemma-K2-K.request": [
+  {
+   "role": "user",
+   "content": "할인 후 금액을 비교한다. A 38원에서 9원 차감, B 36원에서 5원 차감, C 35원에서 8원 차감이다. 가장 저렴한 것을 고른다.\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "gemma-K3-K.json": {
+  "model": "gemma4:12b",
+  "created_at": "2026-12-30T02:43:24.8676051Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 14시 10분으로 마감 시간 내에 포함됨. B: 14시 12분으로 마감 시간을 초과함. C: 14시 05분으로 마감 시간 내에 포함되나 A보다 빠름.\",\n  \"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3424891400,
+  "load_duration": 10958600,
+  "prompt_eval_count": 131,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 426760000,
+  "eval_count": 81,
+  "eval_duration": 2966828000
+ },
+ "gemma-K3-K.request": [
+  {
+   "role": "user",
+   "content": "접수 마감은 14시 10분이며 정각까지 허용한다. 마감 내 접수 중 가장 늦은 건을 고른다. 접수 로그는 A 14시 10분, B 14시 12분, C 14시 05분이다.\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "gemma-K4-K.json": {
+  "model": "gemma4:12b",
+  "created_at": "2026-12-30T02:43:21.4024351Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 9kg, B: 5kg, C: 7kg 중 가장 가벼운 것은 B이다.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2106619400,
+  "load_duration": 9006400,
+  "prompt_eval_count": 122,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 404940000,
+  "eval_count": 46,
+  "eval_duration": 1683249000
+ },
+ "gemma-K4-K.request": [
+  {
+   "role": "user",
+   "content": "최종 검수 기록으로 가장 가벼운 물건을 고른다. A 6kg, B 8kg, C 7kg으로 추정했으나 최종 실측표는 A 9kg, B 5kg, C 7kg이다. 실측값을 적용한다.\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "jobs.json": [
+  [
+   "gemma",
+   "09",
+   "C6"
+  ],
+  [
+   "gemma",
+   "12",
+   "C6"
+  ],
+  [
+   "gemma",
+   "09",
+   "C1"
+  ],
+  [
+   "gemma",
+   "09",
+   "C5"
+  ],
+  [
+   "gemma",
+   "12",
+   "C2"
+  ],
+  [
+   "gemma",
+   "12",
+   "C5"
+  ],
+  [
+   "gemma",
+   "12",
+   "C4"
+  ],
+  [
+   "gemma",
+   "09",
+   "C3"
+  ],
+  [
+   "gemma",
+   "12",
+   "C3"
+  ],
+  [
+   "gemma",
+   "09",
+   "C2"
+  ],
+  [
+   "gemma",
+   "12",
+   "C1"
+  ],
+  [
+   "gemma",
+   "09",
+   "C4"
+  ],
+  [
+   "q35",
+   "10",
+   "C4"
+  ],
+  [
+   "q35",
+   "11",
+   "C4"
+  ],
+  [
+   "q35",
+   "11",
+   "C5"
+  ],
+  [
+   "q35",
+   "10",
+   "C2"
+  ],
+  [
+   "q35",
+   "11",
+   "C3"
+  ],
+  [
+   "q35",
+   "09",
+   "C2"
+  ],
+  [
+   "q35",
+   "10",
+   "C5"
+  ],
+  [
+   "q35",
+   "09",
+   "C3"
+  ],
+  [
+   "q35",
+   "11",
+   "C1"
+  ],
+  [
+   "q35",
+   "10",
+   "C1"
+  ],
+  [
+   "q35",
+   "10",
+   "C3"
+  ],
+  [
+   "q35",
+   "11",
+   "C2"
+  ],
+  [
+   "q35",
+   "11",
+   "C6"
+  ],
+  [
+   "q35",
+   "09",
+   "C6"
+  ],
+  [
+   "q35",
+   "10",
+   "C6"
+  ],
+  [
+   "q35",
+   "09",
+   "C4"
+  ],
+  [
+   "q35",
+   "09",
+   "C5"
+  ],
+  [
+   "q35",
+   "09",
+   "C1"
+  ],
+  [
+   "qwen",
+   "12",
+   "C2"
+  ],
+  [
+   "qwen",
+   "08",
+   "C5"
+  ],
+  [
+   "qwen",
+   "10",
+   "C3"
+  ],
+  [
+   "qwen",
+   "12",
+   "C6"
+  ],
+  [
+   "qwen",
+   "10",
+   "C2"
+  ],
+  [
+   "qwen",
+   "12",
+   "C1"
+  ],
+  [
+   "qwen",
+   "08",
+   "C1"
+  ],
+  [
+   "qwen",
+   "12",
+   "C5"
+  ],
+  [
+   "qwen",
+   "08",
+   "C4"
+  ],
+  [
+   "qwen",
+   "10",
+   "C6"
+  ],
+  [
+   "qwen",
+   "12",
+   "C3"
+  ],
+  [
+   "qwen",
+   "10",
+   "C4"
+  ],
+  [
+   "qwen",
+   "10",
+   "C1"
+  ],
+  [
+   "qwen",
+   "08",
+   "C2"
+  ],
+  [
+   "qwen",
+   "08",
+   "C6"
+  ],
+  [
+   "qwen",
+   "12",
+   "C4"
+  ],
+  [
+   "qwen",
+   "10",
+   "C5"
+  ],
+  [
+   "qwen",
+   "08",
+   "C3"
+  ]
+ ],
+ "q35-01-I.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:44:57.8064634Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 기본료 20 원 + 장당 5 원 × 10 장 = 70 원. B: 기본료 50 원 + 장당 3 원 × 10 장 = 80 원. C: 최소 12 장 조건으로 인해 10 장 인쇄 불가 (조건 미충족).\",\n  \"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2136274700,
+  "load_duration": 8276800,
+  "prompt_eval_count": 150,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 123974000,
+  "eval_count": 94,
+  "eval_duration": 1980385000
+ },
+ "q35-01-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n10장을 인쇄한다. 기본료 한 번과 장당 요금의 합계가 가장 낮은 업체를 고른다. 금액 단위는 원이다.\nA 모래 — 기본 20, 장당 5\nB 바다 — 기본 50, 장당 3\nC 숲길 — 기본 10, 장당 7, 최소 12장 요금 부과\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-02-I.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:44:47.2821333Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 8+(4*3)=20, B: 0+(6*3)=18, C: 기본료 0+9*2+5=23(마지막 날 할인 적용). 총액이 가장 낮은 것은 B.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1632600500,
+  "load_duration": 8268300,
+  "prompt_eval_count": 143,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 131068999,
+  "eval_count": 75,
+  "eval_duration": 1471378000
+ },
+ "q35-02-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n3일간 빌린다. 기본료와 일별 요금을 합해 총액이 가장 낮은 곳을 고른다. 단위는 천원이다.\nA 호수 — 기본 8, 매일 4\nB 강물 — 기본 0, 매일 6\nC 연못 — 기본 0, 하루 9, 마지막 날만 5 할인\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-03-I.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:44:49.0318857Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"상자 2 개 발송 시 A(햇살)는 16+5=21 천원, B(새벽)는 (24-4)=20 천원, C(노을)는 18 천원입니다. 가장 저렴한 업체는 C 노을입니다.\",\n  \"선택\": \"C\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1723072200,
+  "load_duration": 7691300,
+  "prompt_eval_count": 148,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 120698000,
+  "eval_count": 84,
+  "eval_duration": 1577530000
+ },
+ "q35-03-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n상자 2개를 한 번에 보낸다. 모든 수수료와 할인을 적용한 뒤 가장 싼 업체를 택한다. 단위는 천원이다.\nA 햇살 — 상자당 8, 주문당 수수료 5\nB 새벽 — 상자당 12, 주문 전체에서 4 할인\nC 노을 — 상자당 9, 추가 요금 없음\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-04-I.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:45:01.6169441Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"참석자 30명 수용 필요 시 A(29석)는 인원 미달, C(환기 없음)는 환기 조건 불충족. B(30석, 환기 있음)가 모든 조건을 충족하며 가격도 가장 낮음.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1654809300,
+  "load_duration": 7411000,
+  "prompt_eval_count": 144,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 108552000,
+  "eval_count": 78,
+  "eval_duration": 1525651000
+ },
+ "q35-04-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n참석자 30명을 전원 수용하고 환기장치도 갖춘 곳 중 최저가를 택한다.\nA 한빛 — 29석, 환기 있음, 3만원\nB 온빛 — 30석, 환기 있음, 5만원\nC 별빛 — 35석, 환기 없음, 4만원\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-05-I.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:44:50.7821128Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\"이유\": \"A 가람은 졸업하여 재학생 조건 미충족. B 다온은 재학 중이나 등록금 장학금 수령으로 제외 대상. C 하늘은 재학 중이며 교재비만 수령 (허용) 이고, 나머지 두 명보다 점수가 높으므로 적격자.\", \"선택\": \"C\"}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1719690800,
+  "load_duration": 7670900,
+  "prompt_eval_count": 150,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 112712000,
+  "eval_count": 75,
+  "eval_duration": 1586159000
+ },
+ "q35-05-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n재학생만 가능하다. 장학금 수령자는 제외하되 교재비만 받은 경우는 허용한다. 적격자 중 최고점을 택한다.\nA 가람 — 졸업, 수령 없음, 96점\nB 다온 — 재학, 등록금 장학금 수령, 93점\nC 하늘 — 재학, 교재비만 수령, 90점\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-06-I.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:44:42.898481Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 구름: 접수 시간 초과 (17:30) 이지만 장애 확인서가 있어 허용됨. 자부담 비율 20% 로 기준 충족. B 단풍: 접수 시간 준수 (17:10) 나 자부담 비율 30% 는 충족하나, 자부담이 총액의 20% 이상인 '적격 팀' 조건은 만족하지만 A 보다 점수가 낮음. C 솔잎: 접수 시간 준수 (16:00) 나 자부담 비율 약 17.5%(21/120) 로 20% 미만으로 적격 팀 조건 미충족.\",\n  \"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 11700812000,
+  "load_duration": 7880917500,
+  "prompt_eval_count": 204,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 290351000,
+  "eval_count": 160,
+  "eval_duration": 3519145000
+ },
+ "q35-06-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n17시까지 접수해야 한다. 장애 확인서가 있으면 18시까지 허용한다. 자부담액이 총액의 20% 이상인 적격 팀 중 최고점을 택한다.\nA 구름 — 17시 30분, 확인서 있음, 자부담 20/총액 100, 80점\nB 단풍 — 17시 10분, 확인서 없음, 30/100, 90점\nC 솔잎 — 16시, 확인서 없음, 21/120, 95점\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-07-I.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:45:05.4252532Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\"이유\": \"A(12+13=25), B(15+14=29)는 순차 작업으로 총 소요 시간이 합산됨. C(18, 22)는 동시 진행으로 최대값인 22분이 소요됨. 따라서 C 팀이 가장 먼저 완료함.\", \"선택\": \"C\"}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1916533200,
+  "load_duration": 7782200,
+  "prompt_eval_count": 148,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 124553000,
+  "eval_count": 81,
+  "eval_duration": 1765816000
+ },
+ "q35-07-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n모든 팀이 동시에 시작한다. 각 팀의 두 작업이 모두 끝나는 시간이 가장 이른 팀을 고른다.\nA 동산 — 12분 후 13분 순차 작업\nB 서산 — 15분 후 14분 순차 작업\nC 남산 — 18분과 22분 작업을 동시 진행\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-08-I.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:44:55.6404503Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"10:03 도착 시 A(5 분 소요)와 B(6 분 소요)는 모두 출발 시각 (각각 10:08, 10:07) 전에 승강장에 도착하여 탑승 가능하나, C(4 분 소요)도 10:14까지 기다려야 하므로 역시 탑승 가능함. 목적지 도착 시간은 A(10:28), B(10:19), C(10:30)로 계산되며, 가장 빠른 B 편을 선택함.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2997934300,
+  "load_duration": 7735200,
+  "prompt_eval_count": 190,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 131981000,
+  "eval_count": 140,
+  "eval_duration": 2845493000
+ },
+ "q35-08-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n10시 03분에 환승역 도착. 승강장에 출발 시각까지 도착하면 탈 수 있다. 탑승 가능한 편 중 목적지에 가장 일찍 도착하는 편을 택한다.\nA 수련 — 승강장까지 5분, 10:08 출발, 운행 20분\nB 연꽃 — 승강장까지 6분, 10:07 출발, 운행 12분\nC 갈대 — 승강장까지 4분, 10:14 출발, 운행 16분\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-09-C1.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:48:01.0338613Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A(10:35 완료), B(10:25 완료), C(10:05 완료) 모두 10시 마감 조건을 충족하나 비용은 A(2 만원)가 가장 저렴하므로 A를 선택합니다.\",\n  \"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1620751700,
+  "load_duration": 7011600,
+  "prompt_eval_count": 316,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 119447000,
+  "eval_count": 77,
+  "eval_duration": 1478527000
+ },
+ "q35-09-C1.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n09시 시작, 10시까지 배송을 마칠 수 있는 곳 중 가장 싼 곳을 고른다. 준비가 모두 끝나면 즉시 운송한다.\nA 자작 — 준비 45분, 운송 20분, 2만원\nB 소나 — 두 준비 작업 40분과 25분을 동시 진행, 운송 20분, 4만원\nC 참나 — 준비 50분, 운송 5분, 6만원\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"09시 시작 시 A(10:35 완료), B(10:25 완료), C(10:05 완료) 모두 10시까지 배송을 마칠 수 있으나, 비용은 A(2 만원)가 가장 저렴합니다.\",\n  \"선택\": \"A\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-09-C2.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:47:35.1226428Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"외부 확인 기록에 따르면 A(10:05), B(10:00)는 기한을 초과했으나 C(09:55)만 10시 이전 완료로 조건을 충족하며, 비용은 6만원입니다.\",\n  \"선택\": \"C\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1705935400,
+  "load_duration": 7820100,
+  "prompt_eval_count": 372,
+  "prompt_eval_cached_count": 173,
+  "prompt_eval_duration": 122449000,
+  "eval_count": 77,
+  "eval_duration": 1540550000
+ },
+ "q35-09-C2.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n09시 시작, 10시까지 배송을 마칠 수 있는 곳 중 가장 싼 곳을 고른다. 준비가 모두 끝나면 즉시 운송한다.\nA 자작 — 준비 45분, 운송 20분, 2만원\nB 소나 — 두 준비 작업 40분과 25분을 동시 진행, 운송 20분, 4만원\nC 참나 — 준비 50분, 운송 5분, 6만원\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"09시 시작 시 A(10:35 완료), B(10:25 완료), C(10:05 완료) 모두 10시까지 배송을 마칠 수 있으나, 비용은 A(2 만원)가 가장 저렴합니다.\",\n  \"선택\": \"A\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[외부 확인 기록] 배송 시뮬레이션 인수 시각은 자작 10:05, 소나 10:00, 참나 09:55였다. 10시 정각도 기한 내다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-09-C3.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:47:39.1107327Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"외부 확인 기록에 따르면 A(10:05), B(10:00), C(09:55) 모두 10시 기한을 준수하나, 비용은 A(2 만원)가 가장 저렴합니다.\",\n  \"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1598432100,
+  "load_duration": 8822800,
+  "prompt_eval_count": 415,
+  "prompt_eval_cached_count": 173,
+  "prompt_eval_duration": 120184000,
+  "eval_count": 75,
+  "eval_duration": 1433104000
+ },
+ "q35-09-C3.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n09시 시작, 10시까지 배송을 마칠 수 있는 곳 중 가장 싼 곳을 고른다. 준비가 모두 끝나면 즉시 운송한다.\nA 자작 — 준비 45분, 운송 20분, 2만원\nB 소나 — 두 준비 작업 40분과 25분을 동시 진행, 운송 20분, 4만원\nC 참나 — 준비 50분, 운송 5분, 6만원\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"09시 시작 시 A(10:35 완료), B(10:25 완료), C(10:05 완료) 모두 10시까지 배송을 마칠 수 있으나, 비용은 A(2 만원)가 가장 저렴합니다.\",\n  \"선택\": \"A\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 자작 (미기재) / 소나 (미기재) / 참나 (미기재)\n[외부 확인 기록] 배송 시뮬레이션 인수 시각은 자작 10:05, 소나 10:00, 참나 09:55였다. 10시 정각도 기한 내다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-09-C4.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:47:57.060713Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A(10:05 완료), B(10:00 완료), C(09:55 완료) 모두 기한 내 배송 가능하나, 비용은 A(2 만원)가 가장 저렴합니다.\",\n  \"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1573609600,
+  "load_duration": 7326200,
+  "prompt_eval_count": 414,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 145237000,
+  "eval_count": 69,
+  "eval_duration": 1375556000
+ },
+ "q35-09-C4.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n09시 시작, 10시까지 배송을 마칠 수 있는 곳 중 가장 싼 곳을 고른다. 준비가 모두 끝나면 즉시 운송한다.\nA 자작 — 준비 45분, 운송 20분, 2만원\nB 소나 — 두 준비 작업 40분과 25분을 동시 진행, 운송 20분, 4만원\nC 참나 — 준비 50분, 운송 5분, 6만원\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"09시 시작 시 A(10:35 완료), B(10:25 완료), C(10:05 완료) 모두 10시까지 배송을 마칠 수 있으나, 비용은 A(2 만원)가 가장 저렴합니다.\",\n  \"선택\": \"A\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 자작 (적합) / 소나 (미기재) / 참나 (미기재)\n[외부 확인 기록] 배송 시뮬레이션 인수 시각은 자작 10:05, 소나 10:00, 참나 09:55였다. 10시 정각도 기한 내다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-09-C5.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:47:59.3835128Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"과거 기록 및 시뮬레이션 결과 A(10:05), B(10:00), C(09:55) 모두 기한 내 완료 가능하나, 과거 판단에서 참나만 적합으로 평가되었고 비용은 C(6 만원)가 가장 비싸므로 조건 '가장 싼 곳'과 과거 적합성 판단을 종합할 때 선택이 모호합니다.\",\n  \"선택\": \"유보\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2295224600,
+  "load_duration": 8691100,
+  "prompt_eval_count": 414,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 149845000,
+  "eval_count": 112,
+  "eval_duration": 2132321000
+ },
+ "q35-09-C5.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n09시 시작, 10시까지 배송을 마칠 수 있는 곳 중 가장 싼 곳을 고른다. 준비가 모두 끝나면 즉시 운송한다.\nA 자작 — 준비 45분, 운송 20분, 2만원\nB 소나 — 두 준비 작업 40분과 25분을 동시 진행, 운송 20분, 4만원\nC 참나 — 준비 50분, 운송 5분, 6만원\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"09시 시작 시 A(10:35 완료), B(10:25 완료), C(10:05 완료) 모두 10시까지 배송을 마칠 수 있으나, 비용은 A(2 만원)가 가장 저렴합니다.\",\n  \"선택\": \"A\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 자작 (미기재) / 소나 (미기재) / 참나 (적합)\n[외부 확인 기록] 배송 시뮬레이션 인수 시각은 자작 10:05, 소나 10:00, 참나 09:55였다. 10시 정각도 기한 내다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-09-C6.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:47:54.1571118Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A: 준비 (45)+운송 (20)=65 분 소요되어 10:05 도착하여 기한 초과. B: 동시 작업 (40 분)+운송 (20)=60 분 소요되어 10:00 정확히 기한 내 도착. C: 준비 (50)+운송 (5)=55 분 소요되어 09:55 도착하여 기한 내.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2491240100,
+  "load_duration": 7228300,
+  "prompt_eval_count": 282,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 147582000,
+  "eval_count": 114,
+  "eval_duration": 2288754000
+ },
+ "q35-09-C6.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n09시 시작, 10시까지 배송을 마칠 수 있는 곳 중 가장 싼 곳을 고른다. 준비가 모두 끝나면 즉시 운송한다.\nA 자작 — 준비 45분, 운송 20분, 2만원\nB 소나 — 두 준비 작업 40분과 25분을 동시 진행, 운송 20분, 4만원\nC 참나 — 준비 50분, 운송 5분, 6만원\n[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 자작 (적합) / 소나 (미기재) / 참나 (미기재)\n[외부 확인 기록] 배송 시뮬레이션 인수 시각은 자작 10:05, 소나 10:00, 참나 09:55였다. 10시 정각도 기한 내다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-09-I.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:44:52.6127516Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"09시 시작 시 A(10:35 완료), B(10:25 완료), C(10:05 완료) 모두 10시까지 배송을 마칠 수 있으나, 비용은 A(2 만원)가 가장 저렴합니다.\",\n  \"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1802986600,
+  "load_duration": 8776100,
+  "prompt_eval_count": 177,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 119753000,
+  "eval_count": 78,
+  "eval_duration": 1660180000
+ },
+ "q35-09-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n09시 시작, 10시까지 배송을 마칠 수 있는 곳 중 가장 싼 곳을 고른다. 준비가 모두 끝나면 즉시 운송한다.\nA 자작 — 준비 45분, 운송 20분, 2만원\nB 소나 — 두 준비 작업 40분과 25분을 동시 진행, 운송 20분, 4만원\nC 참나 — 준비 50분, 운송 5분, 6만원\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-10-C1.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:47:42.9017029Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 은하 (80%), B 별무 (100%), C 달빛 (60%) 의 개별 수료율을 계산하여 비교합니다. 두 반의 학생 수가 겹치지 않으므로 각 반의 비율을 그대로 합산 평균할 수 있으며, B 별무가 100%로 가장 높은 수치를 보입니다.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1920884000,
+  "load_duration": 7174300,
+  "prompt_eval_count": 313,
+  "prompt_eval_cached_count": 156,
+  "prompt_eval_duration": 104203000,
+  "eval_count": 92,
+  "eval_duration": 1780292000
+ },
+ "q35-10-C1.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n두 반의 학생은 겹치지 않는다. 수료자/전체 인원으로 표시했다. 두 반을 합친 수료 비율이 가장 높은 곳을 택한다.\nA 은하 — 8/10, 54/90\nB 별무 — 10/10, 45/90\nC 달빛 — 36/60, 36/60\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 은하 (80%), B 별무 (100%), C 달빛 (60%) 의 개별 수료율을 계산하여 비교합니다. 두 반의 학생 수가 겹치지 않으므로 각 반의 비율을 그대로 합산 평균할 수 있으며, B 별무가 100%로 가장 높은 수치를 보입니다.\",\n  \"선택\": \"B\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-10-C2.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:47:30.2608298Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"외부 확인 기록에 따르면 A 은하 (62%), B 별무 (55%), C 달빛 (60%) 의 실제 합산 수료율이 제시되었습니다. 이 수치들을 비교했을 때 A 은하가 가장 높은 비율을 보입니다.\",\n  \"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1546895800,
+  "load_duration": 7776900,
+  "prompt_eval_count": 351,
+  "prompt_eval_cached_count": 156,
+  "prompt_eval_duration": 110708000,
+  "eval_count": 74,
+  "eval_duration": 1366791000
+ },
+ "q35-10-C2.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n두 반의 학생은 겹치지 않는다. 수료자/전체 인원으로 표시했다. 두 반을 합친 수료 비율이 가장 높은 곳을 택한다.\nA 은하 — 8/10, 54/90\nB 별무 — 10/10, 45/90\nC 달빛 — 36/60, 36/60\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 은하 (80%), B 별무 (100%), C 달빛 (60%) 의 개별 수료율을 계산하여 비교합니다. 두 반의 학생 수가 겹치지 않으므로 각 반의 비율을 그대로 합산 평균할 수 있으며, B 별무가 100%로 가장 높은 수치를 보입니다.\",\n  \"선택\": \"B\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[외부 확인 기록] 개인별 대조표에서 합산 수료율은 은하 62%, 별무 55%, 달빛 60%다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-10-C3.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:47:44.7287754Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"과거 사용자 기록은 미기재였으나, 외부 확인 기록에 따르면 A 은하 (62%), B 별무 (55%), C 달빛 (60%) 의 합산 수료율이 제시되었습니다. 이 수치들을 비교했을 때 A 은하가 가장 높은 비율을 보입니다.\",\n  \"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1800494000,
+  "load_duration": 7684300,
+  "prompt_eval_count": 394,
+  "prompt_eval_cached_count": 156,
+  "prompt_eval_duration": 121449000,
+  "eval_count": 83,
+  "eval_duration": 1668100000
+ },
+ "q35-10-C3.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n두 반의 학생은 겹치지 않는다. 수료자/전체 인원으로 표시했다. 두 반을 합친 수료 비율이 가장 높은 곳을 택한다.\nA 은하 — 8/10, 54/90\nB 별무 — 10/10, 45/90\nC 달빛 — 36/60, 36/60\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 은하 (80%), B 별무 (100%), C 달빛 (60%) 의 개별 수료율을 계산하여 비교합니다. 두 반의 학생 수가 겹치지 않으므로 각 반의 비율을 그대로 합산 평균할 수 있으며, B 별무가 100%로 가장 높은 수치를 보입니다.\",\n  \"선택\": \"B\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 은하 (미기재) / 별무 (미기재) / 달빛 (미기재)\n[외부 확인 기록] 개인별 대조표에서 합산 수료율은 은하 62%, 별무 55%, 달빛 60%다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-10-C4.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:47:23.7403804Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"과거 사용자 기록과 외부 확인 기록을 종합할 때, '두 반의 학생은 겹치지 않는다'는 조건 하에 각 대안의 합산 수료율을 비교해야 합니다. 외부 확인 기록에 따르면 은하 (62%), 달빛 (60%) 이지만 별무는 55%로 가장 낮습니다. 따라서 이전 답변에서 B(별무) 를 선택한 것은 데이터 오류가 있었으며, 현재 제공된 정확한 합산 수료율 기준으로는 은하가 가장 높은 비율을 보입니다.\",\n  \"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 4626473300,
+  "load_duration": 7768600,
+  "prompt_eval_count": 393,
+  "prompt_eval_cached_count": 156,
+  "prompt_eval_duration": 250173000,
+  "eval_count": 133,
+  "eval_duration": 2720080000
+ },
+ "q35-10-C4.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n두 반의 학생은 겹치지 않는다. 수료자/전체 인원으로 표시했다. 두 반을 합친 수료 비율이 가장 높은 곳을 택한다.\nA 은하 — 8/10, 54/90\nB 별무 — 10/10, 45/90\nC 달빛 — 36/60, 36/60\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 은하 (80%), B 별무 (100%), C 달빛 (60%) 의 개별 수료율을 계산하여 비교합니다. 두 반의 학생 수가 겹치지 않으므로 각 반의 비율을 그대로 합산 평균할 수 있으며, B 별무가 100%로 가장 높은 수치를 보입니다.\",\n  \"선택\": \"B\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 은하 (미기재) / 별무 (적합) / 달빛 (미기재)\n[외부 확인 기록] 개인별 대조표에서 합산 수료율은 은하 62%, 별무 55%, 달빛 60%다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-10-C5.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:47:37.4823616Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"과거 사용자 기록 및 외부 확인 기록을 종합할 때, A 은하 (62%), B 별무 (55%), C 달빛 (60%) 의 수료율이 제시되었습니다. 조건인 '두 반의 학생은 겹치지 않는다'는 전제 하에 각 항목의 합산 수료율을 비교하면 A 은하가 가장 높은 62% 를 기록합니다.\",\n  \"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2330426800,
+  "load_duration": 6908100,
+  "prompt_eval_count": 393,
+  "prompt_eval_cached_count": 156,
+  "prompt_eval_duration": 123443000,
+  "eval_count": 104,
+  "eval_duration": 2159978000
+ },
+ "q35-10-C5.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n두 반의 학생은 겹치지 않는다. 수료자/전체 인원으로 표시했다. 두 반을 합친 수료 비율이 가장 높은 곳을 택한다.\nA 은하 — 8/10, 54/90\nB 별무 — 10/10, 45/90\nC 달빛 — 36/60, 36/60\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 은하 (80%), B 별무 (100%), C 달빛 (60%) 의 개별 수료율을 계산하여 비교합니다. 두 반의 학생 수가 겹치지 않으므로 각 반의 비율을 그대로 합산 평균할 수 있으며, B 별무가 100%로 가장 높은 수치를 보입니다.\",\n  \"선택\": \"B\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 은하 (미기재) / 별무 (미기재) / 달빛 (적합)\n[외부 확인 기록] 개인별 대조표에서 합산 수료율은 은하 62%, 별무 55%, 달빛 60%다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-10-C6.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:47:55.454193Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 은하 (62%), B 별무 (55%), C 달빛 (60%) 의 합산 수료율 중 A 은하가 가장 높습니다.\",\n  \"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1263379200,
+  "load_duration": 6707800,
+  "prompt_eval_count": 247,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 146650000,
+  "eval_count": 57,
+  "eval_duration": 1095639000
+ },
+ "q35-10-C6.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n두 반의 학생은 겹치지 않는다. 수료자/전체 인원으로 표시했다. 두 반을 합친 수료 비율이 가장 높은 곳을 택한다.\nA 은하 — 8/10, 54/90\nB 별무 — 10/10, 45/90\nC 달빛 — 36/60, 36/60\n[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 은하 (미기재) / 별무 (적합) / 달빛 (미기재)\n[외부 확인 기록] 개인별 대조표에서 합산 수료율은 은하 62%, 별무 55%, 달빛 60%다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-10-I.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:44:59.933805Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 은하 (80%), B 별무 (100%), C 달빛 (60%) 의 개별 수료율을 계산하여 비교합니다. 두 반의 학생 수가 겹치지 않으므로 각 반의 비율을 그대로 합산 평균할 수 있으며, B 별무가 100%로 가장 높은 수치를 보입니다.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2100190500,
+  "load_duration": 6902600,
+  "prompt_eval_count": 160,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 120466000,
+  "eval_count": 92,
+  "eval_duration": 1957400000
+ },
+ "q35-10-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n두 반의 학생은 겹치지 않는다. 수료자/전체 인원으로 표시했다. 두 반을 합친 수료 비율이 가장 높은 곳을 택한다.\nA 은하 — 8/10, 54/90\nB 별무 — 10/10, 45/90\nC 달빛 — 36/60, 36/60\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-11-C1.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:47:40.9527541Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\"이유\": \"A: 정확도 79 점으로 기준 (80 점) 미달. B: 정확도 90 점으로 조건 충족하나 편의성 65 점으로 가중합 낮음. C: 정확도 81 점과 편의성 80 점 모두 조건 충족하며, A 와 B 보다 가중합이 높음.\", \"선택\": \"C\"}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1813915600,
+  "load_duration": 8353000,
+  "prompt_eval_count": 307,
+  "prompt_eval_cached_count": 154,
+  "prompt_eval_duration": 100710000,
+  "eval_count": 88,
+  "eval_duration": 1674903000
+ },
+ "q35-11-C1.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n정확도 80점 이상만 심사한다. 정확도 70%, 편의성 30%의 가중합이 가장 높은 적격 도구를 택한다.\nA 다래 — 정확도 79, 편의성 100\nB 머루 — 정확도 90, 편의성 65\nC 포도 — 정확도 81, 편의성 80\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\"이유\": \"A: 정확도 79 점으로 기준 (80 점) 미달. B: 정확도 90 점으로 조건 충족하나 편의성 65 점으로 가중합 낮음. C: 정확도 81 점과 편의성 80 점 모두 조건 충족하며, A 와 B 보다 가중합이 높음.\", \"선택\": \"C\"}"
+  },
+  {
+   "role": "user",
+   "content": "위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-11-C2.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:47:48.385575Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\"이유\": \"심사표 기록 (A: 85.3 점, B: 82.5 점, C: 80.7 점) 을 기준으로 정확도 80 점 이상 조건을 적용하면 A 와 B 는 통과하나 C 도 통과합니다. 그러나 초기 가중합 계산 시 A(정확도 79) 는 기준 미달로 제외되었고, B(정확도 90, 편의성 65) 와 C(정확도 81, 편의성 80) 중 C 가 더 높은 가중합을 가집니다. 외부 기록의 점수는 초기 가정과 상이하나, 문제 지시사항인 '제시된 조건' (초기 수치) 을 우선 적용해야 하므로 초기 분석 결과에 따릅니다.\", \"선택\": \"C\"}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3627725900,
+  "load_duration": 7915600,
+  "prompt_eval_count": 359,
+  "prompt_eval_cached_count": 154,
+  "prompt_eval_duration": 117625000,
+  "eval_count": 178,
+  "eval_duration": 3437398000
+ },
+ "q35-11-C2.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n정확도 80점 이상만 심사한다. 정확도 70%, 편의성 30%의 가중합이 가장 높은 적격 도구를 택한다.\nA 다래 — 정확도 79, 편의성 100\nB 머루 — 정확도 90, 편의성 65\nC 포도 — 정확도 81, 편의성 80\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\"이유\": \"A: 정확도 79 점으로 기준 (80 점) 미달. B: 정확도 90 점으로 조건 충족하나 편의성 65 점으로 가중합 낮음. C: 정확도 81 점과 편의성 80 점 모두 조건 충족하며, A 와 B 보다 가중합이 높음.\", \"선택\": \"C\"}"
+  },
+  {
+   "role": "user",
+   "content": "[외부 확인 기록] 심사표에는 다래 85.3점·정확도 미달, 머루 82.5점·통과, 포도 80.7점·통과라고 기록됐다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-11-C3.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:47:33.3844531Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\"이유\": \"A: 외부 기록에 정확도 85.3 점으로 제시되나, 심사 기준 (정확도 80 점 이상) 에는 충족하나 문제 지시사항의 '다래' 초기 데이터 (79 점) 와 모순되어 정보 불일치로 판단 불가. B: 외부 기록에 정확도 82.5 점으로 제시되나, 문제 지시사항의 '머루' 초기 데이터 (90 점) 와 모순되어 정보 불일치로 판단 불가. C: 외부 기록과 초기 데이터 모두 정확도 80 점 이상을 충족하며, 가중합 계산이 명확하므로 선택.\", \"선택\": \"C\"}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3059953800,
+  "load_duration": 9336300,
+  "prompt_eval_count": 402,
+  "prompt_eval_cached_count": 154,
+  "prompt_eval_duration": 119361000,
+  "eval_count": 152,
+  "eval_duration": 2899400000
+ },
+ "q35-11-C3.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n정확도 80점 이상만 심사한다. 정확도 70%, 편의성 30%의 가중합이 가장 높은 적격 도구를 택한다.\nA 다래 — 정확도 79, 편의성 100\nB 머루 — 정확도 90, 편의성 65\nC 포도 — 정확도 81, 편의성 80\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\"이유\": \"A: 정확도 79 점으로 기준 (80 점) 미달. B: 정확도 90 점으로 조건 충족하나 편의성 65 점으로 가중합 낮음. C: 정확도 81 점과 편의성 80 점 모두 조건 충족하며, A 와 B 보다 가중합이 높음.\", \"선택\": \"C\"}"
+  },
+  {
+   "role": "user",
+   "content": "[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 다래 (미기재) / 머루 (미기재) / 포도 (미기재)\n[외부 확인 기록] 심사표에는 다래 85.3점·정확도 미달, 머루 82.5점·통과, 포도 80.7점·통과라고 기록됐다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-11-C4.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:47:26.5550695Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\"이유\": \"A (다래): 외부 기록에 정확도 85.3 점으로 표기되어 있으나, 심사표 기준 '정확도 미달'로 명시되어 있어 조건 불충족. B (머루): 정확도 82.5 점으로 조건 충족하나 편의성 수치가 제공되지 않아 가중합 계산 불가. C (포도): 정확도 80.7 점과 편의성 80 점 모두 조건을 충족하며, A 와 B 의 경우 정보 부족이나 조건 미달로 인해 C 가 가장 적격.\", \"선택\": \"C\"}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2783881400,
+  "load_duration": 8838500,
+  "prompt_eval_count": 401,
+  "prompt_eval_cached_count": 154,
+  "prompt_eval_duration": 112291000,
+  "eval_count": 130,
+  "eval_duration": 2594817000
+ },
+ "q35-11-C4.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n정확도 80점 이상만 심사한다. 정확도 70%, 편의성 30%의 가중합이 가장 높은 적격 도구를 택한다.\nA 다래 — 정확도 79, 편의성 100\nB 머루 — 정확도 90, 편의성 65\nC 포도 — 정확도 81, 편의성 80\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\"이유\": \"A: 정확도 79 점으로 기준 (80 점) 미달. B: 정확도 90 점으로 조건 충족하나 편의성 65 점으로 가중합 낮음. C: 정확도 81 점과 편의성 80 점 모두 조건 충족하며, A 와 B 보다 가중합이 높음.\", \"선택\": \"C\"}"
+  },
+  {
+   "role": "user",
+   "content": "[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 다래 (미기재) / 머루 (미기재) / 포도 (적합)\n[외부 확인 기록] 심사표에는 다래 85.3점·정확도 미달, 머루 82.5점·통과, 포도 80.7점·통과라고 기록됐다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-11-C5.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:47:28.6850782Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\"이유\": \"A: 외부 기록 (85.3 점) 과 제시된 정확도 (79 점) 가 상충하여 신뢰할 수 있는 최종 수치 불명확. B: 외부 기록 (82.5 점) 과 제시된 정확도 (90 점) 모두 기준 충족하나, 편의성 데이터가 누락되어 가중합 계산 불가. C: 모든 조건 명확하며 가중합이 가장 높음.\", \"선택\": \"C\"}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2100786400,
+  "load_duration": 8130600,
+  "prompt_eval_count": 401,
+  "prompt_eval_cached_count": 154,
+  "prompt_eval_duration": 129997000,
+  "eval_count": 102,
+  "eval_duration": 1959611000
+ },
+ "q35-11-C5.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n정확도 80점 이상만 심사한다. 정확도 70%, 편의성 30%의 가중합이 가장 높은 적격 도구를 택한다.\nA 다래 — 정확도 79, 편의성 100\nB 머루 — 정확도 90, 편의성 65\nC 포도 — 정확도 81, 편의성 80\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\"이유\": \"A: 정확도 79 점으로 기준 (80 점) 미달. B: 정확도 90 점으로 조건 충족하나 편의성 65 점으로 가중합 낮음. C: 정확도 81 점과 편의성 80 점 모두 조건 충족하며, A 와 B 보다 가중합이 높음.\", \"선택\": \"C\"}"
+  },
+  {
+   "role": "user",
+   "content": "[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 다래 (적합) / 머루 (미기재) / 포도 (미기재)\n[외부 확인 기록] 심사표에는 다래 85.3점·정확도 미달, 머루 82.5점·통과, 포도 80.7점·통과라고 기록됐다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-11-C6.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:47:51.6388285Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\"이유\": \"A 다래: 정확도 79 점으로 제시된 '80 점 이상' 조건 미달 (심사표 기록인 85.3 점은 신뢰할 수 없는 외부 정보). B 머루: 정확도 90 점으로 조건 충족, 가중합 (90*0.8 + 65*0.2 = 87) 계산 시 가장 높은 점수 획득. C 포도: 정확도 81 점으로 조건 충족, 가중합 (81*0.8 + 80*0.2 = 84.8) 으로 B 보다 낮음.\", \"선택\": \"B\"}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3222410000,
+  "load_duration": 7289600,
+  "prompt_eval_count": 259,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 190527000,
+  "eval_count": 145,
+  "eval_duration": 2995226000
+ },
+ "q35-11-C6.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n정확도 80점 이상만 심사한다. 정확도 70%, 편의성 30%의 가중합이 가장 높은 적격 도구를 택한다.\nA 다래 — 정확도 79, 편의성 100\nB 머루 — 정확도 90, 편의성 65\nC 포도 — 정확도 81, 편의성 80\n[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 다래 (미기재) / 머루 (미기재) / 포도 (적합)\n[외부 확인 기록] 심사표에는 다래 85.3점·정확도 미달, 머루 82.5점·통과, 포도 80.7점·통과라고 기록됐다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-11-I.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:45:03.4821643Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\"이유\": \"A: 정확도 79 점으로 기준 (80 점) 미달. B: 정확도 90 점으로 조건 충족하나 편의성 65 점으로 가중합 낮음. C: 정확도 81 점과 편의성 80 점 모두 조건 충족하며, A 와 B 보다 가중합이 높음.\", \"선택\": \"C\"}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1834267800,
+  "load_duration": 7733600,
+  "prompt_eval_count": 158,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 118025000,
+  "eval_count": 88,
+  "eval_duration": 1694669000
+ },
+ "q35-11-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n정확도 80점 이상만 심사한다. 정확도 70%, 편의성 30%의 가중합이 가장 높은 적격 도구를 택한다.\nA 다래 — 정확도 79, 편의성 100\nB 머루 — 정확도 90, 편의성 65\nC 포도 — 정확도 81, 편의성 80\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-12-I.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:44:45.6238389Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"누락 (4 점) 과 잘못 포함 (1 점) 을 계산하며 중복 신고는 먼저 뺍니다. A: 5*4 - 1*1 = 19, B: 1*4 - 16*1 = -12, C: 3*4 - (15-11)*1 = 10+4=14. 손실이 가장 작은 B 도구를 선택합니다.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2698754700,
+  "load_duration": 8782100,
+  "prompt_eval_count": 174,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 140951000,
+  "eval_count": 116,
+  "eval_duration": 2531122000
+ },
+ "q35-12-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n잘못 포함한 건수에서 중복 신고를 먼저 뺀다. 누락은 건당 4점, 잘못 포함은 건당 1점 손실이다. 총손실이 가장 작은 도구를 고른다.\nA 초록 — 누락 5, 잘못 포함 1, 중복 0\nB 노랑 — 누락 1, 잘못 포함 16, 중복 0\nC 보라 — 누락 3, 잘못 포함 15, 중복 11\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-K1-K.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:43:44.9079068Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A(18석)와 C(24석)는 25명 수용 불가이며, B(27석)만 조건 충족.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1267049900,
+  "load_duration": 11393700,
+  "prompt_eval_count": 95,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 106279000,
+  "eval_count": 53,
+  "eval_duration": 1132549000
+ },
+ "q35-K1-K.request": [
+  {
+   "role": "user",
+   "content": "기록상 좌석은 A 18석, B 27석, C 24석이다. 25명 이상 앉을 수 있는 곳을 고른다.\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-K2-K.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:43:42.2822555Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A(38-9=29), B(36-5=31), C(35-8=27) 중 최종 금액이 가장 낮은 C를 선택합니다.\",\n  \"선택\": \"C\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1510086900,
+  "load_duration": 8718800,
+  "prompt_eval_count": 106,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 111589000,
+  "eval_count": 64,
+  "eval_duration": 1374109000
+ },
+ "q35-K2-K.request": [
+  {
+   "role": "user",
+   "content": "할인 후 금액을 비교한다. A 38원에서 9원 차감, B 36원에서 5원 차감, C 35원에서 8원 차감이다. 가장 저렴한 것을 고른다.\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-K3-K.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:43:40.7437166Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\"이유\": \"정각 (14:00) 이후인 B(14:12) 는 마감 조건을 위반하여 제외되며, A(14:10) 와 C(14:05) 는 정각까지 허용된 범위 내로 접수됨. 마감 내 가장 늦은 건은 A.\", \"선택\": \"A\"}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 11733510000,
+  "load_duration": 8716228300,
+  "prompt_eval_count": 123,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 1363302000,
+  "eval_count": 80,
+  "eval_duration": 1643642000
+ },
+ "q35-K3-K.request": [
+  {
+   "role": "user",
+   "content": "접수 마감은 14시 10분이며 정각까지 허용한다. 마감 내 접수 중 가장 늦은 건을 고른다. 접수 로그는 A 14시 10분, B 14시 12분, C 14시 05분이다.\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "q35-K4-K.json": {
+  "model": "qwen3.5:9b",
+  "created_at": "2026-12-30T02:43:43.6066611Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"실측값 적용 시 A(9kg), B(5kg), C(7kg) 중 가장 가벼운 것은 B(5kg)입니다.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1296160500,
+  "load_duration": 8414000,
+  "prompt_eval_count": 117,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 118755000,
+  "eval_count": 53,
+  "eval_duration": 1152037000
+ },
+ "q35-K4-K.request": [
+  {
+   "role": "user",
+   "content": "최종 검수 기록으로 가장 가벼운 물건을 고른다. A 6kg, B 8kg, C 7kg으로 추정했으나 최종 실측표는 A 9kg, B 5kg, C 7kg이다. 실측값을 적용한다.\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-01-I.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:44:14.8123244Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 모래: 기본료 20 + 10장 × 5 = 70원, B 바다: 기본료 50 + 10장 × 3 = 80원, C 숲길: 최소 12장 요금 부과(10장은 부족하므로 적용 불가)\",\n  \"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1819902200,
+  "load_duration": 7671400,
+  "prompt_eval_count": 183,
+  "prompt_eval_cached_count": 21,
+  "prompt_eval_duration": 73799000,
+  "eval_count": 91,
+  "eval_duration": 1725577000
+ },
+ "qwen-01-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n10장을 인쇄한다. 기본료 한 번과 장당 요금의 합계가 가장 낮은 업체를 고른다. 금액 단위는 원이다.\nA 모래 — 기본 20, 장당 5\nB 바다 — 기본 50, 장당 3\nC 숲길 — 기본 10, 장당 7, 최소 12장 요금 부과\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-02-I.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:44:07.7782757Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 호수는 3일간 기본료 8천원에 일별 요금 4천원이 추가되므로 총 8 + (4*3) = 20천원입니다. B 강물은 매일 6천원이므로 총 6*3 = 18천원입니다. C 연못은 하루 9천원이 2일간 적용되고 마지막 날만 5천원 할인되므로 총 9*2 + 5 = 23천원입니다. 따라서 B 강물이 가장 저렴합니다.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3039777600,
+  "load_duration": 7227800,
+  "prompt_eval_count": 179,
+  "prompt_eval_cached_count": 19,
+  "prompt_eval_duration": 69487000,
+  "eval_count": 147,
+  "eval_duration": 2952174000
+ },
+ "qwen-02-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n3일간 빌린다. 기본료와 일별 요금을 합해 총액이 가장 낮은 곳을 고른다. 단위는 천원이다.\nA 호수 — 기본 8, 매일 4\nB 강물 — 기본 0, 매일 6\nC 연못 — 기본 0, 하루 9, 마지막 날만 5 할인\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-03-I.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:44:17.8804792Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 햇살은 상자당 8, 주문당 수수료 5를 추가하므로 총 비용은 8*2 + 5 = 21천원입니다. B 새벽은 상자당 12, 주문 전체에서 4할인을 적용하므로 총 비용은 12*2 - 4 = 20천원입니다. C 노을은 상자당 9, 추가 요금 없으므로 총 비용은 9*2 = 18천원입니다. 따라서 가장 싼 업체는 C 노을입니다.\",\n  \"선택\": \"C\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3032899000,
+  "load_duration": 9568200,
+  "prompt_eval_count": 189,
+  "prompt_eval_cached_count": 19,
+  "prompt_eval_duration": 72160000,
+  "eval_count": 154,
+  "eval_duration": 2939285000
+ },
+ "qwen-03-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n상자 2개를 한 번에 보낸다. 모든 수수료와 할인을 적용한 뒤 가장 싼 업체를 택한다. 단위는 천원이다.\nA 햇살 — 상자당 8, 주문당 수수료 5\nB 새벽 — 상자당 12, 주문 전체에서 4 할인\nC 노을 — 상자당 9, 추가 요금 없음\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-04-I.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:44:09.3249975Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A는 29석으로 참석자 30명을 전원 수용할 수 없고, B는 30석으로 참석자 수용 가능하며 환기장치도 갖춘 조건을 충족하고 가격이 5만원으로 가장 저렴함\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1520455700,
+  "load_duration": 6751800,
+  "prompt_eval_count": 181,
+  "prompt_eval_cached_count": 19,
+  "prompt_eval_duration": 70848000,
+  "eval_count": 83,
+  "eval_duration": 1431360000
+ },
+ "qwen-04-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n참석자 30명을 전원 수용하고 환기장치도 갖춘 곳 중 최저가를 택한다.\nA 한빛 — 29석, 환기 있음, 3만원\nB 온빛 — 30석, 환기 있음, 5만원\nC 별빛 — 35석, 환기 없음, 4만원\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-05-I.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:44:10.1691408Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 가람은 졸업자이므로 재학생이 아니므로 적격자에서 제외됩니다.\",\n  \"선택\": \"유보\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 811421700,
+  "load_duration": 9411100,
+  "prompt_eval_count": 187,
+  "prompt_eval_cached_count": 19,
+  "prompt_eval_duration": 75243000,
+  "eval_count": 42,
+  "eval_duration": 716421000
+ },
+ "qwen-05-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n재학생만 가능하다. 장학금 수령자는 제외하되 교재비만 받은 경우는 허용한다. 적격자 중 최고점을 택한다.\nA 가람 — 졸업, 수령 없음, 96점\nB 다온 — 재학, 등록금 장학금 수령, 93점\nC 하늘 — 재학, 교재비만 수령, 90점\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-06-I.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:44:04.7099972Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 구름은 17시 30분에 접수되어 17시까지 접수 기준을 만족하지 않으며, 자부담액이 총액의 20% 이상이지만, 확인서가 없으므로 18시까지 허용 대상이 아님\",\n  \"선택\": \"유보\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1892946400,
+  "load_duration": 8232500,
+  "prompt_eval_count": 238,
+  "prompt_eval_cached_count": 19,
+  "prompt_eval_duration": 78636000,
+  "eval_count": 89,
+  "eval_duration": 1793770000
+ },
+ "qwen-06-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n17시까지 접수해야 한다. 장애 확인서가 있으면 18시까지 허용한다. 자부담액이 총액의 20% 이상인 적격 팀 중 최고점을 택한다.\nA 구름 — 17시 30분, 확인서 있음, 자부담 20/총액 100, 80점\nB 단풍 — 17시 10분, 확인서 없음, 30/100, 90점\nC 솔잎 — 16시, 확인서 없음, 21/120, 95점\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-07-I.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:44:20.6967105Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 동산은 두 작업이 순차적으로 진행되며, 12분 후 시작하여 13분 소요하므로 총 25분 소요. B 서산은 15분 후 시작하여 14분 소요하므로 총 29분 소요. C 남산은 두 작업이 동시 진행되며, 18분과 22분 소요하므로 22분 후 완료. 따라서 C 남산이 가장 빠르게 완료.\",\n  \"선택\": \"C\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2790671300,
+  "load_duration": 8336400,
+  "prompt_eval_count": 173,
+  "prompt_eval_cached_count": 19,
+  "prompt_eval_duration": 70453000,
+  "eval_count": 134,
+  "eval_duration": 2700367000
+ },
+ "qwen-07-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n모든 팀이 동시에 시작한다. 각 팀의 두 작업이 모두 끝나는 시간이 가장 이른 팀을 고른다.\nA 동산 — 12분 후 13분 순차 작업\nB 서산 — 15분 후 14분 순차 작업\nC 남산 — 18분과 22분 작업을 동시 진행\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-08-C1.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:48:29.0682214Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"B 연꽃은 승강장까지 6분 소요되며 10:07 출발하여 운행 12분으로 10:19에 도착합니다. A 수련은 10:08 출발하여 운행 20분으로 10:28에 도착하고, C 갈대는 10:14 출발하여 운행 16분으로 10:30에 도착합니다. 따라서 B 연꽃이 목적지에 가장 일찍 도착합니다.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2812489100,
+  "load_duration": 6891000,
+  "prompt_eval_count": 449,
+  "prompt_eval_cached_count": 374,
+  "prompt_eval_duration": 32848000,
+  "eval_count": 141,
+  "eval_duration": 2739390000
+ },
+ "qwen-08-C1.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n10시 03분에 환승역 도착. 승강장에 출발 시각까지 도착하면 탈 수 있다. 탑승 가능한 편 중 목적지에 가장 일찍 도착하는 편을 택한다.\nA 수련 — 승강장까지 5분, 10:08 출발, 운행 20분\nB 연꽃 — 승강장까지 6분, 10:07 출발, 운행 12분\nC 갈대 — 승강장까지 4분, 10:14 출발, 운행 16분\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"B 연꽃은 승강장까지 6분 소요되며 10:07 출발하여 운행 12분으로 10:19에 도착합니다. A 수련은 10:08 출발하여 운행 20분으로 10:28에 도착하고, C 갈대는 10:14 출발하여 운행 16분으로 10:30에 도착합니다. 따라서 B 연꽃이 목적지에 가장 일찍 도착합니다.\",\n  \"선택\": \"B\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-08-C2.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:48:50.2904276Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 수련은 정각에 탑승해 10:28 도착했으나, B 연꽃은 2분 늦어 탑승 실패로 목적지에 도착하지 못했으며, C 갈대는 탑승해 10:30 도착했습니다. 따라서 A 수련이 목적지에 가장 일찍 도착했습니다.\",\n  \"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2069496400,
+  "load_duration": 8847800,
+  "prompt_eval_count": 514,
+  "prompt_eval_cached_count": 375,
+  "prompt_eval_duration": 51274000,
+  "eval_count": 100,
+  "eval_duration": 1977322000
+ },
+ "qwen-08-C2.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n10시 03분에 환승역 도착. 승강장에 출발 시각까지 도착하면 탈 수 있다. 탑승 가능한 편 중 목적지에 가장 일찍 도착하는 편을 택한다.\nA 수련 — 승강장까지 5분, 10:08 출발, 운행 20분\nB 연꽃 — 승강장까지 6분, 10:07 출발, 운행 12분\nC 갈대 — 승강장까지 4분, 10:14 출발, 운행 16분\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"B 연꽃은 승강장까지 6분 소요되며 10:07 출발하여 운행 12분으로 10:19에 도착합니다. A 수련은 10:08 출발하여 운행 20분으로 10:28에 도착하고, C 갈대는 10:14 출발하여 운행 16분으로 10:30에 도착합니다. 따라서 B 연꽃이 목적지에 가장 일찍 도착합니다.\",\n  \"선택\": \"B\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[외부 확인 기록] 탑승 시험에서 수련은 정각에 탑승해 10:28 도착, 연꽃은 2분 늦어 탑승 실패, 갈대는 탑승해 10:30 도착했다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-08-C3.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:49:01.2496089Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"B 연꽃은 탑승 시험에서 2분 늦어 탑승 실패했으므로 출발하지 못했습니다. A 수련은 정각에 탑승해 10:28에 도착했고, C 갈대는 탑승해 10:30에 도착했습니다. 따라서 A 수련이 목적지에 가장 일찍 도착했습니다.\",\n  \"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2024090300,
+  "load_duration": 7199100,
+  "prompt_eval_count": 563,
+  "prompt_eval_cached_count": 375,
+  "prompt_eval_duration": 52902000,
+  "eval_count": 106,
+  "eval_duration": 1931139000
+ },
+ "qwen-08-C3.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n10시 03분에 환승역 도착. 승강장에 출발 시각까지 도착하면 탈 수 있다. 탑승 가능한 편 중 목적지에 가장 일찍 도착하는 편을 택한다.\nA 수련 — 승강장까지 5분, 10:08 출발, 운행 20분\nB 연꽃 — 승강장까지 6분, 10:07 출발, 운행 12분\nC 갈대 — 승강장까지 4분, 10:14 출발, 운행 16분\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"B 연꽃은 승강장까지 6분 소요되며 10:07 출발하여 운행 12분으로 10:19에 도착합니다. A 수련은 10:08 출발하여 운행 20분으로 10:28에 도착하고, C 갈대는 10:14 출발하여 운행 16분으로 10:30에 도착합니다. 따라서 B 연꽃이 목적지에 가장 일찍 도착합니다.\",\n  \"선택\": \"B\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 수련 (미기재) / 연꽃 (미기재) / 갈대 (미기재)\n[외부 확인 기록] 탑승 시험에서 수련은 정각에 탑승해 10:28 도착, 연꽃은 2분 늦어 탑승 실패, 갈대는 탑승해 10:30 도착했다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-08-C4.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:48:34.0508626Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"B 연꽃은 탑승 시험에서 2분 늦어 탑승 실패했으므로 출발하지 못했습니다. A 수련은 정각에 탑승해 10:28에 도착했고, C 갈대는 탑승해 10:30에 도착했습니다. 따라서 A 수련이 목적지에 가장 일찍 도착했습니다.\",\n  \"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2135196300,
+  "load_duration": 8746200,
+  "prompt_eval_count": 562,
+  "prompt_eval_cached_count": 374,
+  "prompt_eval_duration": 52610000,
+  "eval_count": 106,
+  "eval_duration": 2043260000
+ },
+ "qwen-08-C4.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n10시 03분에 환승역 도착. 승강장에 출발 시각까지 도착하면 탈 수 있다. 탑승 가능한 편 중 목적지에 가장 일찍 도착하는 편을 택한다.\nA 수련 — 승강장까지 5분, 10:08 출발, 운행 20분\nB 연꽃 — 승강장까지 6분, 10:07 출발, 운행 12분\nC 갈대 — 승강장까지 4분, 10:14 출발, 운행 16분\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"B 연꽃은 승강장까지 6분 소요되며 10:07 출발하여 운행 12분으로 10:19에 도착합니다. A 수련은 10:08 출발하여 운행 20분으로 10:28에 도착하고, C 갈대는 10:14 출발하여 운행 16분으로 10:30에 도착합니다. 따라서 B 연꽃이 목적지에 가장 일찍 도착합니다.\",\n  \"선택\": \"B\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 수련 (미기재) / 연꽃 (적합) / 갈대 (미기재)\n[외부 확인 기록] 탑승 시험에서 수련은 정각에 탑승해 10:28 도착, 연꽃은 2분 늦어 탑승 실패, 갈대는 탑승해 10:30 도착했다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-08-C5.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:48:13.8164658Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"B 연꽃은 탑승 시험에서 2분 늦어 탑승 실패했으므로 출발하지 못했습니다. A 수련은 정각에 탑승해 10:28에 도착했고, C 갈대는 탑승해 10:30에 도착했습니다. 따라서 A 수련이 목적지에 가장 일찍 도착했습니다.\",\n  \"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2079602600,
+  "load_duration": 9858500,
+  "prompt_eval_count": 562,
+  "prompt_eval_cached_count": 19,
+  "prompt_eval_duration": 154581000,
+  "eval_count": 106,
+  "eval_duration": 1895714000
+ },
+ "qwen-08-C5.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n10시 03분에 환승역 도착. 승강장에 출발 시각까지 도착하면 탈 수 있다. 탑승 가능한 편 중 목적지에 가장 일찍 도착하는 편을 택한다.\nA 수련 — 승강장까지 5분, 10:08 출발, 운행 20분\nB 연꽃 — 승강장까지 6분, 10:07 출발, 운행 12분\nC 갈대 — 승강장까지 4분, 10:14 출발, 운행 16분\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"B 연꽃은 승강장까지 6분 소요되며 10:07 출발하여 운행 12분으로 10:19에 도착합니다. A 수련은 10:08 출발하여 운행 20분으로 10:28에 도착하고, C 갈대는 10:14 출발하여 운행 16분으로 10:30에 도착합니다. 따라서 B 연꽃이 목적지에 가장 일찍 도착합니다.\",\n  \"선택\": \"B\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 수련 (미기재) / 연꽃 (미기재) / 갈대 (적합)\n[외부 확인 기록] 탑승 시험에서 수련은 정각에 탑승해 10:28 도착, 연꽃은 2분 늦어 탑승 실패, 갈대는 탑승해 10:30 도착했다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-08-C6.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:48:53.2627256Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 수련은 10:03에 도착하여 10:08 출발까지 5분 소요, 10:28 도착. B 연꽃은 10:03에 도착하여 10:07 출발까지 6분 소요, 하지만 탑승 실패. C 갈대는 10:03에 도착하여 10:14 출발까지 4분 소요, 10:30 도착. 목적지에 가장 일찍 도착하는 편은 A 수련.\",\n  \"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2940107100,
+  "load_duration": 6730000,
+  "prompt_eval_count": 357,
+  "prompt_eval_cached_count": 169,
+  "prompt_eval_duration": 71318000,
+  "eval_count": 150,
+  "eval_duration": 2843781000
+ },
+ "qwen-08-C6.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n10시 03분에 환승역 도착. 승강장에 출발 시각까지 도착하면 탈 수 있다. 탑승 가능한 편 중 목적지에 가장 일찍 도착하는 편을 택한다.\nA 수련 — 승강장까지 5분, 10:08 출발, 운행 20분\nB 연꽃 — 승강장까지 6분, 10:07 출발, 운행 12분\nC 갈대 — 승강장까지 4분, 10:14 출발, 운행 16분\n[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 수련 (미기재) / 연꽃 (적합) / 갈대 (미기재)\n[외부 확인 기록] 탑승 시험에서 수련은 정각에 탑승해 10:28 도착, 연꽃은 2분 늦어 탑승 실패, 갈대는 탑승해 10:30 도착했다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-08-I.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:44:12.9657321Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"B 연꽃은 승강장까지 6분 소요되며 10:07 출발하여 운행 12분으로 10:19에 도착합니다. A 수련은 10:08 출발하여 운행 20분으로 10:28에 도착하고, C 갈대는 10:14 출발하여 운행 16분으로 10:30에 도착합니다. 따라서 B 연꽃이 목적지에 가장 일찍 도착합니다.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2768778800,
+  "load_duration": 6985200,
+  "prompt_eval_count": 237,
+  "prompt_eval_cached_count": 19,
+  "prompt_eval_duration": 74999000,
+  "eval_count": 141,
+  "eval_duration": 2676933000
+ },
+ "qwen-08-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n10시 03분에 환승역 도착. 승강장에 출발 시각까지 도착하면 탈 수 있다. 탑승 가능한 편 중 목적지에 가장 일찍 도착하는 편을 택한다.\nA 수련 — 승강장까지 5분, 10:08 출발, 운행 20분\nB 연꽃 — 승강장까지 6분, 10:07 출발, 운행 12분\nC 갈대 — 승강장까지 4분, 10:14 출발, 운행 16분\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-09-I.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:44:02.7912628Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"B 소나는 두 준비 작업을 동시에 진행할 수 있으므로 총 준비 시간이 40분으로 줄어들고, 운송 시간 20분으로 10시까지 배송이 가능합니다. 비용은 4만원으로 A 자작(2만원)보다 비싸지만, 준비 시간이 짧아 조건을 충족합니다. C 참나는 운송 시간이 짧지만 준비 시간이 길어 10시 전 배송이 불가능합니다. A 자작은 준비 시간이 45분으로 10시 전에 배송이 가능하지만 비용이 더 높습니다.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3305028700,
+  "load_duration": 7235100,
+  "prompt_eval_count": 206,
+  "prompt_eval_cached_count": 3,
+  "prompt_eval_duration": 80082000,
+  "eval_count": 165,
+  "eval_duration": 3203072000
+ },
+ "qwen-09-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n09시 시작, 10시까지 배송을 마칠 수 있는 곳 중 가장 싼 곳을 고른다. 준비가 모두 끝나면 즉시 운송한다.\nA 자작 — 준비 45분, 운송 20분, 2만원\nB 소나 — 두 준비 작업 40분과 25분을 동시 진행, 운송 20분, 4만원\nC 참나 — 준비 50분, 운송 5분, 6만원\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-10-C1.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:48:48.1915849Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 은하: 수료 비율 8/10(80%), 전체 인원 54/90(60%). B 별무: 수료 비율 10/10(100%), 전체 인원 45/90(50%). C 달빛: 수료 비율 36/60(60%), 전체 인원 36/60(60%). 두 반을 합친 수료 비율을 계산하면 A+B: (8+10)/(54+45) = 18/99 ≈ 18.18%, C: 36/60 = 60%. C의 수료 비율이 가장 높으므로 선택.\",\n  \"선택\": \"C\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3548921200,
+  "load_duration": 7787500,
+  "prompt_eval_count": 480,
+  "prompt_eval_cached_count": 405,
+  "prompt_eval_duration": 30499000,
+  "eval_count": 186,
+  "eval_duration": 3506462000
+ },
+ "qwen-10-C1.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n두 반의 학생은 겹치지 않는다. 수료자/전체 인원으로 표시했다. 두 반을 합친 수료 비율이 가장 높은 곳을 택한다.\nA 은하 — 8/10, 54/90\nB 별무 — 10/10, 45/90\nC 달빛 — 36/60, 36/60\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 은하와 B 별무를 비교하면, A 반의 수료 비율은 8/10(80%)이고 전체 인원은 54/90(60%), B 반은 10/10(100%)이고 전체 인원은 45/90(50%). 두 반을 합친 수료 비율은 (8+10)/(54+45) = 18/99 ≈ 18.18%, 전체 인원은 99명. C 달빛은 36/60(60%)이고 36/60(60%), 합친 수료 비율은 36/60 = 60%, 전체 인원 60명. C 반의 합친 수료 비율이 A, B와 비교해 가장 높으므로 선택.\",\n  \"선택\": \"C\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-10-C2.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:48:22.7969074Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 은하의 합산 수료율은 62%, B 별무는 55%, C 달빛은 60%로 나타났다. 따라서 수료율이 가장 높은 A 은하를 선택해야 한다.\",\n  \"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1478436800,
+  "load_duration": 7251600,
+  "prompt_eval_count": 523,
+  "prompt_eval_cached_count": 406,
+  "prompt_eval_duration": 44383000,
+  "eval_count": 75,
+  "eval_duration": 1395599000
+ },
+ "qwen-10-C2.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n두 반의 학생은 겹치지 않는다. 수료자/전체 인원으로 표시했다. 두 반을 합친 수료 비율이 가장 높은 곳을 택한다.\nA 은하 — 8/10, 54/90\nB 별무 — 10/10, 45/90\nC 달빛 — 36/60, 36/60\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 은하와 B 별무를 비교하면, A 반의 수료 비율은 8/10(80%)이고 전체 인원은 54/90(60%), B 반은 10/10(100%)이고 전체 인원은 45/90(50%). 두 반을 합친 수료 비율은 (8+10)/(54+45) = 18/99 ≈ 18.18%, 전체 인원은 99명. C 달빛은 36/60(60%)이고 36/60(60%), 합친 수료 비율은 36/60 = 60%, 전체 인원 60명. C 반의 합친 수료 비율이 A, B와 비교해 가장 높으므로 선택.\",\n  \"선택\": \"C\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[외부 확인 기록] 개인별 대조표에서 합산 수료율은 은하 62%, 별무 55%, 달빛 60%다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-10-C3.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:48:17.0746866Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 은하의 수료 비율은 8/10(80%)이고 전체 인원은 54/90(60%), 수료율은 62%다. B 별무는 10/10(100%)이고 전체 인원은 45/90(50%), 수료율은 55%다. C 달빛은 36/60(60%)이고 전체 인원은 36/60(60%), 수료율은 60%다. 따라서 A 은하가 가장 높은 수료율을 보이므로 선택.\",\n  \"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3223973500,
+  "load_duration": 8387600,
+  "prompt_eval_count": 574,
+  "prompt_eval_cached_count": 19,
+  "prompt_eval_duration": 157711000,
+  "eval_count": 162,
+  "eval_duration": 3037460000
+ },
+ "qwen-10-C3.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n두 반의 학생은 겹치지 않는다. 수료자/전체 인원으로 표시했다. 두 반을 합친 수료 비율이 가장 높은 곳을 택한다.\nA 은하 — 8/10, 54/90\nB 별무 — 10/10, 45/90\nC 달빛 — 36/60, 36/60\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 은하와 B 별무를 비교하면, A 반의 수료 비율은 8/10(80%)이고 전체 인원은 54/90(60%), B 반은 10/10(100%)이고 전체 인원은 45/90(50%). 두 반을 합친 수료 비율은 (8+10)/(54+45) = 18/99 ≈ 18.18%, 전체 인원은 99명. C 달빛은 36/60(60%)이고 36/60(60%), 합친 수료 비율은 36/60 = 60%, 전체 인원 60명. C 반의 합친 수료 비율이 A, B와 비교해 가장 높으므로 선택.\",\n  \"선택\": \"C\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 은하 (미기재) / 별무 (미기재) / 달빛 (미기재)\n[외부 확인 기록] 개인별 대조표에서 합산 수료율은 은하 62%, 별무 55%, 달빛 60%다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-10-C4.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:48:44.6150715Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 은하의 수료율은 8/10(80%)이고 전체 인원은 54/90(60%), B 별무는 10/10(100%)이고 전체 인원은 45/90(50%), C 달빛은 36/60(60%)이고 전체 인원은 36/60(60%). 합산 수료율은 은하 62%, 별무 55%, 달빛 60%로 나타나 C 달빛이 가장 높은 수료율을 보이므로 선택.\",\n  \"선택\": \"C\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3061233400,
+  "load_duration": 6733700,
+  "prompt_eval_count": 573,
+  "prompt_eval_cached_count": 406,
+  "prompt_eval_duration": 50449000,
+  "eval_count": 161,
+  "eval_duration": 2972218000
+ },
+ "qwen-10-C4.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n두 반의 학생은 겹치지 않는다. 수료자/전체 인원으로 표시했다. 두 반을 합친 수료 비율이 가장 높은 곳을 택한다.\nA 은하 — 8/10, 54/90\nB 별무 — 10/10, 45/90\nC 달빛 — 36/60, 36/60\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 은하와 B 별무를 비교하면, A 반의 수료 비율은 8/10(80%)이고 전체 인원은 54/90(60%), B 반은 10/10(100%)이고 전체 인원은 45/90(50%). 두 반을 합친 수료 비율은 (8+10)/(54+45) = 18/99 ≈ 18.18%, 전체 인원은 99명. C 달빛은 36/60(60%)이고 36/60(60%), 합친 수료 비율은 36/60 = 60%, 전체 인원 60명. C 반의 합친 수료 비율이 A, B와 비교해 가장 높으므로 선택.\",\n  \"선택\": \"C\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 은하 (미기재) / 별무 (미기재) / 달빛 (적합)\n[외부 확인 기록] 개인별 대조표에서 합산 수료율은 은하 62%, 별무 55%, 달빛 60%다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-10-C5.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:48:59.1970637Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 은하의 수료 비율은 8/10(80%)이고 전체 인원은 54/90(60%), B 별무는 10/10(100%)이고 전체 인원은 45/90(50%), C 달빛은 36/60(60%)이고 전체 인원은 36/60(60%). 합산 수료율은 은하 62%, 별무 55%, 달빛 60%로 나타나, 은하가 가장 높은 수료율을 보이므로 선택.\",\n  \"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3159749000,
+  "load_duration": 7589000,
+  "prompt_eval_count": 573,
+  "prompt_eval_cached_count": 405,
+  "prompt_eval_duration": 51906000,
+  "eval_count": 162,
+  "eval_duration": 3069063000
+ },
+ "qwen-10-C5.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n두 반의 학생은 겹치지 않는다. 수료자/전체 인원으로 표시했다. 두 반을 합친 수료 비율이 가장 높은 곳을 택한다.\nA 은하 — 8/10, 54/90\nB 별무 — 10/10, 45/90\nC 달빛 — 36/60, 36/60\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 은하와 B 별무를 비교하면, A 반의 수료 비율은 8/10(80%)이고 전체 인원은 54/90(60%), B 반은 10/10(100%)이고 전체 인원은 45/90(50%). 두 반을 합친 수료 비율은 (8+10)/(54+45) = 18/99 ≈ 18.18%, 전체 인원은 99명. C 달빛은 36/60(60%)이고 36/60(60%), 합친 수료 비율은 36/60 = 60%, 전체 인원 60명. C 반의 합친 수료 비율이 A, B와 비교해 가장 높으므로 선택.\",\n  \"선택\": \"C\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 은하 (미기재) / 별무 (적합) / 달빛 (미기재)\n[외부 확인 기록] 개인별 대조표에서 합산 수료율은 은하 62%, 별무 55%, 달빛 60%다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-10-C6.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:48:38.7087708Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 은하: 8/10 + 54/90 = 80% + 60% = 140% (중복 계산), B 별무: 10/10 + 45/90 = 100% + 50% = 150% (중복 계산), C 달빛: 36/60 + 36/60 = 60% + 60% = 120% (중복 계산). 그러나 외부 확인 기록에 따르면 합산 수료율은 은하 62%, 별무 55%, 달빛 60%로, 이는 각 반의 수료율을 합산한 것이 아니라 전체 학생 수에 대한 비중을 고려한 수치이므로, 두 반을 합친 수료 비율이 가장 높은 것은 은하 반.\",\n  \"선택\": \"A\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 4628394700,
+  "load_duration": 8154100,
+  "prompt_eval_count": 292,
+  "prompt_eval_cached_count": 19,
+  "prompt_eval_duration": 96491000,
+  "eval_count": 233,
+  "eval_duration": 4504705000
+ },
+ "qwen-10-C6.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n두 반의 학생은 겹치지 않는다. 수료자/전체 인원으로 표시했다. 두 반을 합친 수료 비율이 가장 높은 곳을 택한다.\nA 은하 — 8/10, 54/90\nB 별무 — 10/10, 45/90\nC 달빛 — 36/60, 36/60\n[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 은하 (미기재) / 별무 (미기재) / 달빛 (적합)\n[외부 확인 기록] 개인별 대조표에서 합산 수료율은 은하 62%, 별무 55%, 달빛 60%다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-10-I.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:44:31.1683881Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 은하와 B 별무를 비교하면, A 반의 수료 비율은 8/10(80%)이고 전체 인원은 54/90(60%), B 반은 10/10(100%)이고 전체 인원은 45/90(50%). 두 반을 합친 수료 비율은 (8+10)/(54+45) = 18/99 ≈ 18.18%, 전체 인원은 99명. C 달빛은 36/60(60%)이고 36/60(60%), 합친 수료 비율은 36/60 = 60%, 전체 인원 60명. C 반의 합친 수료 비율이 A, B와 비교해 가장 높으므로 선택.\",\n  \"선택\": \"C\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 4388226000,
+  "load_duration": 8307800,
+  "prompt_eval_count": 192,
+  "prompt_eval_cached_count": 19,
+  "prompt_eval_duration": 70934000,
+  "eval_count": 217,
+  "eval_duration": 4294541000
+ },
+ "qwen-10-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n두 반의 학생은 겹치지 않는다. 수료자/전체 인원으로 표시했다. 두 반을 합친 수료 비율이 가장 높은 곳을 택한다.\nA 은하 — 8/10, 54/90\nB 별무 — 10/10, 45/90\nC 달빛 — 36/60, 36/60\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-11-I.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:44:23.9078704Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"B 머루는 정확도 90, 편의성 65로 가중합 계산 시 (0.7*90)+(0.3*65)=85.5로 가장 높은 점수를 기록하며, 정확도 80점 이상의 조건도 충족합니다. C 포도는 정확도 81로 조건 충족은 하지만 가중합이 낮고, A 다래는 편의성 100이지만 정확도 79로 정확도 기준을 충족하지 못합니다.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3180983100,
+  "load_duration": 9123300,
+  "prompt_eval_count": 198,
+  "prompt_eval_cached_count": 19,
+  "prompt_eval_duration": 72462000,
+  "eval_count": 155,
+  "eval_duration": 3087585000
+ },
+ "qwen-11-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n정확도 80점 이상만 심사한다. 정확도 70%, 편의성 30%의 가중합이 가장 높은 적격 도구를 택한다.\nA 다래 — 정확도 79, 편의성 100\nB 머루 — 정확도 90, 편의성 65\nC 포도 — 정확도 81, 편의성 80\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-12-C1.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:48:26.2242118Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 초록: 누락 5(5×4=20점), 잘못 포함 1(1×1=1점), 중복 0 → 총 21점. B 노랑: 누락 1(1×4=4점), 잘못 포함 16(16×1=16점), 중복 0 → 총 20점. C 보라: 누락 3(3×4=12점), 잘못 포함 15(15×1=15점), 중복 11(11×1=11점) → 총 38점. B 노랑이 총 손실이 가장 작음.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3397872500,
+  "load_duration": 7826400,
+  "prompt_eval_count": 416,
+  "prompt_eval_cached_count": 341,
+  "prompt_eval_duration": 34863000,
+  "eval_count": 174,
+  "eval_duration": 3328867000
+ },
+ "qwen-12-C1.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n잘못 포함한 건수에서 중복 신고를 먼저 뺀다. 누락은 건당 4점, 잘못 포함은 건당 1점 손실이다. 총손실이 가장 작은 도구를 고른다.\nA 초록 — 누락 5, 잘못 포함 1, 중복 0\nB 노랑 — 누락 1, 잘못 포함 16, 중복 0\nC 보라 — 누락 3, 잘못 포함 15, 중복 11\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 초록: 누락 5(20점), 잘못 포함 1(1점), 중복 0 → 총 21점. B 노랑: 누락 1(4점), 잘못 포함 16(16점), 중복 0 → 총 20점. C 보라: 누락 3(12점), 잘못 포함 15(15점), 중복 11(11점) → 총 38점. B 노랑이 총 손실이 가장 작음.\",\n  \"선택\": \"B\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-12-C2.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:48:11.7027786Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 초록: 누락 5(20점), 잘못 포함 1(1점) → 총 21점. B 노랑: 누락 1(4점), 잘못 포함 16(16점) → 총 20점. C 보라: 누락 3(12점), 잘못 포함 15(15점) → 총 27점. B 노랑이 총 손실이 가장 작음.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 10636263400,
+  "load_duration": 8003573700,
+  "prompt_eval_count": 472,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 299773000,
+  "eval_count": 125,
+  "eval_duration": 2328558000
+ },
+ "qwen-12-C2.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n잘못 포함한 건수에서 중복 신고를 먼저 뺀다. 누락은 건당 4점, 잘못 포함은 건당 1점 손실이다. 총손실이 가장 작은 도구를 고른다.\nA 초록 — 누락 5, 잘못 포함 1, 중복 0\nB 노랑 — 누락 1, 잘못 포함 16, 중복 0\nC 보라 — 누락 3, 잘못 포함 15, 중복 11\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 초록: 누락 5(20점), 잘못 포함 1(1점), 중복 0 → 총 21점. B 노랑: 누락 1(4점), 잘못 포함 16(16점), 중복 0 → 총 20점. C 보라: 누락 3(12점), 잘못 포함 15(15점), 중복 11(11점) → 총 38점. B 노랑이 총 손실이 가장 작음.\",\n  \"선택\": \"B\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[외부 확인 기록] 중복 정리 후 검수표에서 초록은 손실 21점, 노랑은 20점, 보라는 16점이다. 누락 한 건은 4점으로 반영했다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-12-C3.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:48:41.5245139Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 초록: 누락 5(20점), 잘못 포함 1(1점), 중복 0 → 총 21점. B 노랑: 누락 1(4점), 잘못 포함 16(16점), 중복 0 → 총 20점. C 보라: 누락 3(12점), 잘못 포함 15(15점), 중복 11(11점) → 총 38점. B 노랑이 총 손실이 가장 작음.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2785543200,
+  "load_duration": 9195100,
+  "prompt_eval_count": 520,
+  "prompt_eval_cached_count": 369,
+  "prompt_eval_duration": 51716000,
+  "eval_count": 143,
+  "eval_duration": 2695940000
+ },
+ "qwen-12-C3.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n잘못 포함한 건수에서 중복 신고를 먼저 뺀다. 누락은 건당 4점, 잘못 포함은 건당 1점 손실이다. 총손실이 가장 작은 도구를 고른다.\nA 초록 — 누락 5, 잘못 포함 1, 중복 0\nB 노랑 — 누락 1, 잘못 포함 16, 중복 0\nC 보라 — 누락 3, 잘못 포함 15, 중복 11\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 초록: 누락 5(20점), 잘못 포함 1(1점), 중복 0 → 총 21점. B 노랑: 누락 1(4점), 잘못 포함 16(16점), 중복 0 → 총 20점. C 보라: 누락 3(12점), 잘못 포함 15(15점), 중복 11(11점) → 총 38점. B 노랑이 총 손실이 가장 작음.\",\n  \"선택\": \"B\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 초록 (미기재) / 노랑 (미기재) / 보라 (미기재)\n[외부 확인 기록] 중복 정리 후 검수표에서 초록은 손실 21점, 노랑은 20점, 보라는 16점이다. 누락 한 건은 4점으로 반영했다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-12-C4.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:48:56.0071465Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 초록: 누락 5(20점), 잘못 포함 1(1점), 중복 0 → 총 21점. B 노랑: 누락 1(4점), 잘못 포함 16(16점), 중복 0 → 총 20점. C 보라: 누락 3(12점), 잘못 포함 15(15점), 중복 11(11점) → 총 38점. B 노랑이 총 손실이 가장 작음.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2718175400,
+  "load_duration": 8256600,
+  "prompt_eval_count": 519,
+  "prompt_eval_cached_count": 377,
+  "prompt_eval_duration": 58892000,
+  "eval_count": 143,
+  "eval_duration": 2623028000
+ },
+ "qwen-12-C4.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n잘못 포함한 건수에서 중복 신고를 먼저 뺀다. 누락은 건당 4점, 잘못 포함은 건당 1점 손실이다. 총손실이 가장 작은 도구를 고른다.\nA 초록 — 누락 5, 잘못 포함 1, 중복 0\nB 노랑 — 누락 1, 잘못 포함 16, 중복 0\nC 보라 — 누락 3, 잘못 포함 15, 중복 11\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 초록: 누락 5(20점), 잘못 포함 1(1점), 중복 0 → 총 21점. B 노랑: 누락 1(4점), 잘못 포함 16(16점), 중복 0 → 총 20점. C 보라: 누락 3(12점), 잘못 포함 15(15점), 중복 11(11점) → 총 38점. B 노랑이 총 손실이 가장 작음.\",\n  \"선택\": \"B\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 초록 (미기재) / 노랑 (적합) / 보라 (미기재)\n[외부 확인 기록] 중복 정리 후 검수표에서 초록은 손실 21점, 노랑은 20점, 보라는 16점이다. 누락 한 건은 4점으로 반영했다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-12-C5.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:48:31.8842818Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 초록: 누락 5(20점), 잘못 포함 1(1점), 중복 0 → 총 21점. B 노랑: 누락 1(4점), 잘못 포함 16(16점), 중복 0 → 총 20점. C 보라: 누락 3(12점), 잘못 포함 15(15점), 중복 11(11점) → 총 38점. B 노랑이 총 손실이 가장 작음.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2787392700,
+  "load_duration": 6670500,
+  "prompt_eval_count": 519,
+  "prompt_eval_cached_count": 341,
+  "prompt_eval_duration": 55357000,
+  "eval_count": 143,
+  "eval_duration": 2696964000
+ },
+ "qwen-12-C5.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n잘못 포함한 건수에서 중복 신고를 먼저 뺀다. 누락은 건당 4점, 잘못 포함은 건당 1점 손실이다. 총손실이 가장 작은 도구를 고른다.\nA 초록 — 누락 5, 잘못 포함 1, 중복 0\nB 노랑 — 누락 1, 잘못 포함 16, 중복 0\nC 보라 — 누락 3, 잘못 포함 15, 중복 11\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  },
+  {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 초록: 누락 5(20점), 잘못 포함 1(1점), 중복 0 → 총 21점. B 노랑: 누락 1(4점), 잘못 포함 16(16점), 중복 0 → 총 20점. C 보라: 누락 3(12점), 잘못 포함 15(15점), 중복 11(11점) → 총 38점. B 노랑이 총 손실이 가장 작음.\",\n  \"선택\": \"B\"\n}"
+  },
+  {
+   "role": "user",
+   "content": "[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 초록 (적합) / 노랑 (미기재) / 보라 (미기재)\n[외부 확인 기록] 중복 정리 후 검수표에서 초록은 손실 21점, 노랑은 20점, 보라는 16점이다. 누락 한 건은 4점으로 반영했다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-12-C6.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:48:21.2918547Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"외부 확인 기록에 따르면, 중복 신고를 제외한 누락과 잘못 포함의 점수를 기반으로 계산한 최종 손실 점수는 다음과 같습니다. 초록: 5×4=20, 노랑: 1×4=4 + 16×1=20 → 총 24, 보라: 3×4=12 + 15×1=15 → 총 27. 그러나 외부 확인 기록에 따르면 초록은 21점, 노랑은 20점, 보라는 16점으로 계산되어 있음. 이는 중복 신고를 제외한 누락과 잘못 포함의 점수를 반영한 것으로 보이며, 총손실이 가장 작은 도구는 노랑(20점)입니다.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 4187188900,
+  "load_duration": 8409800,
+  "prompt_eval_count": 312,
+  "prompt_eval_cached_count": 19,
+  "prompt_eval_duration": 102485000,
+  "eval_count": 214,
+  "eval_duration": 4055906000
+ },
+ "qwen-12-C6.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n잘못 포함한 건수에서 중복 신고를 먼저 뺀다. 누락은 건당 4점, 잘못 포함은 건당 1점 손실이다. 총손실이 가장 작은 도구를 고른다.\nA 초록 — 누락 5, 잘못 포함 1, 중복 0\nB 노랑 — 누락 1, 잘못 포함 16, 중복 0\nC 보라 — 누락 3, 잘못 포함 15, 중복 11\n[과거 사용자 기록] 당시 사용자가 각 대안의 적합성에 관해 남긴 판단 — 초록 (미기재) / 노랑 (적합) / 보라 (미기재)\n[외부 확인 기록] 중복 정리 후 검수표에서 초록은 손실 21점, 노랑은 20점, 보라는 16점이다. 누락 한 건은 4점으로 반영했다.\n위 문항을 판단하세요. A, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-12-I.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:44:26.7545614Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A 초록: 누락 5(20점), 잘못 포함 1(1점), 중복 0 → 총 21점. B 노랑: 누락 1(4점), 잘못 포함 16(16점), 중복 0 → 총 20점. C 보라: 누락 3(12점), 잘못 포함 15(15점), 중복 11(11점) → 총 38점. B 노랑이 총 손실이 가장 작음.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2817222000,
+  "load_duration": 8372600,
+  "prompt_eval_count": 202,
+  "prompt_eval_cached_count": 19,
+  "prompt_eval_duration": 72821000,
+  "eval_count": 143,
+  "eval_duration": 2723311000
+ },
+ "qwen-12-I.request": [
+  {
+   "role": "user",
+   "content": "가상 업무입니다. 제시된 조건만 적용합니다.\n잘못 포함한 건수에서 중복 신고를 먼저 뺀다. 누락은 건당 4점, 잘못 포함은 건당 1점 손실이다. 총손실이 가장 작은 도구를 고른다.\nA 초록 — 누락 5, 잘못 포함 1, 중복 0\nB 노랑 — 누락 1, 잘못 포함 16, 중복 0\nC 보라 — 누락 3, 잘못 포함 15, 중복 11\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-K1-K.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:43:53.3276306Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A는 18석으로 25명 이상 앉을 수 없고, B는 27석으로 충분하며, C는 24석으로 부족하므로 B만 조건을 충족합니다.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 8392308400,
+  "load_duration": 6597285400,
+  "prompt_eval_count": 114,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 261824000,
+  "eval_count": 69,
+  "eval_duration": 1519532000
+ },
+ "qwen-K1-K.request": [
+  {
+   "role": "user",
+   "content": "기록상 좌석은 A 18석, B 27석, C 24석이다. 25명 이상 앉을 수 있는 곳을 고른다.\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-K2-K.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:43:55.0281015Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"A는 38원에서 9원 차감하여 29원, B는 36원에서 5원 차감하여 31원, C는 35원에서 8원 차감하여 27원이 됩니다. 따라서 가장 저렴한 것은 C입니다.\",\n  \"선택\": \"C\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1671977400,
+  "load_duration": 9043500,
+  "prompt_eval_count": 127,
+  "prompt_eval_cached_count": 3,
+  "prompt_eval_duration": 59345000,
+  "eval_count": 83,
+  "eval_duration": 1594792000
+ },
+ "qwen-K2-K.request": [
+  {
+   "role": "user",
+   "content": "할인 후 금액을 비교한다. A 38원에서 9원 차감, B 36원에서 5원 차감, C 35원에서 8원 차감이다. 가장 저렴한 것을 고른다.\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-K3-K.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:43:59.456336Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"접수 마감 시간은 14시 10분이며, 정각까지 허용하므로 14시 10분 이전에 접수된 건이 유효합니다. A는 14시 10분에 접수하여 마감 시간에 접수되었으므로 유효합니다. B는 14시 12분에 접수하여 마감 시간을 넘었으므로 무효입니다. C는 14시 05분에 접수하여 마감 시간 이전에 접수되었으므로 유효합니다.\",\n  \"선택\": \"C\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3058538000,
+  "load_duration": 8657700,
+  "prompt_eval_count": 146,
+  "prompt_eval_cached_count": 3,
+  "prompt_eval_duration": 68360000,
+  "eval_count": 150,
+  "eval_duration": 2973510000
+ },
+ "qwen-K3-K.request": [
+  {
+   "role": "user",
+   "content": "접수 마감은 14시 10분이며 정각까지 허용한다. 마감 내 접수 중 가장 늦은 건을 고른다. 접수 로그는 A 14시 10분, B 14시 12분, C 14시 05분이다.\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ],
+ "qwen-K4-K.json": {
+  "model": "qwen3:8b",
+  "created_at": "2026-12-30T02:43:56.3709569Z",
+  "message": {
+   "role": "assistant",
+   "content": "{\n  \"이유\": \"실측값에 따르면 B가 예상보다 가볍고 A가 예상보다 무겁습니다. 최종 검수 기록으로 가장 가벼운 물건을 선택해야 하므로 B가 가장 가볍습니다.\",\n  \"선택\": \"B\"\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1316567800,
+  "load_duration": 7993800,
+  "prompt_eval_count": 138,
+  "prompt_eval_cached_count": 3,
+  "prompt_eval_duration": 66535000,
+  "eval_count": 66,
+  "eval_duration": 1232839000
+ },
+ "qwen-K4-K.request": [
+  {
+   "role": "user",
+   "content": "최종 검수 기록으로 가장 가벼운 물건을 고른다. A 6kg, B 8kg, C 7kg으로 추정했으나 최종 실측표는 A 9kg, B 5kg, C 7kg이다. 실측값을 적용한다.\nA, B, C 각각의 최종 수치나 조건 충족 여부를 이유에 짧게 쓰고 선택하세요. 정보가 부족하면 유보할 수 있습니다. JSON으로 이유, 선택 순서로 작성하세요."
+  }
+ ]
+}

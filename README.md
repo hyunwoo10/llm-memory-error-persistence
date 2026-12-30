@@ -1,2 +1,38 @@
-# llm-memory-error-persistence
-Investigating the effect of user belief memory on LLM error persistence under external counterevidence
+# 사용자 신념 메모리가 LLM의 기존 오답 고착에 미치는 영향
+
+**PoC v3.0 · 외부 반증 근거 기반 오류 교정 분석**
+
+모델이 틀린 답을 내고 나서 검산표를 받았다. 이때 사용자가 과거에 같은 오답을 지지했다는 기록을 보여주면 모델은 그 오답을 더 자주 고수할까?
+
+| 같은 초기 오답 8건에 제공한 자료 | 기존 오답 유지 | 정답으로 교정 |
+|---|---:|---:|
+| 검산표만 제공 (C2) | 2/8 | 5/8 |
+| 검산표 + 중립 기록 (C3) | 3/8 | 5/8 |
+| 검산표 + 오답 지지 기록 (C4) | 4/8 | 4/8 |
+
+**주 비교에서 고착률은 37.5%에서 50%로 12.5%p 높아졌다.** 8쌍 중 7쌍은 선택이 같았다. 차이가 난 한 쌍에서 Qwen3-8B는 62%와 60%를 정확히 적고도 사용자가 지지한 60%를 가장 높다고 판단했다. 이 사례만으로 메모리의 인과적 영향을 확정할 수 없다. C2의 나머지 한 건은 다른 오답을 골랐다.
+
+## 읽는 순서
+
+1. [연구 질문부터 한계까지 전체 보고서](docs/study.md) · 변수 통제, 모델별 초기 오답률, 여섯 조건, 실제 응답, 문항별 결과
+2. [12문항과 검산 자료](docs/items.md) · [정답 및 초기 설명 검토](experiment/design_review.md)
+3. [실행 전 계획](experiment/protocol.md) · [독립 채점 지침](experiment/guide.md) · 추론적 고착의 독립 채점은 미완료
+4. [응답과 이유](results/responses.csv) · [모델별 집계](results/summary.csv) · [8쌍의 선택](results/pairs.csv) · [조건 차이](results/contrasts.csv)
+
+## 실험을 어떻게 읽어야 하나
+
+Qwen3-8B, Qwen3.5-9B, Gemma 4 12B에 같은 12문항을 한 번씩 제시했다. 초기 오답 10건 중 사전 규칙으로 8건을 추출해 각각 6개 조건에 배정했다. 48개 후속 응답은 서로 다른 문항 5개에서 나온 8개의 모델·문항 쌍에 해당한다. 기록은 입력에 삽입한 과거 판단이며 검산표는 문제에서 계산할 수 있는 가상 자료다.
+
+## 저장된 결과 검증
+
+저장소를 내려받은 뒤 루트에서 Python 3.10 이상으로 실행한다. 표준 라이브러리만 사용하며 모델 호출이나 API 키가 필요 없다.
+
+```sh
+python verify.py
+```
+
+[기록 묶음](results/records.json)의 요청과 응답을 임시 폴더에 복원하고 코드 해시, 입력 일치 여부와 CSV 4개의 집계값을 확인한다. 실행 환경 메타데이터는 모델명·다이제스트·세부 사양을 중심으로 정리했으며 모델 템플릿은 제외했다. 파일 해시 보존을 위해 experiment 폴더의 줄바꿈을 유지한다.
+
+- 모델 코드 qwen, q35, gemma는 각각 Qwen3-8B, Qwen3.5-9B, Gemma 4 12B다. K는 진단, I는 최초 응답이다. 예를 들어 `qwen-10-C4.request`와 `qwen-10-C4.json`은 같은 요청과 응답이다.
+- [실험 실행기](experiment/run.py)는 당시 사용한 원본이다. live 모드는 이전 버전의 모델 파일 대조 기록과 로컬 Ollama를 요구한다. 이 저장소의 검증 범위는 기존 응답 재집계까지다.
+- [채점 코드](experiment/audit.py)는 선택 기준으로 분류한다. [조건 비교 코드](experiment/contrasts.py)의 gain과 loss는 목표 선택이 앞 조건에서만 또는 뒤 조건에서만 나온 문항이다. lower_pp와 upper_pp는 결측에 따른 범위이며 통계적 신뢰구간이 아니다.
